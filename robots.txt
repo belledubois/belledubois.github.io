@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://belledubois.github.io/sitemap.xml
