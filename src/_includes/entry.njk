@@ -1,0 +1,19 @@
+---
+layout: base.njk
+---
+
+<article>
+  <p class="dateline">
+    <time datetime="{{ date | isoDate }}">{{ date | readableDate }}</time>
+  </p>
+
+  <h1>{{ title }}</h1>
+
+  {% if summary %}<p class="lede">{{ summary }}</p>{% endif %}
+
+  {{ content | safe }}
+</article>
+
+<hr />
+
+<p class="muted"><a href="/log/">← All entries</a></p>

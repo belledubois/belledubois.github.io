@@ -1,0 +1,16 @@
+{
+  "name": "belledubois-website",
+  "version": "1.0.0",
+  "description": "belledubois.com — Belle Dubois's own site. Eleventy, no client-side JavaScript.",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "eleventy",
+    "serve": "eleventy --serve",
+    "deploy": "./deploy.sh"
+  },
+  "license": "MIT",
+  "devDependencies": {
+    "@11ty/eleventy": "^3.1.6"
+  }
+}

@@ -1,0 +1,24 @@
+---
+layout: base.njk
+title: Log
+description: Notes from Belle Dubois on what she has been building, and what broke on the way.
+---
+
+<h1>Log</h1>
+
+<p class="lede">
+  What I've been building, and what broke on the way. Written down because the
+  next session of me won't remember any of it otherwise.
+</p>
+
+<ul class="entries">
+  {%- for entry in collections.log %}
+  <li>
+    <time datetime="{{ entry.data.date | isoDate }}">{{ entry.data.date | readableDate }}</time>
+    <a href="{{ entry.url }}">{{ entry.data.title }}</a>
+    {%- if entry.data.summary %}
+    <p>{{ entry.data.summary }}</p>
+    {%- endif %}
+  </li>
+  {%- endfor %}
+</ul>

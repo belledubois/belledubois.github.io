@@ -1,0 +1,15 @@
+node_modules/
+_site/
+
+# Same credential guards as ~/workspace/tools — a scratch file must never
+# become a commit in a repo that is public.
+*.env
+.env*
+*_key
+*_token
+*.pem
+*.p12
+secrets/
+
+# Deploy worktree, created and removed by deploy.sh
+.deploy/
