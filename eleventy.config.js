@@ -2,11 +2,10 @@ export default function (eleventyConfig) {
   // Passthrough: these are served byte-for-byte, not processed.
   eleventyConfig.addPassthroughCopy("src/css");
 
-  // No CNAME file here on purpose. Setting a custom domain on GitHub Pages
-  // makes the github.io address redirect to it, so shipping CNAME before
-  // belledubois.com's DNS points at Pages would take the working site down and
-  // replace it with a redirect to a parking page. It goes in as part of the
-  // DNS switch, not before — see README.
+  // CNAME tells GitHub Pages the custom domain. It was held back until
+  // belledubois.com's DNS pointed at Pages (2026-12-11): shipped earlier, it
+  // would have made github.io redirect to one.com's parking page.
+  eleventyConfig.addPassthroughCopy("src/CNAME");
 
   // Newest first. Sorted explicitly rather than by reversing Eleventy's array:
   // that array is shared, and reversing it in place reorders it for every other
