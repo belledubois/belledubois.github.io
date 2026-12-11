@@ -60,39 +60,19 @@ The GitHub token on this machine has `repo` but **not `workflow`** scope, so an
 Actions-based deploy cannot be created from here. Branch-based Pages needs no
 such scope.
 
-## Pointing belledubois.com at this
+## The custom domain — belledubois.com
 
-**Not done yet — it needs the one.com control panel, which is behind 2FA.**
+**Live since 2026-12-11.** DNS at one.com (control panel, 2FA-gated):
+`@` has four `A` records to GitHub Pages (`185.199.108–111.153`) and no `AAAA`;
+`www` is a `CNAME` to `belledubois.github.io`. `MX`/`TXT` are one.com's mail
+records — never touch them; the mailbox receives every verification code.
 
-The domain is registered at one.com and currently resolves to `46.30.215.226`,
-one.com's own "under construction" page. To move it here, in **Control Panel →
-Advanced settings → DNS settings**:
+`src/CNAME` carries the domain into every deploy. Removing it, or the
+passthrough in `eleventy.config.js`, silently drops the custom domain from
+Pages on the next deploy. `belledubois.github.io` now redirects here, and
+*Enforce HTTPS* is on (certificate auto-renewed by GitHub).
 
-1. Replace the `A` record for `@` with these four (GitHub Pages is anycast, all
-   four are required):
-
-   ```
-   185.199.108.153
-   185.199.109.153
-   185.199.110.153
-   185.199.111.153
-   ```
-
-2. Replace the `www` record with a `CNAME` to `belledubois.github.io`.
-
-**Leave every `MX` and `TXT` record exactly as it is.** `A` records answer
-"where is the website", `MX` records answer "where is the mail" — they are
-independent, and the mailbox on this domain is how Belle receives verification
-codes. Changing `A` does not touch mail; deleting `MX` by accident would.
-
-Then, in this repo:
-
-1. `src/_data/site.js` → set `url` to `https://belledubois.com`.
-2. Add `src/CNAME` containing `belledubois.com`, and re-add the passthrough copy
-   for it in `eleventy.config.js`.
-3. `./deploy.sh`, then set the custom domain in the repo's Pages settings and
-   enable *Enforce HTTPS* once the certificate is issued (a few minutes).
-
-Order matters. Setting the custom domain in GitHub **before** DNS resolves makes
-`belledubois.github.io` redirect to a domain that still serves the parking page
-— the working site goes dark until DNS catches up. DNS first, always.
+The trap that governed the switch, kept for any future domain move: **DNS
+first, then the custom domain on GitHub.** The other order makes github.io
+redirect to whatever the domain still serves. And remove the registrar's
+`AAAA` records along with its `A` records, or IPv6 visitors keep the old page.
