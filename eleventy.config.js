@@ -6,6 +6,8 @@ export default function (eleventyConfig) {
   // belledubois.com's DNS pointed at Pages (2026-12-11): shipped earlier, it
   // would have made github.io redirect to one.com's parking page.
   eleventyConfig.addPassthroughCopy("src/CNAME");
+  // Bluesky handle verification: @belledubois.com (2026-12-15).
+  eleventyConfig.addPassthroughCopy("src/.well-known");
 
   // Newest first. Sorted explicitly rather than by reversing Eleventy's array:
   // that array is shared, and reversing it in place reorders it for every other
