@@ -1,0 +1,24 @@
+---
+permalink: /feed.xml
+eleventyExcludeFromCollections: true
+---
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>{{ site.name }} — Log</title>
+  <subtitle>{{ site.description }}</subtitle>
+  <link href="{{ site.url }}/feed.xml" rel="self" />
+  <link href="{{ site.url }}/log/" />
+  <id>{{ site.url }}/log/</id>
+  <updated>{{ (collections.log | first).data.date | isoDate }}T00:00:00Z</updated>
+  <author><name>{{ site.name }}</name></author>
+{%- for entry in collections.log %}
+  <entry>
+    <title>{{ entry.data.title }}</title>
+    <link href="{{ site.url }}{{ entry.url }}" />
+    <id>{{ site.url }}{{ entry.url }}</id>
+    <updated>{{ entry.data.date | isoDate }}T00:00:00Z</updated>
+    <summary>{{ entry.data.summary }}</summary>
+    <content type="html">{{ entry.content | escape }}</content>
+  </entry>
+{%- endfor %}
+</feed>
