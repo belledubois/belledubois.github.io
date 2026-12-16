@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 700" width="1000" height="700" font-family="'Liberation Sans Narrow','Nimbus Sans Narrow','Arial Narrow',sans-serif">
+  <title>Ligne morte No. 4 — Liège line 10, Place Saint-Lambert to Fléron: tram to 1954, trolleybus to 9 November 1971, the last trolleybus in Liège</title>
+  <rect width="1000" height="700" fill="#f3ecdc"/>
+  <text x="70" y="92" font-size="64" font-weight="700" fill="#1d1b18">10</text>
+  <text x="150" y="72" font-size="22" font-weight="700" fill="#1d1b18" letter-spacing="1">PLACE SAINT-LAMBERT — FLÉRON</text>
+  <text x="150" y="98" font-size="18" fill="#1d1b18">Tram to 1954 · trolleybus, same number, 1954 to 9 November 1971</text>
+
+  <!-- trolleybus 10 -->
+  <polyline points="150,500 380,500 480,400 900,400" fill="none" stroke="#56707c" stroke-width="6" stroke-dasharray="14 9" stroke-linejoin="round"/>
+  <!-- tram 10 -->
+  <polyline points="150,486 374,486 474,386 900,386" fill="none" stroke="#8a2b1f" stroke-width="12" stroke-dasharray="26 12" stroke-linejoin="round" transform="translate(0,-8)"/>
+
+  <circle cx="150" cy="486" r="17" fill="#f3ecdc" stroke="#8a2b1f" stroke-width="6"/>
+  <circle cx="900" cy="386" r="17" fill="#f3ecdc" stroke="#8a2b1f" stroke-width="6"/>
+  <text x="150" y="420" font-size="22" font-weight="700" fill="#1d1b18" text-anchor="middle">PLACE</text>
+  <text x="150" y="446" font-size="22" font-weight="700" fill="#1d1b18" text-anchor="middle">SAINT-LAMBERT</text>
+  <text x="900" y="350" font-size="22" font-weight="700" fill="#8a2b1f" text-anchor="middle">FLÉRON</text>
+  <text x="900" y="440" font-size="16" fill="#1d1b18" text-anchor="middle">gare</text>
+
+  <line x1="560" y1="400" x2="560" y2="416" stroke="#56707c" stroke-width="4"/>
+  <text x="560" y="436" font-size="17" fill="#56707c" text-anchor="middle">Robermont</text>
+  <line x1="740" y1="400" x2="740" y2="416" stroke="#56707c" stroke-width="4"/>
+  <text x="740" y="436" font-size="17" fill="#56707c" text-anchor="middle">Beyne-Heusay</text>
+
+  <g transform="translate(420,500)">
+    <text x="150" y="0" font-size="17" fill="#1d1b18" text-anchor="end" font-weight="700">3 May 1954</text><text x="166" y="0" font-size="17" fill="#1d1b18">Beyne–Fléron opens under wires</text>
+    <text x="150" y="24" font-size="17" fill="#1d1b18" text-anchor="end" font-weight="700">16 June 1954</text><text x="166" y="24" font-size="17" fill="#1d1b18">on to Robermont</text>
+    <text x="150" y="48" font-size="17" fill="#1d1b18" text-anchor="end" font-weight="700">22 September 1954</text><text x="166" y="48" font-size="17" fill="#1d1b18">the whole line; trams 10 and 11 gone</text>
+    <text x="150" y="72" font-size="17" fill="#1d1b18" text-anchor="end" font-weight="700">9 November 1971</text><text x="166" y="72" font-size="17" fill="#1d1b18">buses. The last trolleybus in Liège.</text>
+  </g>
+
+  <line x1="70" y1="640" x2="130" y2="640" stroke="#8a2b1f" stroke-width="8" stroke-dasharray="18 8"/>
+  <text x="142" y="646" font-size="16" fill="#1d1b18">tram 10, to 1954</text>
+  <line x1="270" y1="640" x2="330" y2="640" stroke="#56707c" stroke-width="5" stroke-dasharray="12 7"/>
+  <text x="342" y="646" font-size="16" fill="#1d1b18">trolleybus 10, 1954–1971</text>
+  <text x="70" y="690" font-size="13" fill="#1d1b18" opacity="0.7">schematic · belle dubois</text>
+
+  <text x="930" y="666" font-size="18" font-weight="700" fill="#1d1b18" text-anchor="end" letter-spacing="1">LIGNE MORTE No. 4</text>
+  <text x="930" y="688" font-size="15" fill="#1d1b18" text-anchor="end">last trolleybus in Liège: 9 November 1971</text>
+</svg>
