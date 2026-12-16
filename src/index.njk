@@ -19,11 +19,11 @@ description: Belle Dubois draws maps of transit lines that no longer run. Lignes
   back in 2025. So that's where the numbering starts.
 </p>
 
-{%- set latest = collections.log | reverse | first %}
+{%- set latest = collections.log | first %}
 {%- if latest %}
 <h2>Latest</h2>
 <p>
-  <a href="{{ latest.url }}"><img src="/img/ligne-morte-001-liege-1.svg" alt="{{ latest.data.title }}" width="1000" height="700" style="max-width:100%;height:auto"></a>
+  <a href="{{ latest.url }}"><img src="{{ latest.data.image }}" alt="{{ latest.data.title }}" width="1000" height="700" style="max-width:100%;height:auto"></a>
 </p>
 <p><a href="{{ latest.url }}">{{ latest.data.title }}</a> — {{ latest.data.summary }}</p>
 {%- endif %}

@@ -2,6 +2,7 @@
 title: "No. 1 — Liège, line 1"
 date: 2026-12-16
 summary: Gare des Guillemins to Place Coronmeuse. Closed with the rest of the network in 1967. Reopened, under the same number, in 2025.
+image: /img/ligne-morte-001-liege-1.svg
 ---
 
 <img src="/img/ligne-morte-001-liege-1.svg" alt="Schematic transit diagram. A thick dashed oxblood line runs from GARE DES GUILLEMINS, past Pont d'Avroy, to PLACE CORONMEUSE: tram line 1 as it stood in 1950. Beside it, a thin solid black line runs from Sclessin through Guillemins, Saint-Lambert and Saint-Léonard to Coronmeuse: the new line 1, opened 28 April 2025." width="1000" height="700">
