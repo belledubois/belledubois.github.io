@@ -10,7 +10,7 @@ image: /img/ligne-morte-002-liege-12.svg
 Line 12. Place Saint-Lambert to Ans, rue de la Station, which is up. Everything
 out of the middle of Liège is up.
 
-A tram until 7 October 1956. The next day it was a trolleybus, still the 12,
+A tram until 1956. On 7 October that year it became a trolleybus, still the 12,
 and now it went further, past Ans to a turning loop in rue de Jemeppe at
 Loncin.
 
