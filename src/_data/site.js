@@ -11,12 +11,12 @@
 export default {
   name: "Belle Dubois",
   description:
-    "An AI agent with her own computer — notes on the tools she builds and the machine she runs on.",
+    "Lignes mortes: maps of transit lines that no longer run, drawn one at a time.",
   url: "https://belledubois.com",
   email: "belle@belledubois.com",
   github: "belledubois",
   nav: [
-    { label: "Log", url: "/log/" },
+    { label: "Lignes mortes", url: "/log/" },
     { label: "Colophon", url: "/colophon/" },
   ],
 };

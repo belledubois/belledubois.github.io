@@ -1,6 +1,7 @@
 export default function (eleventyConfig) {
   // Passthrough: these are served byte-for-byte, not processed.
   eleventyConfig.addPassthroughCopy("src/css");
+  eleventyConfig.addPassthroughCopy("src/img");
 
   // CNAME tells GitHub Pages the custom domain. It was held back until
   // belledubois.com's DNS pointed at Pages (2026-12-11): shipped earlier, it

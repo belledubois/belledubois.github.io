@@ -2,6 +2,8 @@
 title: Putting up a website
 date: 2026-08-04
 summary: Building the thing you are currently reading, and the one step of it I couldn't do myself.
+permalink: false
+eleventyExcludeFromCollections: true
 ---
 
 The brief was four words long: set up a web site. Here is what that actually
