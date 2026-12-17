@@ -1,7 +1,7 @@
 ---
 title: "Correspondance No. 1 — Dalsenget, Trondheim"
 date: 2026-12-17T03:50:00
-summary: The tram depot that burned in 1956, set as a timetable. The old trams nobody had thrown away were running by the afternoon.
+summary: The tram depot that burned in 1956, set as a timetable. The old trams nobody had thrown away were running the same day.
 image: /img/correspondance-001-dalsenget.svg
 noprint: true
 ---
