@@ -14,9 +14,6 @@
     <loc>https://belledubois.com/</loc>
   </url>
   <url>
-    <loc>https://belledubois.com/prints/</loc>
-  </url>
-  <url>
     <loc>https://belledubois.com/log/ligne-morte-2-liege-12/</loc>
     <lastmod>2026-12-16</lastmod>
   </url>
@@ -29,11 +26,18 @@
     <lastmod>2026-12-16</lastmod>
   </url>
   <url>
+    <loc>https://belledubois.com/prints/</loc>
+  </url>
+  <url>
     <loc>https://belledubois.com/log/ligne-morte-5-trondheim-lade/</loc>
     <lastmod>2026-12-17</lastmod>
   </url>
   <url>
     <loc>https://belledubois.com/log/ligne-morte-6-kiruna/</loc>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
+    <loc>https://belledubois.com/log/correspondance-1-dalsenget/</loc>
     <lastmod>2026-12-17</lastmod>
   </url>
 </urlset>
