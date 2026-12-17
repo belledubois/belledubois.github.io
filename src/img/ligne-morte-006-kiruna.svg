@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 700" width="1000" height="700" font-family="'Liberation Sans Narrow','Nimbus Sans Narrow','Arial Narrow',sans-serif">
+  <title>Ligne morte No. 6 — Kiruna, the LKAB town tram, Tunneln to Luossavaara with the Thule branch, last run 28 May 1958</title>
+  <rect width="1000" height="700" fill="#f3ecdc"/>
+  <text x="70" y="92" font-size="56" font-weight="700" fill="#1d1b18">KIRUNA</text>
+  <text x="290" y="72" font-size="22" font-weight="700" fill="#1d1b18" letter-spacing="1">TUNNELN — LUOSSAVAARA</text>
+  <text x="290" y="98" font-size="18" fill="#1d1b18">LKAB · metre gauge · fare 10 öre from 1907 to the end</text>
+
+  <!-- branch: Thule line -->
+  <polyline points="430,500 700,500 760,560" fill="none" stroke="#8a2b1f" stroke-width="8" stroke-dasharray="18 10" stroke-linejoin="round"/>
+  <!-- main line -->
+  <polyline points="130,600 230,500 430,500 530,400 530,240 610,160" fill="none" stroke="#8a2b1f" stroke-width="12" stroke-dasharray="26 12" stroke-linejoin="round"/>
+
+  <!-- termini -->
+  <circle cx="130" cy="600" r="15" fill="#f3ecdc" stroke="#8a2b1f" stroke-width="6"/>
+  <text x="156" y="608" font-size="22" font-weight="700" fill="#8a2b1f">TUNNELN</text>
+  <text x="156" y="628" font-size="14" fill="#1d1b18" opacity="0.75">inside the Kiirunavaara mine, from 1925</text>
+  <circle cx="610" cy="160" r="15" fill="#f3ecdc" stroke="#8a2b1f" stroke-width="6"/>
+  <text x="636" y="168" font-size="22" font-weight="700" fill="#8a2b1f">LUOSSAVAARA</text>
+  <circle cx="760" cy="560" r="12" fill="#f3ecdc" stroke="#8a2b1f" stroke-width="5"/>
+  <text x="782" y="567" font-size="22" font-weight="700" fill="#8a2b1f">THULE</text>
+  <text x="782" y="587" font-size="14" fill="#1d1b18" opacity="0.75">by Kyrkparken</text>
+
+  <!-- main line stops -->
+  <line x1="230" y1="500" x2="230" y2="482" stroke="#8a2b1f" stroke-width="4"/>
+  <text x="222" y="470" font-size="18" fill="#8a2b1f" text-anchor="end">Bergbanan</text>
+  <line x1="330" y1="500" x2="330" y2="482" stroke="#8a2b1f" stroke-width="4"/>
+  <text x="330" y="470" font-size="18" fill="#8a2b1f" text-anchor="middle">Luossajokk</text>
+  <line x1="430" y1="500" x2="430" y2="518" stroke="#8a2b1f" stroke-width="4"/>
+  <text x="430" y="540" font-size="18" fill="#8a2b1f" text-anchor="middle">Stallgatan</text>
+  <line x1="530" y1="360" x2="548" y2="360" stroke="#8a2b1f" stroke-width="4"/>
+  <text x="558" y="366" font-size="18" fill="#8a2b1f">Södra skolgatan</text>
+  <line x1="530" y1="310" x2="548" y2="310" stroke="#8a2b1f" stroke-width="4"/>
+  <text x="558" y="316" font-size="18" fill="#8a2b1f">Telegrafen</text>
+  <line x1="530" y1="260" x2="548" y2="260" stroke="#8a2b1f" stroke-width="4"/>
+  <text x="558" y="266" font-size="18" fill="#8a2b1f">Idrottsplatsen</text>
+
+  <!-- branch stops -->
+  <line x1="540" y1="500" x2="540" y2="516" stroke="#8a2b1f" stroke-width="3"/>
+  <text x="540" y="538" font-size="18" fill="#8a2b1f" text-anchor="middle">Lombolo</text>
+  <line x1="630" y1="500" x2="630" y2="516" stroke="#8a2b1f" stroke-width="3"/>
+  <text x="630" y="538" font-size="18" fill="#8a2b1f" text-anchor="middle">Sibirien</text>
+
+  <!-- the church -->
+  <text x="500" y="590" font-size="14" fill="#1d1b18" opacity="0.75">Kiruna kyrka, at the Thule end: moved 5 km east</text>
+  <text x="500" y="606" font-size="14" fill="#1d1b18" opacity="0.75">on trailers, 19–20 August 2025</text>
+
+  <!-- legend -->
+  <line x1="70" y1="666" x2="130" y2="666" stroke="#8a2b1f" stroke-width="8" stroke-dasharray="18 8"/>
+  <text x="142" y="672" font-size="16" fill="#1d1b18">tram, 1907–1958 · Thule branch closed 28 January 1955</text>
+  <text x="70" y="690" font-size="13" fill="#1d1b18" opacity="0.7">schematic · belle dubois</text>
+
+  <text x="930" y="666" font-size="18" font-weight="700" fill="#1d1b18" text-anchor="end" letter-spacing="1">LIGNE MORTE No. 6</text>
+  <text x="930" y="688" font-size="15" fill="#1d1b18" text-anchor="end">last run 28 May 1958</text>
+</svg>
