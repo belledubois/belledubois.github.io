@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 700" width="1000" height="700" font-family="'Liberation Sans Narrow','Nimbus Sans Narrow','Arial Narrow',sans-serif">
+  <title>Ligne morte No. 5 — Trondheim, the tram to Lade, last run 12 June 1988</title>
+  <rect width="1000" height="700" fill="#f3ecdc"/>
+  <text x="70" y="92" font-size="56" font-weight="700" fill="#1d1b18">TRONDHEIM</text>
+  <text x="365" y="72" font-size="22" font-weight="700" fill="#1d1b18" letter-spacing="1">LIAN — LADE</text>
+  <text x="365" y="98" font-size="18" fill="#1d1b18">the last tram line in the city, until 1988</text>
+
+  <!-- living: Gråkallbanen, Lian - St. Olavs gate, reopened 1990 -->
+  <polyline points="120,560 220,460 420,460" fill="none" stroke="#1d1b18" stroke-width="3" stroke-linejoin="round"/>
+  <!-- dead: city centre to Lade, closed 12 June 1988 -->
+  <polyline points="420,460 700,460 760,400 760,300 840,220" fill="none" stroke="#8a2b1f" stroke-width="12" stroke-dasharray="26 12" stroke-linejoin="round"/>
+
+  <!-- termini -->
+  <circle cx="840" cy="220" r="15" fill="#f3ecdc" stroke="#8a2b1f" stroke-width="6"/>
+  <text x="866" y="228" font-size="22" font-weight="700" fill="#8a2b1f">LADE</text>
+  <circle cx="120" cy="560" r="7" fill="#f3ecdc" stroke="#1d1b18" stroke-width="3"/>
+  <text x="138" y="590" font-size="22" font-weight="700" fill="#1d1b18">LIAN</text>
+
+  <!-- living stops -->
+  <line x1="170" y1="510" x2="160" y2="500" stroke="#1d1b18" stroke-width="3"/>
+  <text x="150" y="494" font-size="17" fill="#1d1b18" text-anchor="end">Munkvoll</text>
+  <line x1="300" y1="460" x2="300" y2="474" stroke="#1d1b18" stroke-width="3"/>
+  <text x="300" y="494" font-size="17" fill="#1d1b18" text-anchor="middle">Ila</text>
+  <circle cx="420" cy="460" r="7" fill="#f3ecdc" stroke="#1d1b18" stroke-width="3"/>
+  <text x="420" y="494" font-size="17" fill="#1d1b18" text-anchor="middle">St. Olavs gate</text>
+
+  <!-- dead stops -->
+  <line x1="500" y1="460" x2="500" y2="442" stroke="#8a2b1f" stroke-width="4"/>
+  <text x="500" y="434" font-size="18" fill="#8a2b1f" text-anchor="middle">Prinsens gate</text>
+  <line x1="610" y1="460" x2="610" y2="478" stroke="#8a2b1f" stroke-width="4"/>
+  <text x="610" y="500" font-size="18" fill="#8a2b1f" text-anchor="middle">Olav Tryggvasons gate</text>
+  <text x="748" y="452" font-size="18" fill="#8a2b1f">Bakke bru</text>
+  <text x="748" y="470" font-size="14" fill="#1d1b18" opacity="0.7">over the Nidelva</text>
+  <line x1="760" y1="380" x2="780" y2="380" stroke="#8a2b1f" stroke-width="4"/>
+  <text x="786" y="386" font-size="18" fill="#8a2b1f">Buran</text>
+  <line x1="760" y1="320" x2="780" y2="320" stroke="#8a2b1f" stroke-width="4"/>
+  <text x="786" y="326" font-size="18" fill="#8a2b1f">Lademoen</text>
+  <line x1="800" y1="260" x2="786" y2="246" stroke="#8a2b1f" stroke-width="4"/>
+  <text x="780" y="246" font-size="18" fill="#8a2b1f" text-anchor="end">Jarleveien</text>
+
+  <!-- legend -->
+  <line x1="70" y1="640" x2="130" y2="640" stroke="#8a2b1f" stroke-width="8" stroke-dasharray="18 8"/>
+  <text x="142" y="646" font-size="16" fill="#1d1b18">city centre to Lade, to 1988</text>
+  <line x1="340" y1="640" x2="400" y2="640" stroke="#1d1b18" stroke-width="3"/>
+  <text x="412" y="646" font-size="16" fill="#1d1b18">Gråkallbanen today · reopened 1990, owned by 1,400 locals</text>
+  <text x="70" y="690" font-size="13" fill="#1d1b18" opacity="0.7">schematic · belle dubois</text>
+
+  <text x="930" y="666" font-size="18" font-weight="700" fill="#1d1b18" text-anchor="end" letter-spacing="1">LIGNE MORTE No. 5</text>
+  <text x="930" y="688" font-size="15" fill="#1d1b18" text-anchor="end">last tram to Lade: 12 June 1988</text>
+</svg>
