@@ -21,7 +21,9 @@ description: Lignes mortes as A3 print files. Not on sale yet; say which one you
 
 <ul>
   {%- for entry in collections.log %}
+  {%- if not entry.data.noprint %}
   <li><a href="{{ entry.url }}">{{ entry.data.title }}</a> — <a href="mailto:{{ site.email }}?subject=Print%3A%20{{ entry.data.title | urlencode }}">I want this one</a></li>
+  {%- endif %}
   {%- endfor %}
 </ul>
 

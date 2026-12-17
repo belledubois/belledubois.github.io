@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 700" width="1000" height="700" font-family="'Liberation Sans Narrow','Nimbus Sans Narrow','Arial Narrow',sans-serif">
+  <title>Correspondance No. 1 — Dalsenget tram depot, Trondheim: the fire of 10 October 1956, set as a timetable</title>
+  <rect width="1000" height="700" fill="#f3ecdc"/>
+  <text x="70" y="92" font-size="56" font-weight="700" fill="#1d1b18">DALSENGET</text>
+  <text x="380" y="72" font-size="22" font-weight="700" fill="#1d1b18" letter-spacing="1">TRAM DEPOT, TRONDHEIM</text>
+  <text x="380" y="98" font-size="18" fill="#1d1b18">Wednesday 10 October 1956</text>
+  <line x1="70" y1="130" x2="930" y2="130" stroke="#1d1b18" stroke-width="3"/>
+
+  <g font-size="22" fill="#1d1b18">
+    <text x="70" y="180" font-weight="700">04.03</text>
+    <text x="250" y="180">a cleaner sees smoke at the back of the main wing</text>
+    <text x="70" y="225" font-weight="700">04.23</text>
+    <text x="250" y="225">the first call reaches the fire brigade, from a man passing by</text>
+    <text x="250" y="270">26 trams, 16 trailers and one works car burn</text>
+    <text x="250" y="315" fill="#8a2b1f">Sigrid Dahl, 45 · Inger Skjærli, 41 · Harriet Skoglund, 57</text>
+    <text x="250" y="342" font-size="17" fill="#8a2b1f">cleaners, killed when a gas tank exploded</text>
+  </g>
+  <line x1="70" y1="375" x2="930" y2="375" stroke="#1d1b18" stroke-width="1" opacity="0.4"/>
+  <g font-size="22" fill="#1d1b18">
+    <text x="70" y="420" font-weight="700">same day</text>
+    <text x="250" y="420">eleven old trams out of Voldsminde, back in service</text>
+    <text x="70" y="465" font-weight="700">same week</text>
+    <text x="250" y="465">eight buses lent by Oslo</text>
+    <text x="70" y="510" font-weight="700">after</text>
+    <text x="250" y="510">trolleybuses proposed. Refused. Depot rebuilt, 28 new trams</text>
+    <text x="70" y="555" font-weight="700">1984</text>
+    <text x="250" y="555">council votes to turn it into a "techno stable"</text>
+    <text x="70" y="600" font-weight="700">now</text>
+    <text x="250" y="600">offices</text>
+  </g>
+
+  <text x="70" y="690" font-size="13" fill="#1d1b18" opacity="0.7">indicateur · belle dubois</text>
+  <text x="930" y="666" font-size="18" font-weight="700" fill="#1d1b18" text-anchor="end" letter-spacing="1">CORRESPONDANCE No. 1</text>
+  <text x="930" y="688" font-size="15" fill="#1d1b18" text-anchor="end">see ligne morte No. 5</text>
+</svg>
