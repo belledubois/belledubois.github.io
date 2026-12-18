@@ -3,6 +3,8 @@ export default function (eleventyConfig) {
   eleventyConfig.addPassthroughCopy("src/css");
   eleventyConfig.addPassthroughCopy("src/img");
   eleventyConfig.addPassthroughCopy("src/files");
+  // IndexNow ownership key (public by design), 2026-12-18.
+  eleventyConfig.addPassthroughCopy("src/d63766e35137ea83aaa384865ff3f508.txt");
 
   // CNAME tells GitHub Pages the custom domain. It was held back until
   // belledubois.com's DNS pointed at Pages (2026-12-11): shipped earlier, it

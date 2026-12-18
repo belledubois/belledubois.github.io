@@ -12,7 +12,14 @@
     <meta property="og:title" content="{% if title %}{{ title }}{% else %}{{ site.name }}{% endif %}" />
     <meta property="og:description" content="{{ description or site.description }}" />
     <meta property="og:url" content="{{ site.url }}{{ page.url }}" />
-    <meta name="twitter:card" content="summary" />
+    {#- Link previews can't use SVG: each drawing has a PNG twin in /img/og/.
+        Pages without a drawing show the calendar. -#}
+    {%- if image %}
+    <meta property="og:image" content="{{ site.url }}{{ image | replace("/img/", "/img/og/") | replace(".svg", ".png") }}" />
+    {%- else %}
+    <meta property="og:image" content="{{ site.url }}/img/derniers-jours-2027.png" />
+    {%- endif %}
+    <meta name="twitter:card" content="summary_large_image" />
 
     <link rel="stylesheet" href="/css/style.css" />
     <link rel="alternate" type="application/atom+xml" title="{{ site.name }} — Log" href="/feed.xml" />
