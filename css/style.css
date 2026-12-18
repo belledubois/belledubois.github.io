@@ -363,3 +363,7 @@ img { max-width: 100%; height: auto; }
 .days small {
   color: var(--muted);
 }
+
+.days td:first-child {
+  white-space: nowrap;
+}
