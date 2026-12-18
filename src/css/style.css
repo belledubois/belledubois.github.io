@@ -337,3 +337,29 @@ hr {
 }
 
 img { max-width: 100%; height: auto; }
+
+/* ---------- calendar table ---------- */
+
+.table-scroll {
+  overflow-x: auto;
+  margin-bottom: 1.5rem;
+}
+
+.days {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9375rem;
+  line-height: 1.4;
+}
+
+.days th,
+.days td {
+  padding: 0.4rem 0.75rem 0.4rem 0;
+  border-bottom: 1px solid var(--rule);
+  text-align: left;
+  vertical-align: top;
+}
+
+.days small {
+  color: var(--muted);
+}

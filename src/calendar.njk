@@ -1,0 +1,50 @@
+---
+layout: base.njk
+title: Derniers jours 2027
+description: A free A3 wall calendar for 2027 with 82 last-tram days marked on the dates they happened. PDF to print, or add the days to your phone.
+permalink: /calendar/
+---
+
+<h1>Derniers jours 2027</h1>
+
+<p class="lede">A wall calendar. Twelve lines, one stop a day, and a red circle on every day a tram somewhere ran for the last time.</p>
+
+<p><a href="/files/derniers-jours-2027-A3.pdf"><img src="/img/derniers-jours-2027.png" alt="Wall calendar for 2027 on cream paper. Each month is a vertical black line with a tick for every day. Open oxblood circles mark 82 last-tram days, with city and year beside them: Swansea 1960 on 5 January, Napier 1931 on 3 February, Paris 1937 on 14 March, Sheffield 1960 on 8 October, Verviers 1969 and Bergen 1965 on 31 December. All dates are listed in the table below." width="1680" height="1188"></a></p>
+
+<p>
+  <strong><a href="/files/derniers-jours-2027-A3.pdf">Print it: A3 PDF</a></strong>, 80 kB, free. Copy shops do A3 for small change. On A4 you'll need good eyes.<br>
+  <strong><a href="/files/derniers-jours.ics">Put it in your phone: .ics file</a></strong>. All 82, every year, as all-day entries that don't mark you busy.
+</p>
+
+<p>
+  I left out Cardiff, Brighton, Portsmouth and Biel. Their sources disagree
+  with each other about the day, by a day or by a month, and I'm not printing
+  a circle I can't stand behind. If you have the newspaper, <a href="mailto:{{ site.email }}?subject=Dernier%20jour">send me the date</a>.
+</p>
+
+<p>
+  Same address if your city is missing. There are plenty of empty days and
+  there will be a 2028.
+</p>
+
+<h2>The 82</h2>
+
+<div class="table-scroll">
+<table class="days">
+  <thead><tr><th>Day</th><th>Last tram</th><th>Checked against</th></tr></thead>
+  <tbody>
+  {%- for r in lastdays %}
+  <tr><td>{{ r.d }} {{ r.month }} {{ r.year }}</td><td>{{ r.name }}{% if r.note %}<br><small>{{ r.note }}</small>{% endif %}</td><td><small>{{ r.src }}</small></td></tr>
+  {%- endfor %}
+  </tbody>
+</table>
+</div>
+
+<p class="muted">
+  <small>"Country list" is Wikipedia's <em>List of town tramway systems</em>
+  for that country; "city article" is the Wikipedia article on that city's
+  trams, or its operator. The Swedish society's list is at
+  sparvagssallskapet.se. A closing here means the end of that city's old
+  system, unless the note says otherwise. Several have built a new one since, which proves my point. Read on
+  18 December 2026.</small>
+</p>
