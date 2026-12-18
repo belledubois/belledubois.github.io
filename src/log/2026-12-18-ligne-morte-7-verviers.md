@@ -23,7 +23,7 @@ come in.
 One of the drivers talked to the paper in 2018. He was 85. If a car was badly
 parked on your track you counted paving stones: three between the rail and the
 bumper and you could get past. Once on the place du Marché there weren't three,
-so he and the passengers picked up the car, a 2CV, and the bumper came off.
+so he and the passengers tried to shift the car, a 2CV, and the bumper came off.
 
 He drove buses after that, until 1991. He said they shut you in a glass cage.
 
