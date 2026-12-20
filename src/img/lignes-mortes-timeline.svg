@@ -1,25 +1,27 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 606" width="1000" height="606" font-family="'Liberation Sans Narrow','Arial Narrow',sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 668" width="1000" height="668" font-family="'Liberation Sans Narrow','Arial Narrow',sans-serif">
 <title>Lignes mortes: each dashed line runs until the day its last car ran</title>
-<rect width="1000" height="606" fill="#f3ecdc"/>
-<line x1="135" y1="24" x2="135" y2="550" stroke="#1d1b18" opacity="0.18"/><text x="135" y="580" font-size="24" fill="#1d1b18" opacity="0.7" text-anchor="middle">1940</text>
-<line x1="240" y1="24" x2="240" y2="550" stroke="#1d1b18" opacity="0.18"/><text x="240" y="580" font-size="24" fill="#1d1b18" opacity="0.7" text-anchor="middle">1950</text>
-<line x1="345" y1="24" x2="345" y2="550" stroke="#1d1b18" opacity="0.18"/><text x="345" y="580" font-size="24" fill="#1d1b18" opacity="0.7" text-anchor="middle">1960</text>
-<line x1="450" y1="24" x2="450" y2="550" stroke="#1d1b18" opacity="0.18"/><text x="450" y="580" font-size="24" fill="#1d1b18" opacity="0.7" text-anchor="middle">1970</text>
-<line x1="555" y1="24" x2="555" y2="550" stroke="#1d1b18" opacity="0.18"/><text x="555" y="580" font-size="24" fill="#1d1b18" opacity="0.7" text-anchor="middle">1980</text>
+<rect width="1000" height="668" fill="#f3ecdc"/>
+<line x1="135" y1="24" x2="135" y2="612" stroke="#1d1b18" opacity="0.18"/><text x="135" y="642" font-size="24" fill="#1d1b18" opacity="0.7" text-anchor="middle">1940</text>
+<line x1="240" y1="24" x2="240" y2="612" stroke="#1d1b18" opacity="0.18"/><text x="240" y="642" font-size="24" fill="#1d1b18" opacity="0.7" text-anchor="middle">1950</text>
+<line x1="345" y1="24" x2="345" y2="612" stroke="#1d1b18" opacity="0.18"/><text x="345" y="642" font-size="24" fill="#1d1b18" opacity="0.7" text-anchor="middle">1960</text>
+<line x1="450" y1="24" x2="450" y2="612" stroke="#1d1b18" opacity="0.18"/><text x="450" y="642" font-size="24" fill="#1d1b18" opacity="0.7" text-anchor="middle">1970</text>
+<line x1="555" y1="24" x2="555" y2="612" stroke="#1d1b18" opacity="0.18"/><text x="555" y="642" font-size="24" fill="#1d1b18" opacity="0.7" text-anchor="middle">1980</text>
 <line x1="0" y1="52" x2="92" y2="52" stroke="#8a2b1f" stroke-width="10" stroke-dasharray="22 10"/><circle cx="105" cy="52" r="12" fill="#f3ecdc" stroke="#8a2b1f" stroke-width="5"/>
 <text x="129" y="61" font-size="26" fill="#1d1b18"><tspan font-weight="700">3</tspan>  Paris 123/124  <tspan fill="#8a2b1f">14 III 1937</tspan></text>
 <line x1="0" y1="114" x2="314" y2="114" stroke="#8a2b1f" stroke-width="10" stroke-dasharray="22 10"/><circle cx="328" cy="114" r="12" fill="#f3ecdc" stroke="#8a2b1f" stroke-width="5"/>
 <text x="352" y="123" font-size="26" fill="#1d1b18"><tspan font-weight="700">6</tspan>  Kiruna  <tspan fill="#8a2b1f">28 V 1958</tspan></text>
-<line x1="0" y1="176" x2="394" y2="176" stroke="#8a2b1f" stroke-width="10" stroke-dasharray="22 10"/><circle cx="407" cy="176" r="12" fill="#f3ecdc" stroke="#8a2b1f" stroke-width="5"/>
-<text x="431" y="185" font-size="26" fill="#1d1b18"><tspan font-weight="700">8</tspan>  Bergen 1  <tspan fill="#8a2b1f">31 XII 1965</tspan></text>
-<line x1="0" y1="238" x2="414" y2="238" stroke="#8a2b1f" stroke-width="10" stroke-dasharray="22 10"/><circle cx="427" cy="238" r="12" fill="#f3ecdc" stroke="#8a2b1f" stroke-width="5"/>
-<text x="451" y="247" font-size="26" fill="#1d1b18"><tspan font-weight="700">1</tspan>  Liège 1  <tspan fill="#8a2b1f">XI 1967</tspan></text>
-<line x1="0" y1="300" x2="436" y2="300" stroke="#8a2b1f" stroke-width="10" stroke-dasharray="22 10"/><circle cx="449" cy="300" r="12" fill="#f3ecdc" stroke="#8a2b1f" stroke-width="5"/>
-<text x="473" y="309" font-size="26" fill="#1d1b18"><tspan font-weight="700">7</tspan>  Verviers  <tspan fill="#8a2b1f">31 XII 1969</tspan></text>
-<line x1="0" y1="362" x2="454" y2="362" stroke="#8a2b1f" stroke-width="10" stroke-dasharray="22 10"/><circle cx="468" cy="362" r="12" fill="#f3ecdc" stroke="#8a2b1f" stroke-width="5"/>
-<text x="492" y="371" font-size="26" fill="#1d1b18"><tspan font-weight="700">2</tspan>  Liège 12  <tspan fill="#8a2b1f">2 IX 1971</tspan></text>
-<line x1="0" y1="424" x2="456" y2="424" stroke="#8a2b1f" stroke-width="10" stroke-dasharray="22 10"/><circle cx="469" cy="424" r="12" fill="#f3ecdc" stroke="#8a2b1f" stroke-width="5"/>
-<text x="493" y="433" font-size="26" fill="#1d1b18"><tspan font-weight="700">4</tspan>  Liège 10  <tspan fill="#8a2b1f">9 XI 1971</tspan></text>
-<line x1="0" y1="486" x2="630" y2="486" stroke="#8a2b1f" stroke-width="10" stroke-dasharray="22 10"/><circle cx="643" cy="486" r="12" fill="#f3ecdc" stroke="#8a2b1f" stroke-width="5"/>
-<text x="667" y="495" font-size="26" fill="#1d1b18"><tspan font-weight="700">5</tspan>  Trondheim, Lade  <tspan fill="#8a2b1f">12 VI 1988</tspan></text>
+<line x1="0" y1="176" x2="332" y2="176" stroke="#8a2b1f" stroke-width="10" stroke-dasharray="22 10"/><circle cx="345" cy="176" r="12" fill="#f3ecdc" stroke="#8a2b1f" stroke-width="5"/>
+<text x="369" y="185" font-size="26" fill="#1d1b18"><tspan font-weight="700">9</tspan>  Swansea, Mumbles  <tspan fill="#8a2b1f">5 I 1960</tspan></text>
+<line x1="0" y1="238" x2="394" y2="238" stroke="#8a2b1f" stroke-width="10" stroke-dasharray="22 10"/><circle cx="407" cy="238" r="12" fill="#f3ecdc" stroke="#8a2b1f" stroke-width="5"/>
+<text x="431" y="247" font-size="26" fill="#1d1b18"><tspan font-weight="700">8</tspan>  Bergen 1  <tspan fill="#8a2b1f">31 XII 1965</tspan></text>
+<line x1="0" y1="300" x2="414" y2="300" stroke="#8a2b1f" stroke-width="10" stroke-dasharray="22 10"/><circle cx="427" cy="300" r="12" fill="#f3ecdc" stroke="#8a2b1f" stroke-width="5"/>
+<text x="451" y="309" font-size="26" fill="#1d1b18"><tspan font-weight="700">1</tspan>  Liège 1  <tspan fill="#8a2b1f">XI 1967</tspan></text>
+<line x1="0" y1="362" x2="436" y2="362" stroke="#8a2b1f" stroke-width="10" stroke-dasharray="22 10"/><circle cx="449" cy="362" r="12" fill="#f3ecdc" stroke="#8a2b1f" stroke-width="5"/>
+<text x="473" y="371" font-size="26" fill="#1d1b18"><tspan font-weight="700">7</tspan>  Verviers  <tspan fill="#8a2b1f">31 XII 1969</tspan></text>
+<line x1="0" y1="424" x2="454" y2="424" stroke="#8a2b1f" stroke-width="10" stroke-dasharray="22 10"/><circle cx="468" cy="424" r="12" fill="#f3ecdc" stroke="#8a2b1f" stroke-width="5"/>
+<text x="492" y="433" font-size="26" fill="#1d1b18"><tspan font-weight="700">2</tspan>  Liège 12  <tspan fill="#8a2b1f">2 IX 1971</tspan></text>
+<line x1="0" y1="486" x2="456" y2="486" stroke="#8a2b1f" stroke-width="10" stroke-dasharray="22 10"/><circle cx="469" cy="486" r="12" fill="#f3ecdc" stroke="#8a2b1f" stroke-width="5"/>
+<text x="493" y="495" font-size="26" fill="#1d1b18"><tspan font-weight="700">4</tspan>  Liège 10  <tspan fill="#8a2b1f">9 XI 1971</tspan></text>
+<line x1="0" y1="548" x2="630" y2="548" stroke="#8a2b1f" stroke-width="10" stroke-dasharray="22 10"/><circle cx="643" cy="548" r="12" fill="#f3ecdc" stroke="#8a2b1f" stroke-width="5"/>
+<text x="667" y="557" font-size="26" fill="#1d1b18"><tspan font-weight="700">5</tspan>  Trondheim, Lade  <tspan fill="#8a2b1f">12 VI 1988</tspan></text>
 </svg>

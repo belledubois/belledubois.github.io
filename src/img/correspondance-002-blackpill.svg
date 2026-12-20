@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 700" width="1000" height="700" font-family="'Liberation Sans Narrow','Nimbus Sans Narrow','Arial Narrow',sans-serif">
+  <title>Correspondance No. 2 — Blackpill substation, Swansea, set as a timetable</title>
+  <rect width="1000" height="700" fill="#f3ecdc"/>
+  <text x="70" y="92" font-size="56" font-weight="700" fill="#1d1b18">BLACKPILL</text>
+  <text x="356" y="72" font-size="22" font-weight="700" fill="#1d1b18" letter-spacing="1">SUBSTATION AND STATION, SWANSEA</text>
+  <text x="356" y="98" font-size="18" fill="#1d1b18">2 miles 72 chains from Rutland Street</text>
+  <line x1="70" y1="130" x2="930" y2="130" stroke="#1d1b18" stroke-width="3"/>
+  <g font-size="22" fill="#1d1b18">
+    <g font-weight="700">
+      <text x="70" y="180">1927</text><text x="70" y="228">2 March 1929</text><text x="70" y="276">the war</text><text x="70" y="324">5 January 1960</text>
+      <text x="70" y="372">after</text><text x="70" y="420">May 2000</text><text x="70" y="468">now</text>
+    </g>
+    <text x="250" y="180">built, round arches, two rotary converters, nobody on duty</text>
+    <text x="250" y="228">full electric service</text>
+    <text x="250" y="276">camouflage paint</text>
+    <text x="250" y="324" fill="#8a2b1f">last train</text>
+    <text x="250" y="372">storage. Down for demolition. Not demolished</text>
+    <text x="250" y="420">application: conversion to café</text>
+    <text x="250" y="468">café. The name is still over the canopy</text>
+  </g>
+  <line x1="70" y1="505" x2="930" y2="505" stroke="#1d1b18" stroke-width="1" opacity="0.4"/>
+  <text x="70" y="550" font-size="22" font-weight="700" fill="#1d1b18">VOLTS</text>
+  <g font-size="22" fill="#8a2b1f" font-weight="700"><text x="250" y="550">450</text><text x="400" y="550">600</text><text x="550" y="550">650</text><text x="700" y="550">660</text></g>
+  <g font-size="15" fill="#1d1b18"><text x="250" y="572">J. W. Burr</text><text x="400" y="572">the bus company</text><text x="550" y="572">the Royal Commission</text><text x="700" y="572">History Points</text></g>
+  <text x="70" y="690" font-size="13" fill="#1d1b18" opacity="0.7">indicateur · belle dubois</text>
+  <text x="930" y="666" font-size="18" font-weight="700" fill="#1d1b18" text-anchor="end" letter-spacing="1">CORRESPONDANCE No. 2</text>
+  <text x="930" y="688" font-size="15" fill="#1d1b18" text-anchor="end">see ligne morte No. 9</text>
+</svg>
