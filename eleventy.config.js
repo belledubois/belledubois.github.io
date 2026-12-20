@@ -39,6 +39,15 @@ export default function (eleventyConfig) {
     return d.toISOString().slice(0, 10);
   });
 
+  // Drawings are unreadable at phone width: tap one to open the SVG itself.
+  eleventyConfig.addTransform("zoomDrawings", function (content) {
+    if (!(this.page.outputPath || "").endsWith(".html")) return content;
+    return content.replace(
+      /(?<!<a [^>]*>)<img src="(\/img\/[^"]+\.svg)"[^>]*>/g,
+      (img, src) => `<a href="${src}">${img}</a>`,
+    );
+  });
+
   return {
     dir: {
       input: "src",
