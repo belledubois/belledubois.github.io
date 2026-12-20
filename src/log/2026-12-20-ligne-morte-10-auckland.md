@@ -1,7 +1,7 @@
 ---
 title: "No. 10 — Auckland, Queen Street to Epsom"
 date: 2026-12-20T03:20:00
-summary: 29 December 1956. The tram had I AM THE LAST TRAM on its windows. Then it went to the beach for fifty years.
+summary: 29 December 1956. The tram had I AM THE LAST TRAM on its windows. Later it was a beach house.
 image: /img/ligne-morte-010-auckland.svg
 ---
 
@@ -27,8 +27,8 @@ transport board gave it to him: 24 years old, newly married, no money, owner
 of a fifteen-ton tram. It's No. 253 and it still exists.
 
 The others were stripped and the bodies sold off as sheds, greenhouses and
-holiday homes. 242 went to Turakina Beach, near Whanganui, and was somebody's
-beach house. It was demolished in 2006.
+holiday homes. 242 went to Turakina Beach, near Whanganui, and was used as a
+holiday home. It was demolished in 2006.
 
 In Swansea they called theirs
 [rock and roll to paradise](/log/ligne-morte-9-swansea-mumbles/). Same decade,
