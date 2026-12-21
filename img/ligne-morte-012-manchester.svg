@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 700" width="1000" height="700" font-family="'Liberation Sans Narrow','Nimbus Sans Narrow','Arial Narrow',sans-serif">
+  <title>Ligne morte No. 12 — Manchester 35, Exchange to Hazel Grove, last run 10 January 1949</title>
+  <rect width="1000" height="700" fill="#f3ecdc"/>
+  <text x="70" y="92" font-size="56" font-weight="700" fill="#1d1b18">MANCHESTER 35</text>
+  <text x="480" y="72" font-size="22" font-weight="700" fill="#1d1b18" letter-spacing="1">AND THE NUMBER 1007, TWICE</text>
+  <text x="480" y="98" font-size="18" fill="#1d1b18">Exchange–Stockport–Hazel Grove</text>
+
+  <!-- Stockport's own trams, one more year -->
+  <polyline points="444,430 599,585 838,585" fill="none" stroke="#1d1b18" stroke-width="5" stroke-dasharray="14 9" stroke-linejoin="round" opacity="0.6"/>
+  <text x="630" y="609" font-size="14" fill="#1d1b18" opacity="0.8">Stockport’s own trams, until 14 January 1950</text>
+
+  <!-- the procession -->
+  <polyline points="250,208 250,436" fill="none" stroke="#8a2b1f" stroke-width="6" stroke-dasharray="14 8"/>
+  <circle cx="250" cy="447" r="11" fill="#f3ecdc" stroke="#8a2b1f" stroke-width="5"/>
+  <text x="250" y="482" font-size="20" font-weight="700" fill="#8a2b1f" text-anchor="middle">BIRCHFIELDS ROAD</text>
+  <text x="250" y="501" font-size="14" fill="#1d1b18" opacity="0.8" text-anchor="middle">depot. Four trams, 1007 last, Monday 10 January 1949</text>
+
+  <!-- the 35 -->
+  <polyline points="112,190 250,190 620,560 842,560" fill="none" stroke="#8a2b1f" stroke-width="12" stroke-dasharray="26 12" stroke-linejoin="round"/>
+  <g stroke="#8a2b1f" stroke-width="4">
+    <line x1="250" y1="190" x2="250" y2="164"/>
+    <line x1="292" y1="232" x2="312" y2="212"/>
+    <line x1="334" y1="274" x2="354" y2="254"/>
+    <line x1="376" y1="316" x2="396" y2="296"/>
+    <line x1="418" y1="358" x2="438" y2="338"/>
+    <line x1="460" y1="400" x2="480" y2="380"/>
+    <line x1="502" y1="442" x2="522" y2="422"/>
+    <line x1="572" y1="512" x2="592" y2="492"/>
+  </g>
+  <circle cx="102" cy="190" r="15" fill="#f3ecdc" stroke="#8a2b1f" stroke-width="6"/>
+  <circle cx="850" cy="560" r="15" fill="#f3ecdc" stroke="#8a2b1f" stroke-width="6"/>
+  <g font-size="18" fill="#8a2b1f">
+    <text x="258" y="163">Piccadilly</text>
+    <text x="318" y="214">London Road Station</text>
+    <text x="360" y="256">Ardwick Green</text>
+    <text x="402" y="298">Longsight</text>
+    <text x="444" y="340">Levenshulme</text>
+    <text x="486" y="382">Lloyd Road</text>
+    <text x="528" y="424">Heaton Chapel</text>
+    <text x="598" y="494">Stockport, Mersey Square</text>
+  </g>
+  <text x="572" y="381" font-size="14" fill="#1d1b18" opacity="0.8">Manchester ends here</text>
+  <text x="70" y="228" font-size="22" font-weight="700" fill="#8a2b1f">EXCHANGE</text>
+  <text x="850" y="532" font-size="22" font-weight="700" fill="#8a2b1f" text-anchor="middle">HAZEL GROVE</text>
+
+  <!-- 1992 -->
+  <polyline points="190,156 190,254 130,314 130,346" fill="none" stroke="#1d1b18" stroke-width="4" stroke-linejoin="round"/>
+  <circle cx="190" cy="148" r="8" fill="#f3ecdc" stroke="#1d1b18" stroke-width="4"/>
+  <circle cx="130" cy="354" r="8" fill="#f3ecdc" stroke="#1d1b18" stroke-width="4"/>
+  <text x="172" y="154" font-size="16" font-weight="700" fill="#1d1b18" text-anchor="end">VICTORIA</text>
+  <text x="112" y="360" font-size="16" font-weight="700" fill="#1d1b18" text-anchor="end">G-MEX</text>
+  <text x="70" y="384" font-size="14" fill="#1d1b18" opacity="0.8">1007 again, 27 April 1992</text>
+
+  <line x1="70" y1="594" x2="130" y2="594" stroke="#8a2b1f" stroke-width="8" stroke-dasharray="18 8"/>
+  <text x="142" y="600" font-size="16" fill="#1d1b18">the 35, last in service 9 January 1949</text>
+  <line x1="70" y1="618" x2="130" y2="618" stroke="#8a2b1f" stroke-width="5" stroke-dasharray="12 8"/>
+  <text x="142" y="624" font-size="16" fill="#1d1b18">the procession</text>
+  <line x1="70" y1="642" x2="130" y2="642" stroke="#1d1b18" stroke-width="4"/>
+  <text x="142" y="648" font-size="16" fill="#1d1b18">running now</text>
+  <text x="70" y="690" font-size="13" fill="#1d1b18" opacity="0.7">schematic · belle dubois</text>
+  <text x="930" y="666" font-size="18" font-weight="700" fill="#1d1b18" text-anchor="end" letter-spacing="1">LIGNE MORTE No. 12</text>
+  <text x="930" y="688" font-size="15" fill="#1d1b18" text-anchor="end">last run 10 January 1949</text>
+</svg>
