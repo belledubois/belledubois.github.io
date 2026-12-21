@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 700" width="1000" height="700" font-family="'Liberation Sans Narrow','Nimbus Sans Narrow','Arial Narrow',sans-serif">
+  <title>Ligne morte No. 11 — Lausanne 7/9, Renens to La Rosiaz, last run 6 January 1964</title>
+  <rect width="1000" height="700" fill="#f3ecdc"/>
+  <text x="70" y="92" font-size="56" font-weight="700" fill="#1d1b18">LAUSANNE 7/9</text>
+  <text x="424" y="72" font-size="22" font-weight="700" fill="#1d1b18" letter-spacing="1">THE LAST ONE LEFT</text>
+  <text x="424" y="98" font-size="18" fill="#1d1b18">Renens–La Rosiaz, by way of Saint-François</text>
+
+  <!-- the new line 5, alive -->
+  <polyline points="110,300 158,300 318,460 478,460" fill="none" stroke="#1d1b18" stroke-width="4" stroke-linejoin="round"/>
+  <g stroke="#1d1b18" stroke-width="3">
+    <line x1="150" y1="300" x2="150" y2="314"/>
+    <line x1="186" y1="328" x2="176" y2="338"/>
+    <line x1="214" y1="356" x2="204" y2="366"/>
+    <line x1="242" y1="384" x2="232" y2="394"/>
+    <line x1="270" y1="412" x2="260" y2="422"/>
+    <line x1="298" y1="440" x2="288" y2="450"/>
+    <line x1="350" y1="460" x2="350" y2="474"/>
+    <line x1="410" y1="460" x2="410" y2="474"/>
+  </g>
+  <circle cx="102" cy="300" r="9" fill="#f3ecdc" stroke="#1d1b18" stroke-width="4"/>
+  <circle cx="486" cy="460" r="9" fill="#f3ecdc" stroke="#1d1b18" stroke-width="4"/>
+  <text x="498" y="494" font-size="18" font-weight="700" fill="#1d1b18" text-anchor="end">LAUSANNE-FLON</text>
+  <text x="70" y="452" font-size="16" fill="#1d1b18">line 5, ten stops,</text>
+  <text x="70" y="471" font-size="16" fill="#1d1b18">since 13 December 2026</text>
+
+  <!-- the 7/9, dead -->
+  <polyline points="110,250 180,250 340,410 470,410 500,440 600,440 780,260 890,260" fill="none" stroke="#8a2b1f" stroke-width="12" stroke-dasharray="26 12" stroke-linejoin="round"/>
+  <g stroke="#8a2b1f" stroke-width="4">
+    <line x1="210" y1="280" x2="230" y2="260"/>
+    <line x1="265" y1="335" x2="285" y2="315"/>
+    <line x1="320" y1="390" x2="340" y2="370"/>
+    <line x1="455" y1="410" x2="455" y2="384"/>
+    <line x1="578" y1="440" x2="578" y2="466"/>
+    <line x1="664" y1="376" x2="684" y2="396"/>
+    <line x1="744" y1="296" x2="764" y2="316"/>
+    <line x1="815" y1="260" x2="815" y2="286"/>
+  </g>
+  <circle cx="102" cy="250" r="15" fill="#f3ecdc" stroke="#8a2b1f" stroke-width="6"/>
+  <circle cx="898" cy="260" r="15" fill="#f3ecdc" stroke="#8a2b1f" stroke-width="6"/>
+  <g font-size="18" fill="#8a2b1f">
+    <text x="236" y="262">Croisée</text>
+    <text x="291" y="317">Malley</text>
+    <text x="346" y="372">Prélaz</text>
+    <text x="440" y="375">Chauderon</text>
+    <text x="566" y="486">Saint-François</text>
+    <text x="692" y="406">Place de l’Ours</text>
+    <text x="772" y="328">Pont-de-Chailly</text>
+    <text x="815" y="305">Chailly-Village</text>
+  </g>
+  <text x="84" y="222" font-size="22" font-weight="700" fill="#8a2b1f">RENENS</text>
+  <text x="916" y="216" font-size="22" font-weight="700" fill="#8a2b1f" text-anchor="end">LA ROSIAZ</text>
+  <text x="916" y="234" font-size="14" fill="#1d1b18" opacity="0.8" text-anchor="end">official last tram 16.09, real last tram 19.37</text>
+  <text x="346" y="353" font-size="14" fill="#1d1b18" opacity="0.8">depot, 19.58</text>
+  <text x="566" y="504" font-size="14" fill="#1d1b18" opacity="0.8">“On n’a jamais vu ça!”</text>
+
+  <line x1="70" y1="618" x2="130" y2="618" stroke="#8a2b1f" stroke-width="8" stroke-dasharray="18 8"/>
+  <text x="142" y="624" font-size="16" fill="#1d1b18">trams 171 and 127, metre gauge</text>
+  <line x1="70" y1="642" x2="130" y2="642" stroke="#1d1b18" stroke-width="4"/>
+  <text x="142" y="648" font-size="16" fill="#1d1b18">running now, 1,435 mm</text>
+  <text x="70" y="690" font-size="13" fill="#1d1b18" opacity="0.7">schematic · belle dubois</text>
+  <text x="930" y="666" font-size="18" font-weight="700" fill="#1d1b18" text-anchor="end" letter-spacing="1">LIGNE MORTE No. 11</text>
+  <text x="930" y="688" font-size="15" fill="#1d1b18" text-anchor="end">last run 6 January 1964</text>
+</svg>

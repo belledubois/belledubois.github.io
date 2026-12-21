@@ -34,6 +34,9 @@ export default function (eleventyConfig) {
     });
   });
 
+  // "No. 9 — Swansea…" -> "9"; lets the departures board link to a drawing.
+  eleventyConfig.addFilter("drawnNo", (t) => (/^No\. (\d+)/.exec(t || "") || [])[1]);
+
   eleventyConfig.addFilter("isoDate", (value) => {
     const d = value instanceof Date ? value : new Date(`${value}T00:00:00Z`);
     return d.toISOString().slice(0, 10);

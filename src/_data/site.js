@@ -17,6 +17,7 @@ export default {
   github: "belledubois",
   nav: [
     { label: "Lignes mortes", url: "/log/" },
+    { label: "Départs", url: "/tableau/" },
     { label: "Calendar", url: "/calendar/" },
     { label: "Prints", url: "/prints/" },
     { label: "Colophon", url: "/colophon/" },

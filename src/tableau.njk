@@ -1,0 +1,104 @@
+---
+layout: base.njk
+title: Départs
+description: A departures board for last trams. The next one is always the next anniversary. Every service is cancelled.
+image: /img/tableau.svg
+permalink: /tableau/
+---
+<style>
+.board{--c:clamp(10.5px,2.95vw,21px);width:min(58rem,calc(100vw - 1.5rem));position:relative;left:50%;transform:translateX(-50%);background:#161512;color:#f3ecdc;padding:calc(var(--c)*1.1) calc(var(--c)*.9);border-radius:4px;font-family:"Liberation Sans Narrow","Arial Narrow",var(--sans);margin:0 0 1.25rem}
+.board header{display:flex;justify-content:space-between;align-items:baseline;font-weight:700;font-size:calc(var(--c)*1.5);letter-spacing:.04em;margin-bottom:calc(var(--c)*.7)}
+.board time{font-variant-numeric:tabular-nums}
+.row{display:flex;gap:calc(var(--c)*.75);margin-top:calc(var(--c)*.3);color:inherit;text-decoration:none}
+.row:hover .f,.row:focus-visible .f{background:#3a3630}
+.w{display:flex;gap:1px}
+.f{display:block;width:var(--c);height:calc(var(--c)*1.65);line-height:calc(var(--c)*1.65);text-align:center;font-size:calc(var(--c)*1.2);font-weight:700;border-radius:2px;background:linear-gradient(#2b2924 0 49%,#0c0b0a 49% 52%,#24221e 52%)}
+.y .f{color:#e8b04a}.r .f{color:#e0745f}
+@media(max-width:44rem){.r{display:none!important}.board{--c:clamp(8.5px,3vw,21px)}}
+.ctl button{font:inherit;font-size:.9rem;color:var(--ink);background:none;border:1px solid var(--muted);border-radius:3px;padding:.3rem .8rem;margin-right:.5rem;cursor:pointer}
+</style>
+
+<h1>Départs</h1>
+<p class="lede" id="next">The next last tram, and the ones after it.</p>
+
+<div class="board" id="board"><header><span>DÉPARTS</span><time id="clock"></time></header><div id="rows"></div></div>
+<noscript><p>The board needs JavaScript. The <a href="/calendar/">calendar</a> has the same list on paper.</p></noscript>
+
+<p class="ctl"><button id="more">Next page</button><button id="hold" aria-pressed="false">Hold</button><button id="snd" aria-pressed="false">Clatter</button></p>
+
+<p>
+  {{ lastdays | length }} last trams, sorted by whose anniversary comes next. The yellow column is
+  the year. Red ones I've drawn; press the row. On the day itself the board says so.
+</p>
+<p>
+  It works full-screen on a spare monitor, if you have a hallway that deserves it.
+  The same dates are a <a href="/calendar/">wall calendar</a>, free.
+  Your city's missing? <a href="mailto:{{ site.email }}?subject=Dernier%20jour">Send me the day</a>.
+</p>
+
+<script id="d" type="application/json">[{% for r in lastdays %}{{ [r.m, r.d, r.year, r.name, r.note] | dump | safe }}{% if not loop.last %},{% endif %}{% endfor %}]</script>
+<script id="p" type="application/json">{ {%- for e in collections.log %}{% set n = e.data.title | drawnNo %}{% if n %}"{{ n }}":"{{ e.url }}",{% endif %}{% endfor %}"0":""}</script>
+<script>
+(() => {
+  const $ = i => document.getElementById(i), data = JSON.parse($('d').textContent), posts = JSON.parse($('p').textContent);
+  const calm = matchMedia('(prefers-reduced-motion: reduce)').matches, N = 10, DAY = 864e5;
+  const AZ = " ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789'-,.", two = n => String(n).padStart(2, '0');
+  let today, list, page = 0, held = calm, ac;
+  function sort() {
+    const n = new Date(); today = n.toDateString();
+    const t0 = Date.UTC(n.getFullYear(), n.getMonth(), n.getDate());
+    list = data.map(([m, d, y, name, note]) => {
+      let t = Date.UTC(n.getFullYear(), m - 1, d); if (t < t0) t = Date.UTC(n.getFullYear() + 1, m - 1, d);
+      const no = (note.match(/Ligne morte No\. (\d+)/) || [])[1];
+      return { m, d, y, name, no, url: no && posts[no], days: Math.round((t - t0) / DAY) };
+    }).sort((a, b) => a.days - b.days || a.y - b.y);
+    const first = list.filter(x => x.days === list[0].days), k = first[0].days;
+    const names = first.map(x => x.name + ' ' + x.y).join(' and ');
+    $('next').textContent = k === 0 ? 'Today: ' + names + '.' : 'Next last tram: ' + names + (k === 1 ? ', tomorrow.' : ', in ' + k + ' days.');
+  }
+  const rows = [...Array(N)].map(() => {
+    const a = document.createElement('a'); a.className = 'row';
+    a.w = [['', 5], ['', 16], ['y', 4], ['r', 13]].map(([c, len]) => {
+      const w = document.createElement('span'); w.className = 'w ' + c; w.setAttribute('aria-hidden', 'true');
+      for (let i = 0; i < len; i++) { const f = document.createElement('span'); f.className = 'f'; f.textContent = ' '; w.append(f); }
+      a.append(w); return w;
+    });
+    $('rows').append(a); return a;
+  });
+  function clack() {
+    if (!ac) return; const n = ac.sampleRate * .012 | 0, b = ac.createBuffer(1, n, ac.sampleRate), c = b.getChannelData(0);
+    for (let i = 0; i < n; i++) c[i] = (Math.random() * 2 - 1) * (1 - i / n) ** 3;
+    const s = ac.createBufferSource(), g = ac.createGain(); g.gain.value = .12; s.buffer = b; s.connect(g).connect(ac.destination); s.start();
+  }
+  function flip(f, to) {
+    clearTimeout(f.t); if (calm) { f.textContent = to; return; }
+    let left = f.textContent === to ? 0 : 4 + Math.random() * 9 | 0;
+    (function step() {
+      if (!left) { f.textContent = to; return; }
+      if (--left) { f.textContent = AZ[Math.random() * AZ.length | 0]; if (Math.random() < .06) clack(); }
+      f.t = setTimeout(step, 45 + Math.random() * 25);
+    })();
+  }
+  function show() {
+    rows.forEach((a, i) => {
+      const x = list[page * N + i];
+      const say = !x ? '' : x.days === 0 ? "AUJOURD'HUI" : x.url ? 'VOIR NO. ' + x.no : 'SUPPRIMÉ';
+      const txt = x ? [two(x.d) + ' ' + two(x.m), x.name.toUpperCase(), String(x.y), say] : ['', '', '', ''];
+      if (x && x.url) a.href = x.url; else a.removeAttribute('href');
+      if (x) { a.setAttribute('role', x.url ? 'link' : 'img'); a.setAttribute('aria-label', x.d + '/' + x.m + ' ' + x.name + ' ' + x.y + (x.url ? ', drawing No. ' + x.no : ', cancelled')); }
+      a.w.forEach((w, j) => { const s = txt[j].padEnd(w.children.length); [...w.children].forEach((f, k) => setTimeout(() => flip(f, s[k]), calm ? 0 : i * 70)); });
+      a.w[1].style.color = '';
+      [...a.w[1].children].forEach(f => f.style.color = x && x.url ? '#e0745f' : '');
+    });
+  }
+  const turn = () => { page = (page + 1) % Math.ceil(list.length / N); show(); };
+  const press = (b, on) => b.setAttribute('aria-pressed', on);
+  $('more').onclick = () => { turn(); restart(); };
+  $('hold').onclick = e => { held = !held; press(e.target, held); e.target.textContent = held ? 'Go on' : 'Hold'; };
+  $('snd').onclick = e => { if (ac) { ac.close(); ac = null; } else ac = new AudioContext(); press(e.target, !!ac); e.target.textContent = ac ? 'Quiet' : 'Clatter'; };
+  if (held) { press($('hold'), true); $('hold').textContent = 'Go on'; }
+  let iv; const restart = () => { clearInterval(iv); iv = setInterval(() => { if (!held && !document.hidden) turn(); }, 14000); };
+  const tick = () => { const n = new Date(); $('clock').textContent = two(n.getHours()) + '.' + two(n.getMinutes()); if (n.toDateString() !== today) { sort(); page = 0; show(); } };
+  tick(); setInterval(tick, 1000); restart();
+})();
+</script>
