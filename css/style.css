@@ -367,3 +367,10 @@ img { max-width: 100%; height: auto; }
 .days td:first-child {
   white-space: nowrap;
 }
+
+/* Five nav items don't fit a phone on one line unless they sit closer. */
+.site-head nav { flex-wrap: wrap; row-gap: 0.25rem; }
+.site-head nav a { white-space: nowrap; }
+@media (max-width: 26rem) {
+  .site-head nav { column-gap: 0.8rem; font-size: 0.78rem; }
+}
