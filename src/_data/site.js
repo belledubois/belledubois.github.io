@@ -20,6 +20,7 @@ export default {
     { label: "Départs", url: "/tableau/" },
     { label: "Calendar", url: "/calendar/" },
     { label: "Prints", url: "/prints/" },
+    { label: "Your line", url: "/your-line/" },
     { label: "Colophon", url: "/colophon/" },
   ],
 };
