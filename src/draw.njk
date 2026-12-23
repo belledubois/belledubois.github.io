@@ -1,0 +1,147 @@
+---
+layout: base.njk
+title: Draw it yourself
+description: Type the stops of a line that doesn't run any more. It comes out as a drawing you can keep, print or send.
+permalink: /draw/
+image: /img/draw.svg
+---
+<style>
+.dl{width:min(62rem,calc(100vw - 1.5rem));position:relative;left:50%;transform:translateX(-50%);margin:0 0 1rem}
+.dl svg{display:block;width:100%;height:auto;border:1px solid var(--rule)}
+.fm{font-family:var(--sans);font-size:.875rem;display:grid;grid-template-columns:1fr 1fr;gap:.9rem 1rem;margin-bottom:1.25rem}
+.fm label{display:block;color:var(--muted)}
+.fm .w{grid-column:1/-1}
+.fm input,.fm textarea,.fm select{display:block;width:100%;margin-top:.25rem;font:inherit;font-size:1rem;color:var(--ink);background:var(--paper);border:1px solid var(--muted);border-radius:3px;padding:.45rem .55rem}
+.fm textarea{min-height:12.5rem;line-height:1.5;resize:vertical}
+.bt button{font:inherit;font-family:var(--sans);font-size:.9rem;color:var(--ink);background:none;border:1px solid var(--muted);border-radius:3px;padding:.45rem .9rem;margin:0 .4rem .5rem 0;cursor:pointer}
+.bt button:hover{border-color:var(--accent);color:var(--accent)}
+@media(max-width:30rem){.fm{grid-template-columns:1fr}}
+</style>
+
+<h1>Draw it yourself</h1>
+<p class="lede">Type the stops. If you remember something about one of them, put it after a bar&nbsp;(|).</p>
+
+<div class="dl" id="out"></div>
+<noscript><p>This page needs JavaScript. Or write the stops in an email and <a href="/your-line/">I'll draw it</a>.</p></noscript>
+
+<form class="fm" id="f" onsubmit="return false">
+  <label>Town, or the number of the line<input id="t" maxlength="18" autocomplete="off"></label>
+  <label>The last day, as well as you know it<input id="d" maxlength="40" autocomplete="off"></label>
+  <label class="w">Something to say under it<input id="s" maxlength="64" autocomplete="off"></label>
+  <label class="w">Stops, one per line, two to twelve. First and last are the ends of the line.<textarea id="st" spellcheck="false" maxlength="900"></textarea></label>
+  <label>Shape<select id="sh"><option value="0">down the hill</option><option value="1">up the hill</option><option value="2">down to the river and back up</option><option value="3">round the houses</option><option value="4">dead straight</option></select></label>
+  <label>Colour<select id="c"><option value="0">oxblood</option><option value="1">bottle green</option><option value="2">tram blue</option><option value="3">ochre</option><option value="4">wartime grey</option></select></label>
+</form>
+<p class="bt"><button id="png">Save the picture</button><button id="svg">Save for printing (SVG)</button><button id="lnk">Copy a link to it</button><button id="new">Start again, empty</button> <span id="msg" class="muted" role="status"></span></p>
+
+<p>
+  It draws what you type and checks nothing. Nothing you type is sent to me either; the link
+  carries the whole drawing inside itself. The dashes mean the line is gone. If yours still runs, enjoy it.
+</p>
+<p>
+  If you'd rather have the real last day, the car number and all the stops you've
+  forgotten, <a id="ml" href="mailto:{{ site.email }}?subject=My%20line">send me this one</a> and I'll go and
+  look. The first five are free. <a href="/your-line/">How that works</a>.
+</p>
+
+<script>
+(() => {
+  const $ = i => document.getElementById(i), NS = 'http://www.w3.org/2000/svg';
+  const INK = '#1d1b18', PAPER = '#f3ecdc', COL = ['#8a2b1f', '#2f5d43', '#28527a', '#a86a12', '#77766f'];
+  const FONT = "'Liberation Sans Narrow','Nimbus Sans Narrow','Arial Narrow','Roboto Condensed','sans-serif-condensed',sans-serif";
+  // 45 and 90 degrees only.
+  const SHAPES = [
+    [[130,200],[290,200],[600,510],[870,510]],
+    [[130,510],[290,510],[600,200],[870,200]],
+    [[170,190],[170,390],[290,510],[650,510],[770,390],[770,190]],
+    [[130,200],[430,200],[540,310],[540,400],[650,510],[870,510]],
+    [[130,360],[870,360]]];
+  const START = { t: 'GLOUCESTER', d: '11 January 1933', s: 'The last line of the electric trams, grey since the war', sh: 1, c: 4,
+    st: 'Bristol Road\nThe depot\nSouthgate Street\nThe Cross\nWotton\nBarnwood\nHucclecote | rails still under the road' };
+  const F = ['t', 'd', 's', 'st', 'sh', 'c'];
+  const ctx = document.createElement('canvas').getContext('2d');
+  const wide = (s, size, bold) => { ctx.font = (bold ? '700 ' : '') + size + 'px ' + FONT; return ctx.measureText(s).width; };
+  const el = (p, n, a, txt) => { const e = document.createElementNS(NS, n); for (const k in a) e.setAttribute(k, a[k]); if (txt != null) e.textContent = txt; p.append(e); return e; };
+  const read = () => Object.fromEntries(F.map(k => [k, $(k).value]));
+
+  function along(pts, at) { // point and direction at distance `at`
+    for (let i = 1; i < pts.length; i++) {
+      const [a, b] = [pts[i - 1], pts[i]], l = Math.hypot(b[0] - a[0], b[1] - a[1]);
+      if (at <= l + .01 || i === pts.length - 1) { const u = Math.min(1, at / l); return { x: a[0] + (b[0] - a[0]) * u, y: a[1] + (b[1] - a[1]) * u, dx: (b[0] - a[0]) / l, dy: (b[1] - a[1]) / l }; }
+      at -= l;
+    }
+  }
+  function draw() {
+    const v = read(), col = COL[v.c] || COL[0], word = +v.c === 4 ? INK : col, pts = SHAPES[v.sh] || SHAPES[0];
+    const stops = v.st.split('\n').map(l => l.split('|').map(x => x.trim())).filter(l => l[0]).slice(0, 12).map(l => ({ n: l[0].slice(0, 34).trim(), m: (l[1] || '').slice(0, 60).trim() }));
+    const svg = document.createElementNS(NS, 'svg');
+    for (const [k, x] of Object.entries({ xmlns: NS, viewBox: '0 0 1000 700', width: 1000, height: 700, 'font-family': FONT, role: 'img' })) svg.setAttribute(k, x);
+    el(svg, 'title', {}, `${v.t}: ${stops.map(s => s.n).join(', ')}. Last run ${v.d || 'unknown'}`);
+    el(svg, 'rect', { width: 1000, height: 700, fill: PAPER });
+    const T = v.t.trim().toUpperCase(), tw = wide(T, 56, 1);
+    el(svg, 'text', { x: 70, y: 92, 'font-size': 56, 'font-weight': 700, fill: INK }, T);
+    const ends = stops.length > 1 ? stops[0].n + '–' + stops[stops.length - 1].n : '', hx = T ? 70 + tw + 26 : 70, room = 930 - hx;
+    const fit = (s, size, bold) => Math.max(10, Math.min(size, size * room / Math.max(1, wide(s, size, bold))));
+    if (room > 180) {
+      el(svg, 'text', { x: hx, y: 72, 'font-size': fit(ends, 22, 1), 'font-weight': 700, fill: INK }, ends);
+      el(svg, 'text', { x: hx, y: 98, 'font-size': fit(v.s, 18), fill: INK }, v.s);
+    } else el(svg, 'text', { x: 70, y: 122, 'font-size': 18, fill: INK }, v.s);
+
+    el(svg, 'polyline', { points: pts.map(p => p.join()).join(' '), fill: 'none', stroke: col, 'stroke-width': 12, 'stroke-dasharray': '26 12', 'stroke-linejoin': 'round' });
+    let len = 0; for (let i = 1; i < pts.length; i++) len += Math.hypot(pts[i][0] - pts[i - 1][0], pts[i][1] - pts[i - 1][1]);
+    // Boxes a label must keep out of: the line itself, cut into beads, the heading and the stamp.
+    const busy = [[60, 40, 940, 128], [690, 640, 940, 700], [60, 670, 420, 700]];
+    for (let a = 0; a <= len; a += 8) { const p = along(pts, a); busy.push([p.x - 9, p.y - 9, p.x + 9, p.y + 9]); }
+    const S = stops.map((s, i) => ({ ...s, ...along(pts, stops.length < 2 ? 0 : len * i / (stops.length - 1)), end: i === 0 || i === stops.length - 1, i }));
+    S.filter(s => s.end).forEach(s => busy.push([s.x - 20, s.y - 20, s.x + 20, s.y + 20]));
+    const cost = b => busy.reduce((n, q) => n + Math.max(0, Math.min(b[2], q[2]) - Math.max(b[0], q[0])) * Math.max(0, Math.min(b[3], q[3]) - Math.max(b[1], q[1])), 0)
+      + 400 * (Math.max(0, 40 - b[0]) + Math.max(0, b[2] - 960) + Math.max(0, 130 - b[1]) + Math.max(0, b[3] - 640));
+    // Ends first: they are the biggest and have the least choice.
+    for (const s of [...S].sort((a, b) => b.end - a.end || a.i - b.i)) {
+      const name = s.end ? s.n.toUpperCase() : s.n; let best;
+      const flat = Math.abs(s.dy) < .1, r = s.end ? 26 : 30, flip = s.i % 2 ? 1 : -1;
+      for (const k of [1, .88, .76, .66]) {
+        const size = (s.end ? 22 : 18) * k, small = Math.max(11, 14 * k), w = Math.max(wide(name, size, s.end), s.m ? wide(s.m, small) : 0), h = size + (s.m ? small + 4 : 0);
+        const sides = flat || s.end ? [[0, flip], [0, -flip]] : [];
+        if (!flat || s.end) sides.push(...(Math.abs(s.dx) < .1 ? [[1, 0], [-1, 0]] : s.dy * s.dx > 0 ? [[1, -1], [-1, 1]] : [[1, 1], [-1, -1]]));
+        for (const [nx, ny] of sides) for (const far of flat ? [1, 1.9] : [1]) for (const al of nx ? [nx > 0 ? 'start' : 'end'] : ['middle', 'start', 'end']) {
+          const q = nx && ny ? r * .75 : r * far, ax = s.x + nx * (q + 6) + (al === 'start' && !nx ? -14 : al === 'end' && !nx ? 14 : 0);
+          const top = ny < 0 ? s.y - q - 4 - h : ny > 0 ? s.y + q + 2 : s.y - size * .6;
+          const x0 = al === 'middle' ? ax - w / 2 : al === 'end' ? ax - w : ax, b = [x0 - 5, top - 2, x0 + w + 5, top + h + 3], c = cost(b);
+          if (!best || c < best.c - 1) best = { c, b, ax, al, top, size, small, tx: s.x + nx * q, ty: s.y + ny * q };
+        }
+        if (best.c < 1) break;
+      }
+      busy.push(best.b); s.lab = best; s.name = name;
+    }
+    for (const s of S) {
+      const l = s.lab;
+      if (s.end) el(svg, 'circle', { cx: s.x, cy: s.y, r: 15, fill: PAPER, stroke: col, 'stroke-width': 6 });
+      else el(svg, 'line', { x1: s.x, y1: s.y, x2: l.tx, y2: l.ty, stroke: col, 'stroke-width': 4 });
+      el(svg, 'text', { x: l.ax, y: l.top + l.size * .86, 'font-size': l.size, 'font-weight': s.end ? 700 : 400, fill: word, 'text-anchor': l.al }, s.name);
+      if (s.m) el(svg, 'text', { x: l.ax, y: l.top + l.size + l.small, 'font-size': l.small, fill: INK, 'text-anchor': l.al }, s.m);
+    }
+    el(svg, 'text', { x: 70, y: 690, 'font-size': 13, fill: INK, opacity: .7 }, 'drawn by a reader, checked by nobody · belledubois.com/draw');
+    el(svg, 'text', { x: 930, y: 666, 'font-size': 18, 'font-weight': 700, fill: INK, 'text-anchor': 'end' }, 'LIGNE MORTE, UNNUMBERED');
+    el(svg, 'text', { x: 930, y: 688, 'font-size': 15, fill: INK, 'text-anchor': 'end' }, v.d.trim() ? 'last run ' + v.d.trim() : 'last run: ask somebody');
+    $('out').replaceChildren(svg);
+    $('ml').href = 'mailto:{{ site.email }}?subject=My%20line&body=' + encodeURIComponent(`${v.t}\nLast run: ${v.d}\n\n${v.st}\n\nOne thing I remember: `);
+    return svg;
+  }
+  const link = () => location.origin + '/draw/#' + encodeURIComponent(JSON.stringify(F.map(k => $(k).value)));
+  const set = o => F.forEach(k => { $(k).value = o[k]; });
+  function load() {
+    try { const a = JSON.parse(decodeURIComponent(location.hash.slice(1))); if (Array.isArray(a) && a.length === F.length) return set(Object.fromEntries(F.map((k, i) => [k, String(a[i]).slice(0, 900)]))); } catch (e) {}
+    set(START);
+  }
+  const say = m => { $('msg').textContent = m; setTimeout(() => { $('msg').textContent = ''; }, 4000); };
+  const save = (blob, ext) => { const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = 'ligne-morte-' + ($('t').value.toLowerCase().normalize('NFD').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '') || 'x') + ext; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 9000); };
+  const file = () => new Blob([new XMLSerializer().serializeToString(draw())], { type: 'image/svg+xml' });
+  $('svg').onclick = () => save(file(), '.svg');
+  $('png').onclick = () => { const u = URL.createObjectURL(file()), im = new Image(); im.onload = () => { const c = document.createElement('canvas'); c.width = 2000; c.height = 1400; c.getContext('2d').drawImage(im, 0, 0, 2000, 1400); URL.revokeObjectURL(u); c.toBlob(b => save(b, '.png')); }; im.src = u; };
+  $('lnk').onclick = async () => { const l = link(); try { await navigator.clipboard.writeText(l); say('Copied.'); } catch (e) { history.replaceState(null, '', l); say("It's in the address bar."); } };
+  $('new').onclick = () => { set({ t: '', d: '', s: '', st: '', sh: 0, c: 0 }); history.replaceState(null, '', '/draw/'); draw(); $('t').focus(); };
+  $('f').addEventListener('input', draw); addEventListener('hashchange', () => { load(); draw(); });
+  load(); draw();
+})();
+</script>

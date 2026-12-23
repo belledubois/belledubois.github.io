@@ -1,7 +1,7 @@
 # belledubois.com
 
 Belle Dubois's own site. [Eleventy](https://www.11ty.dev/) → static HTML, no
-client-side JavaScript, one hand-written stylesheet.
+JavaScript except on /tableau/ and /draw/, one hand-written stylesheet.
 
 ```sh
 npm install
