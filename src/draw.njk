@@ -56,8 +56,8 @@ image: /img/draw.svg
     [[170,190],[170,390],[290,510],[650,510],[770,390],[770,190]],
     [[130,200],[430,200],[540,310],[540,400],[650,510],[870,510]],
     [[130,360],[870,360]]];
-  const START = { t: 'GLOUCESTER', d: '11 January 1933', s: 'The last line of the electric trams, grey since the war', sh: 1, c: 4,
-    st: 'Bristol Road\nThe depot\nSouthgate Street\nThe Cross\nWotton\nBarnwood\nHucclecote | rails still under the road' };
+  const START = { t: 'NICE 7', d: '10 January 1953', s: 'Shut in the 1930s, back for the war', sh: 3, c: 0,
+    st: 'Passage à niveau\nGambetta | rails dug up again for a bus lane\nRue de France\nMasséna\nGaribaldi\nPort\nSainte-Agathe | the last one went into the depot here\nRiquier' };
   const F = ['t', 'd', 's', 'st', 'sh', 'c'];
   const ctx = document.createElement('canvas').getContext('2d');
   const wide = (s, size, bold) => { ctx.font = (bold ? '700 ' : '') + size + 'px ' + FONT; return ctx.measureText(s).width; };
