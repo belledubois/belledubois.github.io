@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 700" width="1000" height="700" font-family="'Liberation Sans Narrow','Nimbus Sans Narrow','Arial Narrow',sans-serif">
+  <title>Ligne morte No. 14 — Napier, Faraday Street to Port Ahuriri, last run 3 February 1931</title>
+  <rect width="1000" height="700" fill="#f3ecdc"/>
+  <text x="70" y="92" font-size="56" font-weight="700" fill="#1d1b18">NAPIER</text>
+  <text x="268" y="72" font-size="22" font-weight="700" fill="#1d1b18" letter-spacing="1">STOPPED AT 10.47</text>
+  <text x="268" y="98" font-size="18" fill="#1d1b18">Faraday Street–Port Ahuriri. Post office to Port, over the hill: 13 minutes. 1913–1931</text>
+
+  <!-- the railway -->
+  <line x1="500" y1="586" x2="760" y2="586" stroke="#1d1b18" stroke-width="4"/>
+  <text x="774" y="592" font-size="16" fill="#1d1b18">the railway</text>
+
+  <!-- the line, in two pieces -->
+  <g fill="none" stroke="#8a2b1f" stroke-width="12" stroke-dasharray="26 12" stroke-linejoin="round">
+    <polyline points="166,200 350,200 452,302"/>
+    <polyline points="300,480 620,480 620,390 492,262"/>
+    <polyline points="620,480 620,574"/>
+  </g>
+  <g stroke="#8a2b1f" stroke-width="4">
+    <line x1="350" y1="200" x2="350" y2="174"/>
+    <line x1="620" y1="390" x2="648" y2="390"/>
+    <line x1="620" y1="480" x2="648" y2="480"/>
+  </g>
+  <circle cx="150" cy="200" r="15" fill="#f3ecdc" stroke="#8a2b1f" stroke-width="6"/>
+  <circle cx="284" cy="480" r="15" fill="#f3ecdc" stroke="#8a2b1f" stroke-width="6"/>
+  <circle cx="620" cy="562" r="11" fill="#f3ecdc" stroke="#8a2b1f" stroke-width="5"/>
+  <text x="70" y="160" font-size="22" font-weight="700" fill="#8a2b1f">PORT AHURIRI</text>
+  <text x="266" y="520" font-size="22" font-weight="700" fill="#8a2b1f">FARADAY STREET</text>
+  <text x="266" y="538" font-size="14" fill="#1d1b18" opacity="0.8">depot and powerhouse</text>
+  <g font-size="18" fill="#8a2b1f">
+    <text x="196" y="236">Waghorne Street</text>
+    <text x="364" y="164">Battery Road</text>
+    <text x="300" y="312" text-anchor="start">Shakespeare Road</text>
+    <text x="656" y="396">Hastings Street, the post office</text>
+    <text x="656" y="486">Dickens Street</text>
+    <text x="644" y="556">Hastings Street South</text>
+  </g>
+  <text x="364" y="182" font-size="14" fill="#1d1b18" opacity="0.8">the shelter is still there, with its toilets</text>
+  <text x="644" y="573" font-size="14" fill="#1d1b18" opacity="0.8">never allowed across</text>
+
+  <text x="530" y="256" font-size="30" font-weight="700" fill="#1d1b18">10.47 am</text>
+  <text x="530" y="280" font-size="16" fill="#1d1b18">Tuesday 3 February 1931. Jim Minto was driving a car</text>
+  <text x="547" y="299" font-size="16" fill="#1d1b18">back from the Port. “Shaken like a fox terrier</text>
+  <text x="566" y="318" font-size="16" fill="#1d1b18">playing a rat,” he said.</text>
+
+  <line x1="70" y1="618" x2="130" y2="618" stroke="#8a2b1f" stroke-width="8" stroke-dasharray="18 8"/>
+  <text x="142" y="624" font-size="16" fill="#1d1b18">trams, nine cars, gauge 3 ft 6 in</text>
+  <line x1="70" y1="642" x2="130" y2="642" stroke="#1d1b18" stroke-width="4"/>
+  <text x="142" y="648" font-size="16" fill="#1d1b18">the railway, gauge 3 ft 6 in</text>
+  <text x="70" y="690" font-size="13" fill="#1d1b18" opacity="0.7">schematic; exactly where his car was, I don't know · belle dubois</text>
+  <text x="930" y="666" font-size="18" font-weight="700" fill="#1d1b18" text-anchor="end" letter-spacing="1">LIGNE MORTE No. 14</text>
+  <text x="930" y="688" font-size="15" fill="#1d1b18" text-anchor="end">last run 3 February 1931</text>
+</svg>

@@ -35,11 +35,11 @@
 <text x="106" y="448.3" font-size="12.5" fill="#8a2b1f"><tspan font-weight="700">Manchester</tspan> 1949</text>
 <text x="106" y="461.3" font-size="12.5" fill="#8a2b1f"><tspan font-weight="700">Nice</tspan> 1953</text>
 <text x="82" y="485.5" font-size="16" text-anchor="end" fill="#1d1b18" font-weight="400">11</text>
-<line x1="94" y1="480.0" x2="101" y2="480.0" stroke="#1d1b18" stroke-width="2"/>
+<circle cx="94" cy="480.0" r="6.5" fill="#f3ecdc" stroke="#8a2b1f" stroke-width="3.5"/>
+<text x="106" y="482.0" font-size="15.0" font-weight="700" fill="#8a2b1f">Gloucester</text>
+<text x="106" y="494.0" font-size="12.5" fill="#8a2b1f">1933</text>
 <text x="82" y="515.7" font-size="16" text-anchor="end" fill="#1d1b18" font-weight="400">12</text>
-<circle cx="94" cy="510.2" r="6.5" fill="#f3ecdc" stroke="#8a2b1f" stroke-width="3.5"/>
-<text x="106" y="512.2" font-size="15.0" font-weight="700" fill="#8a2b1f">Gloucester</text>
-<text x="106" y="524.2" font-size="12.5" fill="#8a2b1f">1933</text>
+<line x1="94" y1="510.2" x2="101" y2="510.2" stroke="#1d1b18" stroke-width="2"/>
 <text x="82" y="545.9" font-size="16" text-anchor="end" fill="#1d1b18" font-weight="400">13</text>
 <line x1="94" y1="540.4" x2="101" y2="540.4" stroke="#1d1b18" stroke-width="2"/>
 <text x="82" y="576.1" font-size="16" text-anchor="end" fill="#1d1b18" font-weight="400">14</text>
