@@ -28,7 +28,7 @@ of a fifteen-ton tram. It's No. 253 and it still exists.
 
 The others were stripped and the bodies sold off as sheds, greenhouses and
 holiday homes. 242 went to Turakina Beach, near Whanganui, and was used as a
-holiday home. It was demolished in 2006.
+holiday home. It was demolished in 2006. Twenty-three others are [still in a row by the sea](/log/correspondance-3-waikawau/).
 
 In Swansea they called theirs
 [rock and roll to paradise](/log/ligne-morte-9-swansea-mumbles/). Same decade,
