@@ -4,6 +4,7 @@
   "d": 5,
   "year": 1960,
   "name": "Swansea",
+  "country": "Wales",
   "src": "see the ligne morte",
   "note": "The Mumbles train. A ceremonial last one left just before noon. Ligne morte No. 9.",
   "month": "January"
@@ -13,6 +14,7 @@
   "d": 6,
   "year": 1964,
   "name": "Lausanne",
+  "country": "Switzerland",
   "src": "see the ligne morte",
   "note": "The 7/9. A tram runs to Renens again since 13 December 2026. Ligne morte No. 11.",
   "month": "January"
@@ -22,6 +24,7 @@
   "d": 10,
   "year": 1949,
   "name": "Manchester",
+  "country": "England",
   "src": "see the ligne morte",
   "note": "Tram 1007. In 1992 they sent another 1007. Ligne morte No. 12.",
   "month": "January"
@@ -31,6 +34,7 @@
   "d": 10,
   "year": 1953,
   "name": "Nice",
+  "country": "France",
   "src": "see the ligne morte",
   "note": "Line 7. A parade from horses to trolleybus. Ligne morte No. 13.",
   "month": "January"
@@ -40,6 +44,7 @@
   "d": 11,
   "year": 1933,
   "name": "Gloucester",
+  "country": "England",
   "src": "see the ligne morte",
   "note": "Bristol Road to Hucclecote. Grey since the war. Ligne morte No. 15.",
   "month": "January"
@@ -49,6 +54,7 @@
   "d": 3,
   "year": 1931,
   "name": "Napier",
+  "country": "New Zealand",
   "src": "see the ligne morte",
   "note": "10.47 am, the Hawke’s Bay earthquake. Ligne morte No. 14.",
   "month": "February"
@@ -58,6 +64,7 @@
   "d": 10,
   "year": 1954,
   "name": "Belfast",
+  "country": "Northern Ireland",
   "src": "city article and country list",
   "note": "",
   "month": "February"
@@ -67,6 +74,7 @@
   "d": 13,
   "year": 1949,
   "name": "Bury",
+  "country": "England",
   "src": "city article and country list",
   "note": "",
   "month": "February"
@@ -76,6 +84,7 @@
   "d": 14,
   "year": 1939,
   "name": "Halifax",
+  "country": "England",
   "src": "city article and country list",
   "note": "",
   "month": "February"
@@ -85,6 +94,7 @@
   "d": 28,
   "year": 1953,
   "name": "Rouen",
+  "country": "France",
   "src": "city article and country list",
   "note": "",
   "month": "February"
@@ -94,6 +104,7 @@
   "d": 3,
   "year": 1957,
   "name": "Versailles",
+  "country": "France",
   "src": "city article and country list",
   "note": "",
   "month": "March"
@@ -103,6 +114,7 @@
   "d": 4,
   "year": 1950,
   "name": "Newcastle",
+  "country": "England",
   "src": "city article and country list",
   "note": "",
   "month": "March"
@@ -112,6 +124,7 @@
   "d": 10,
   "year": 1952,
   "name": "Kalgoorlie",
+  "country": "Australia",
   "src": "city article and country list",
   "note": "",
   "month": "March"
@@ -121,6 +134,7 @@
   "d": 14,
   "year": 1937,
   "name": "Paris",
+  "country": "France",
   "src": "see the ligne morte",
   "note": "The last tram inside the city. Ligne morte No. 3.",
   "month": "March"
@@ -130,6 +144,7 @@
   "d": 17,
   "year": 1956,
   "name": "Clermont-Ferrand",
+  "country": "France",
   "src": "city article and country list",
   "note": "",
   "month": "March"
@@ -139,6 +154,7 @@
   "d": 24,
   "year": 1956,
   "name": "Llandudno",
+  "country": "Wales",
   "src": "city article and country list",
   "note": "",
   "month": "March"
@@ -148,6 +164,7 @@
   "d": 29,
   "year": 1956,
   "name": "Dunedin",
+  "country": "New Zealand",
   "src": "country list",
   "note": "The electric trams. The cable cars lasted another year.",
   "month": "March"
@@ -157,6 +174,7 @@
   "d": 31,
   "year": 1965,
   "name": "Fribourg",
+  "country": "Switzerland",
   "src": "country list",
   "note": "",
   "month": "March"
@@ -166,6 +184,7 @@
   "d": 5,
   "year": 1956,
   "name": "Gävle",
+  "country": "Sweden",
   "src": "Svenska Spårvägssällskapet",
   "note": "",
   "month": "April"
@@ -175,6 +194,7 @@
   "d": 7,
   "year": 1951,
   "name": "Croydon",
+  "country": "England",
   "src": "city article and country list",
   "note": "",
   "month": "April"
@@ -184,6 +204,7 @@
   "d": 8,
   "year": 1942,
   "name": "Southend",
+  "country": "England",
   "src": "city article and country list",
   "note": "",
   "month": "April"
@@ -193,6 +214,7 @@
   "d": 11,
   "year": 1941,
   "name": "Bristol",
+  "country": "England",
   "src": "country list; city article gives the year",
   "note": "A bomb cut the power supply.",
   "month": "April"
@@ -202,6 +224,7 @@
   "d": 16,
   "year": 1972,
   "name": "Bendigo",
+  "country": "Australia",
   "src": "country list; city article gives the year",
   "note": "",
   "month": "April"
@@ -211,6 +234,7 @@
   "d": 22,
   "year": 1972,
   "name": "Copenhagen",
+  "country": "Denmark",
   "src": "city article and country list",
   "note": "",
   "month": "April"
@@ -220,6 +244,7 @@
   "d": 27,
   "year": 1973,
   "name": "Malmö",
+  "country": "Sweden",
   "src": "city article and country list",
   "note": "",
   "month": "April"
@@ -229,6 +254,7 @@
   "d": 30,
   "year": 1960,
   "name": "Locarno",
+  "country": "Switzerland",
   "src": "country list",
   "note": "",
   "month": "April"
@@ -238,6 +264,7 @@
   "d": 2,
   "year": 1964,
   "name": "Wellington",
+  "country": "New Zealand",
   "src": "city article and country list",
   "note": "",
   "month": "May"
@@ -247,6 +274,7 @@
   "d": 3,
   "year": 1958,
   "name": "Aberdeen",
+  "country": "Scotland",
   "src": "city article and country list",
   "note": "",
   "month": "May"
@@ -256,6 +284,7 @@
   "d": 4,
   "year": 1985,
   "name": "Kiel",
+  "country": "Germany",
   "src": "country list; city article gives the year",
   "note": "",
   "month": "May"
@@ -265,6 +294,7 @@
   "d": 6,
   "year": 1939,
   "name": "Bath",
+  "country": "England",
   "src": "country list; city article gives the year",
   "note": "",
   "month": "May"
@@ -274,6 +304,7 @@
   "d": 11,
   "year": 1959,
   "name": "Zug",
+  "country": "Switzerland",
   "src": "country list",
   "note": "",
   "month": "May"
@@ -283,6 +314,7 @@
   "d": 20,
   "year": 1939,
   "name": "Reading",
+  "country": "England",
   "src": "city article and country list",
   "note": "",
   "month": "May"
@@ -292,6 +324,7 @@
   "d": 28,
   "year": 1958,
   "name": "Kiruna",
+  "country": "Sweden",
   "src": "see the ligne morte",
   "note": "Ligne morte No. 6.",
   "month": "May"
@@ -301,6 +334,7 @@
   "d": 7,
   "year": 1958,
   "name": "Jönköping",
+  "country": "Sweden",
   "src": "Svenska Spårvägssällskapet",
   "note": "",
   "month": "June"
@@ -310,6 +344,7 @@
   "d": 10,
   "year": 1950,
   "name": "Newcastle NSW",
+  "country": "Australia",
   "src": "city article and country list",
   "note": "",
   "month": "June"
@@ -319,6 +354,7 @@
   "d": 12,
   "year": 1988,
   "name": "Trondheim, Lade",
+  "country": "Norway",
   "src": "see the ligne morte",
   "note": "The line to Lade; Trondheim still has one tram. Ligne morte No. 5.",
   "month": "June"
@@ -328,6 +364,7 @@
   "d": 20,
   "year": 1970,
   "name": "Valencia",
+  "country": "Spain",
   "src": "country list",
   "note": "",
   "month": "June"
@@ -337,6 +374,7 @@
   "d": 29,
   "year": 1940,
   "name": "Huddersfield",
+  "country": "England",
   "src": "city article and country list",
   "note": "",
   "month": "June"
@@ -346,6 +384,7 @@
   "d": 30,
   "year": 1945,
   "name": "Hull",
+  "country": "England",
   "src": "city article and country list",
   "note": "",
   "month": "June"
@@ -355,6 +394,7 @@
   "d": 4,
   "year": 1953,
   "name": "Birmingham",
+  "country": "England",
   "src": "city article and country list",
   "note": "",
   "month": "July"
@@ -364,6 +404,7 @@
   "d": 5,
   "year": 1952,
   "name": "London",
+  "country": "England",
   "src": "country list; city article gives the year",
   "note": "",
   "month": "July"
@@ -373,6 +414,7 @@
   "d": 8,
   "year": 1929,
   "name": "Gisborne",
+  "country": "New Zealand",
   "src": "city article and country list",
   "note": "",
   "month": "July"
@@ -382,6 +424,7 @@
   "d": 17,
   "year": 1937,
   "name": "Birkenhead",
+  "country": "England",
   "src": "city article and country list",
   "note": "",
   "month": "July"
@@ -391,6 +434,7 @@
   "d": 19,
   "year": 1958,
   "name": "Perth",
+  "country": "Australia",
   "src": "city article and country list",
   "note": "",
   "month": "July"
@@ -400,6 +444,7 @@
   "d": 23,
   "year": 1954,
   "name": "New Plymouth",
+  "country": "New Zealand",
   "src": "city article and country list",
   "note": "",
   "month": "July"
@@ -409,6 +454,7 @@
   "d": 3,
   "year": 1946,
   "name": "Oldham",
+  "country": "England",
   "src": "country list",
   "note": "",
   "month": "August"
@@ -418,6 +464,7 @@
   "d": 4,
   "year": 1951,
   "name": "Gateshead",
+  "country": "England",
   "src": "city article and country list",
   "note": "",
   "month": "August"
@@ -427,6 +474,7 @@
   "d": 19,
   "year": 1931,
   "name": "Exeter",
+  "country": "England",
   "src": "city article and country list",
   "note": "",
   "month": "August"
@@ -436,6 +484,7 @@
   "d": 25,
   "year": 1951,
   "name": "Stockport",
+  "country": "England",
   "src": "city article and country list",
   "note": "",
   "month": "August"
@@ -445,6 +494,7 @@
   "d": 28,
   "year": 1935,
   "name": "Warrington",
+  "country": "England",
   "src": "city article and country list",
   "note": "",
   "month": "August"
@@ -454,6 +504,7 @@
   "d": 2,
   "year": 1967,
   "name": "Helsingborg",
+  "country": "Sweden",
   "src": "Svenska Spårvägssällskapet",
   "note": "",
   "month": "September"
@@ -463,6 +514,7 @@
   "d": 4,
   "year": 1962,
   "name": "Glasgow",
+  "country": "Scotland",
   "src": "city article; the country list says 31 August",
   "note": "Only the 9 was left, Auchenshuggle to Dalmuir.",
   "month": "September"
@@ -472,6 +524,7 @@
   "d": 5,
   "year": 1936,
   "name": "Nottingham",
+  "country": "England",
   "src": "city article and country list",
   "note": "",
   "month": "September"
@@ -481,6 +534,7 @@
   "d": 11,
   "year": 1954,
   "name": "Christchurch",
+  "country": "New Zealand",
   "src": "country list; city article gives the year",
   "note": "",
   "month": "September"
@@ -490,6 +544,7 @@
   "d": 14,
   "year": 1957,
   "name": "Liverpool",
+  "country": "England",
   "src": "city article and country list",
   "note": "",
   "month": "September"
@@ -499,6 +554,7 @@
   "d": 19,
   "year": 1971,
   "name": "Ballarat",
+  "country": "Australia",
   "src": "city article and country list",
   "note": "",
   "month": "September"
@@ -508,6 +564,7 @@
   "d": 29,
   "year": 1945,
   "name": "Plymouth",
+  "country": "England",
   "src": "country list; city article gives the year",
   "note": "",
   "month": "September"
@@ -517,6 +574,7 @@
   "d": 30,
   "year": 1978,
   "name": "Kyoto",
+  "country": "Japan",
   "src": "country list; city article gives the year",
   "note": "",
   "month": "September"
@@ -526,6 +584,7 @@
   "d": 1,
   "year": 1954,
   "name": "Sunderland",
+  "country": "England",
   "src": "city article and country list",
   "note": "",
   "month": "October"
@@ -535,6 +594,7 @@
   "d": 1,
   "year": 1978,
   "name": "Hamburg",
+  "country": "Germany",
   "src": "city article and country list",
   "note": "",
   "month": "October"
@@ -544,6 +604,7 @@
   "d": 2,
   "year": 1967,
   "name": "West Berlin",
+  "country": "Germany",
   "src": "city article and country list",
   "note": "",
   "month": "October"
@@ -553,6 +614,7 @@
   "d": 8,
   "year": 1960,
   "name": "Sheffield",
+  "country": "England",
   "src": "city article and country list",
   "note": "",
   "month": "October"
@@ -562,6 +624,7 @@
   "d": 12,
   "year": 1953,
   "name": "Uppsala",
+  "country": "Sweden",
   "src": "Svenska Spårvägssällskapet",
   "note": "",
   "month": "October"
@@ -571,6 +634,7 @@
   "d": 20,
   "year": 1956,
   "name": "Dundee",
+  "country": "Scotland",
   "src": "city article and country list",
   "note": "",
   "month": "October"
@@ -580,6 +644,7 @@
   "d": 21,
   "year": 1960,
   "name": "Hobart",
+  "country": "Australia",
   "src": "city article and country list",
   "note": "",
   "month": "October"
@@ -589,6 +654,7 @@
   "d": 3,
   "year": 1963,
   "name": "Bologna",
+  "country": "Italy",
   "src": "city article and country list",
   "note": "",
   "month": "November"
@@ -598,6 +664,7 @@
   "d": 7,
   "year": 1959,
   "name": "Leeds",
+  "country": "England",
   "src": "city article and country list",
   "note": "",
   "month": "November"
@@ -607,6 +674,7 @@
   "d": 7,
   "year": 1971,
   "name": "Århus",
+  "country": "Denmark",
   "src": "country list",
   "note": "",
   "month": "November"
@@ -616,6 +684,7 @@
   "d": 8,
   "year": 1952,
   "name": "Fremantle",
+  "country": "Australia",
   "src": "city article and country list",
   "note": "",
   "month": "November"
@@ -625,6 +694,7 @@
   "d": 9,
   "year": 1949,
   "name": "Leicester",
+  "country": "England",
   "src": "city article and country list",
   "note": "",
   "month": "November"
@@ -634,6 +704,7 @@
   "d": 9,
   "year": 1952,
   "name": "Sundsvall",
+  "country": "Sweden",
   "src": "Svenska Spårvägssällskapet",
   "note": "",
   "month": "November"
@@ -643,6 +714,7 @@
   "d": 11,
   "year": 1961,
   "name": "Lucerne",
+  "country": "Switzerland",
   "src": "country list",
   "note": "",
   "month": "November"
@@ -652,6 +724,7 @@
   "d": 14,
   "year": 1940,
   "name": "Coventry",
+  "country": "England",
   "src": "city article and country list",
   "note": "The night of the raid.",
   "month": "November"
@@ -661,6 +734,7 @@
   "d": 16,
   "year": 1956,
   "name": "Edinburgh",
+  "country": "Scotland",
   "src": "city article and country list",
   "note": "",
   "month": "November"
@@ -670,6 +744,7 @@
   "d": 22,
   "year": 1958,
   "name": "Adelaide",
+  "country": "Australia",
   "src": "city article and country list",
   "note": "Left the city at 11.40 pm. The line to Glenelg was spared.",
   "month": "November"
@@ -679,6 +754,7 @@
   "d": 10,
   "year": 1935,
   "name": "Norwich",
+  "country": "England",
   "src": "city article and country list",
   "note": "",
   "month": "December"
@@ -688,6 +764,7 @@
   "d": 13,
   "year": 1952,
   "name": "Launceston",
+  "country": "Australia",
   "src": "city article and country list",
   "note": "",
   "month": "December"
@@ -697,6 +774,7 @@
   "d": 14,
   "year": 1933,
   "name": "Great Yarmouth",
+  "country": "England",
   "src": "city article and country list",
   "note": "",
   "month": "December"
@@ -706,6 +784,7 @@
   "d": 15,
   "year": 1963,
   "name": "Schwyz",
+  "country": "Switzerland",
   "src": "country list",
   "note": "",
   "month": "December"
@@ -715,6 +794,7 @@
   "d": 29,
   "year": 1956,
   "name": "Auckland",
+  "country": "New Zealand",
   "src": "see the ligne morte",
   "note": "The tram had I AM THE LAST TRAM on its windows. Ligne morte No. 10.",
   "month": "December"
@@ -724,6 +804,7 @@
   "d": 31,
   "year": 1965,
   "name": "Bergen",
+  "country": "Norway",
   "src": "see the ligne morte",
   "note": "A wreath, the company band, Chopin. Ligne morte No. 8.",
   "month": "December"
@@ -733,6 +814,7 @@
   "d": 31,
   "year": 1969,
   "name": "Verviers",
+  "country": "Belgium",
   "src": "see the ligne morte",
   "note": "Ligne morte No. 7.",
   "month": "December"
