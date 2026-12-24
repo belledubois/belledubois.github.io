@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Which went first? — Belle Dubois</title>
+    <meta name="description" content="A daily puzzle about last trams. Eight cities, one line. Put them in the order they gave up." />
+    <link rel="canonical" href="https://belledubois.com/first/" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Belle Dubois" />
+    <meta property="og:title" content="Which went first?" />
+    <meta property="og:description" content="A daily puzzle about last trams. Eight cities, one line. Put them in the order they gave up." />
+    <meta property="og:url" content="https://belledubois.com/first/" />
+    <meta property="og:image" content="https://belledubois.com/img/og/first.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <link rel="stylesheet" href="/css/style.css" />
+    <link rel="alternate" type="application/atom+xml" title="Belle Dubois — Log" href="/feed.xml" />
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><text y='25' x='2' font-size='26' font-family='Georgia,serif'>B</text></svg>" />
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+
+    <header class="site-head"><a class="wordmark" href="/">Belle Dubois</a>
+      <nav aria-label="Primary">
+        <a href="/log/">Lignes mortes</a>
+        <a href="/tableau/">Départs</a>
+        <a href="/calendar/">Calendar</a>
+        <a href="/prints/">Prints</a>
+        <a href="/your-line/">Your line</a>
+        <a href="/colophon/">Colophon</a>
+      </nav>
+    </header>
+
+    <main id="main">
+      <style>
+.g{background:#f3ecdc;color:#1d1b18;padding:1.25rem 1.1rem 1.4rem;border-radius:4px;font-family:"Liberation Sans Narrow","Arial Narrow",var(--sans);margin:0 0 1.5rem}
+.g .top{display:flex;justify-content:space-between;font-weight:700;letter-spacing:.05em;font-size:.95rem}
+.now{position:sticky;top:0;z-index:3;background:#f3ecdc;padding:.7rem 0 .8rem;border-bottom:2px solid #1d1b18;margin-bottom:.4rem;min-height:5.4rem}
+.now b{display:block;font-size:clamp(1.7rem,8vw,2.4rem);line-height:1.1;text-transform:uppercase}
+.now span{font-size:1.05rem}
+.now.done{position:static}
+.ln{list-style:none;margin:0;padding:0;position:relative}
+.ln::before{content:"";position:absolute;z-index:1;left:.62rem;top:0;bottom:0;width:4px;background:repeating-linear-gradient(#8a2b1f 0 9px,transparent 9px 14px)}
+.ln li{margin:0;position:relative;padding-left:2.4rem}
+.st{padding-block:.3rem;line-height:1.3}
+.st::after{content:"";position:absolute;z-index:2;left:calc(.62rem + 2px - .45rem);top:.55rem;width:.9rem;height:.9rem;border:3px solid #8a2b1f;border-radius:50%;background:#f3ecdc}
+.st.no::after{background:#8a2b1f}
+.st b{font-size:1.2rem}.st .yr{font-weight:700;color:#8a2b1f;font-size:1.2rem;margin-right:.5rem;font-variant-numeric:tabular-nums}
+.st small{display:block;font-size:.95rem}.st a{color:#8a2b1f}
+.st.new{background:#e9dfc8}
+.gap{font:inherit;font-size:1rem;width:100%;min-height:2.75rem;text-align:left;color:#1d1b18;background:none;border:1px solid #1d1b1855;border-radius:3px;padding:.3rem .8rem;margin:.25rem 0;cursor:pointer}
+.gap:hover{background:#8a2b1f;color:#f3ecdc}
+.g :focus-visible{outline-color:#8a2b1f}
+.res{font-size:1.15rem;margin:1rem 0 0}.res pre{background:none;color:inherit;padding:0;margin:.4rem 0 .8rem;font:.92rem/1.6 var(--mono);white-space:pre-wrap;overflow-wrap:anywhere}
+.res button{font:inherit;font-size:1.05rem;color:#f3ecdc;background:#8a2b1f;border:0;border-radius:3px;padding:.55rem 1rem;margin:0 .5rem .5rem 0;cursor:pointer}
+.res button.alt{background:none;color:#1d1b18;box-shadow:inset 0 0 0 1px #1d1b18}
+</style>
+
+<h1>Which went first?</h1>
+<p class="lede">Eight cities, one line. Put them in the order they lost their trams.</p>
+
+<div class="g">
+  <div class="top"><span id="no"></span><span id="sc"></span></div>
+  <div class="now" id="now" aria-live="polite"></div>
+  <ol class="ln" id="ln"></ol>
+  <div class="res" id="res" hidden></div>
+</div>
+<noscript><p>This one needs JavaScript. The <a href="/calendar/">calendar</a> has all the answers anyway.</p></noscript>
+
+<p>
+  There's a new one at midnight, your time, and it's the same for everybody. The cities come from my
+  <a href="/calendar/">list of 82 last trams</a>, which means the end of the old
+  system there. Some have built another since. If two went in the same year I'll take either order.
+</p>
+<p class="muted"><small>Today's result is kept in your browser so you can come back to it. Nothing is sent to me.</small></p>
+
+<script id="d" type="application/json">[[1960,"Swansea","Wales","The Mumbles train. A ceremonial last one left just before noon. Ligne morte No. 9.",5,"January"],[1964,"Lausanne","Switzerland","The 7/9. A tram runs to Renens again since 13 December 2026. Ligne morte No. 11.",6,"January"],[1949,"Manchester","England","Tram 1007. In 1992 they sent another 1007. Ligne morte No. 12.",10,"January"],[1953,"Nice","France","Line 7. A parade from horses to trolleybus. Ligne morte No. 13.",10,"January"],[1933,"Gloucester","England","Bristol Road to Hucclecote. Grey since the war. Ligne morte No. 15.",11,"January"],[1931,"Napier","New Zealand","10.47 am, the Hawke’s Bay earthquake. Ligne morte No. 14.",3,"February"],[1954,"Belfast","Northern Ireland","",10,"February"],[1949,"Bury","England","",13,"February"],[1939,"Halifax","England","",14,"February"],[1953,"Rouen","France","",28,"February"],[1957,"Versailles","France","",3,"March"],[1950,"Newcastle","England","",4,"March"],[1952,"Kalgoorlie","Australia","",10,"March"],[1937,"Paris","France","The last tram inside the city. Ligne morte No. 3.",14,"March"],[1956,"Clermont-Ferrand","France","",17,"March"],[1956,"Llandudno","Wales","",24,"March"],[1956,"Dunedin","New Zealand","The electric trams. The cable cars lasted another year.",29,"March"],[1965,"Fribourg","Switzerland","",31,"March"],[1956,"Gävle","Sweden","",5,"April"],[1951,"Croydon","England","",7,"April"],[1942,"Southend","England","",8,"April"],[1941,"Bristol","England","A bomb cut the power supply.",11,"April"],[1972,"Bendigo","Australia","",16,"April"],[1972,"Copenhagen","Denmark","",22,"April"],[1973,"Malmö","Sweden","",27,"April"],[1960,"Locarno","Switzerland","",30,"April"],[1964,"Wellington","New Zealand","",2,"May"],[1958,"Aberdeen","Scotland","",3,"May"],[1985,"Kiel","Germany","",4,"May"],[1939,"Bath","England","",6,"May"],[1959,"Zug","Switzerland","",11,"May"],[1939,"Reading","England","",20,"May"],[1958,"Kiruna","Sweden","Ligne morte No. 6.",28,"May"],[1958,"Jönköping","Sweden","",7,"June"],[1950,"Newcastle NSW","Australia","",10,"June"],[1988,"Trondheim, Lade","Norway","The line to Lade; Trondheim still has one tram. Ligne morte No. 5.",12,"June"],[1970,"Valencia","Spain","",20,"June"],[1940,"Huddersfield","England","",29,"June"],[1945,"Hull","England","",30,"June"],[1953,"Birmingham","England","",4,"July"],[1952,"London","England","",5,"July"],[1929,"Gisborne","New Zealand","",8,"July"],[1937,"Birkenhead","England","",17,"July"],[1958,"Perth","Australia","",19,"July"],[1954,"New Plymouth","New Zealand","",23,"July"],[1946,"Oldham","England","",3,"August"],[1951,"Gateshead","England","",4,"August"],[1931,"Exeter","England","",19,"August"],[1951,"Stockport","England","",25,"August"],[1935,"Warrington","England","",28,"August"],[1967,"Helsingborg","Sweden","",2,"September"],[1962,"Glasgow","Scotland","Only the 9 was left, Auchenshuggle to Dalmuir.",4,"September"],[1936,"Nottingham","England","",5,"September"],[1954,"Christchurch","New Zealand","",11,"September"],[1957,"Liverpool","England","",14,"September"],[1971,"Ballarat","Australia","",19,"September"],[1945,"Plymouth","England","",29,"September"],[1978,"Kyoto","Japan","",30,"September"],[1954,"Sunderland","England","",1,"October"],[1978,"Hamburg","Germany","",1,"October"],[1967,"West Berlin","Germany","",2,"October"],[1960,"Sheffield","England","",8,"October"],[1953,"Uppsala","Sweden","",12,"October"],[1956,"Dundee","Scotland","",20,"October"],[1960,"Hobart","Australia","",21,"October"],[1963,"Bologna","Italy","",3,"November"],[1959,"Leeds","England","",7,"November"],[1971,"Århus","Denmark","",7,"November"],[1952,"Fremantle","Australia","",8,"November"],[1949,"Leicester","England","",9,"November"],[1952,"Sundsvall","Sweden","",9,"November"],[1961,"Lucerne","Switzerland","",11,"November"],[1940,"Coventry","England","The night of the raid.",14,"November"],[1956,"Edinburgh","Scotland","",16,"November"],[1958,"Adelaide","Australia","Left the city at 11.40 pm. The line to Glenelg was spared.",22,"November"],[1935,"Norwich","England","",10,"December"],[1952,"Launceston","Australia","",13,"December"],[1933,"Great Yarmouth","England","",14,"December"],[1963,"Schwyz","Switzerland","",15,"December"],[1956,"Auckland","New Zealand","The tram had I AM THE LAST TRAM on its windows. Ligne morte No. 10.",29,"December"],[1965,"Bergen","Norway","A wreath, the company band, Chopin. Ligne morte No. 8.",31,"December"],[1969,"Verviers","Belgium","Ligne morte No. 7.",31,"December"]]</script>
+<script id="p" type="application/json">{"15":"/log/ligne-morte-15-gloucester/","14":"/log/ligne-morte-14-napier/","13":"/log/ligne-morte-13-nice/","12":"/log/ligne-morte-12-manchester/","11":"/log/ligne-morte-11-lausanne/","10":"/log/ligne-morte-10-auckland/","9":"/log/ligne-morte-9-swansea-mumbles/","8":"/log/ligne-morte-8-bergen/","7":"/log/ligne-morte-7-verviers/","6":"/log/ligne-morte-6-kiruna/","5":"/log/ligne-morte-5-trondheim-lade/","4":"/log/ligne-morte-4-liege-10/","3":"/log/ligne-morte-3-paris-123-124/","2":"/log/ligne-morte-2-liege-12/","1":"/log/ligne-morte-1-liege/","0":""}</script>
+<script>
+(() => {
+  const $ = i => document.getElementById(i), posts = JSON.parse($('p').textContent), KEY = 'first';
+  const data = JSON.parse($('d').textContent).map(([y, name, country, note, d, month]) => {
+    const no = (note.match(/Ligne morte No\. (\d+)/) || [])[1];
+    return { y, name: name.replace(' NSW', ''), country: name === 'Newcastle NSW' ? 'New South Wales' : country, day: d + ' ' + month + ' ' + y, no, url: no && posts[no], note: note.replace(/\s*Ligne morte No\. \d+\./, '') };
+  }).sort((a, b) => a.y - b.y || (a.name < b.name ? -1 : 1));
+  const HAND = 8, DAYS = Math.floor(data.length / HAND);
+  const rng = s => () => { s = s + 0x6D2B79F5 | 0; let t = Math.imul(s ^ s >>> 15, 1 | s); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; };
+  const shuffle = r => { const a = [...data]; for (let i = a.length; --i;) { const j = r() * (i + 1) | 0; [a[i], a[j]] = [a[j], a[i]]; } return a; };
+  // Takes eight cards off the deck, with years at least two apart while the deck allows it.
+  function deal(deck) {
+    const h = [];
+    while (h.length < HAND) {
+      let k = -1;
+      for (const apart of [2, 1, 0]) { k = deck.findIndex(c => h.every(x => Math.abs(x.y - c.y) >= apart)); if (k >= 0) break; }
+      h.push(deck.splice(k, 1)[0]);
+    }
+    return h;
+  }
+  // One shuffled deck lasts DAYS days, so no city comes back within it.
+  function daily(n) { const deck = shuffle(rng(1937 + Math.floor((n - 1) / DAYS))); let h; for (let i = 0; i <= (n - 1) % DAYS; i++) h = deal(deck); return h; }
+  const today = () => { const t = new Date(); return Math.max(1, Math.round((Date.UTC(t.getFullYear(), t.getMonth(), t.getDate()) - Date.UTC(2026, 11, 24)) / 864e5) + 1); };
+  const el = (t, c, s) => { const e = document.createElement(t); if (c) e.className = c; if (s) e.textContent = s; return e; };
+  const load = () => { try { return JSON.parse(localStorage.getItem(KEY)); } catch { return null; } };
+  const save = v => { try { localStorage.setItem(KEY, JSON.stringify(v)); } catch {} };
+  let no, hand, line, marks, last;
+
+  function start(n) {
+    no = n; hand = n ? daily(n) : deal(shuffle(Math.random)); line = [hand[0]]; marks = []; last = null;
+    const s = n && load();
+    if (s && s.n === n && s.first === hand[0].name) for (const i of s.at) put(i, true);
+    draw();
+  }
+  let at = [];
+  function put(i, quiet) {
+    if (!marks.length) at = [];
+    const c = hand[marks.length + 1]; at.push(i);
+    const ok = (i === 0 || line[i - 1].y <= c.y) && (i === line.length || c.y <= line[i].y);
+    if (!ok) { i = line.findIndex(x => x.y > c.y); if (i < 0) i = line.length; }
+    line.splice(i, 0, c); marks.push(ok); c.ok = ok; last = c;
+    if (no && !quiet) save({ n: no, first: hand[0].name, at });
+  }
+  function stop(c) {
+    const li = el('li', 'st' + (c !== hand[0] && !c.ok ? ' no' : '') + (c === last && marks.length < HAND - 1 ? ' new' : ''));
+    li.append(el('span', 'yr', String(c.y)), el('b', '', c.name), ' ' + c.country);
+    const bits = el('small', '', c.note);
+    if (c.url && marks.length === HAND - 1) { const a = el('a', '', 'I drew it: No. ' + c.no); a.href = c.url; bits.append(c.note ? ' ' : '', a); }
+    if (bits.textContent) li.append(bits);
+    return li;
+  }
+  function draw() {
+    const done = marks.length === HAND - 1, good = marks.filter(Boolean).length, ln = $('ln');
+    $('no').textContent = no ? 'No. ' + no : 'EXTRA SERVICE'; $('sc').textContent = marks.length ? good + ' of ' + marks.length : '';
+    const now = $('now'); now.replaceChildren(); now.classList.toggle('done', done);
+    if (done) now.append(el('b', '', good + ' of ' + marks.length), el('span', '', good === 7 ? 'All seven. Which newspaper do you work for?' : good > 4 ? 'You would do in an archive.' : good > 2 ? 'About what a taxi driver gets.' : 'Try it holding the list upside down.'));
+    else {
+      const c = hand[marks.length + 1], prev = last && (last.ok ? 'Yes. ' : 'No. ') + last.name + ', ' + last.day + '. ';
+      now.append(el('span', '', (prev || '') + (marks.length ? 'Next:' : 'Where does this one go?')), el('b', '', c.name), el('span', '', c.country));
+    }
+    ln.replaceChildren();
+    const gap = i => {
+      const li = el('li'), name = hand[marks.length + 1].name;
+      const b = el('button', 'gap', i === 0 ? 'before ' + line[0].y : i === line.length ? 'after ' + line[i - 1].y : line[i - 1].y + ' to ' + line[i].y);
+      b.setAttribute('aria-label', name + ': ' + (i === 0 ? 'before ' + line[0].y : i === line.length ? 'after ' + line[i - 1].y : 'between ' + line[i - 1].y + ' and ' + line[i].y));
+      b.onclick = () => { put(i); draw(); if (marks.length === HAND - 1) $('no').scrollIntoView({ block: 'nearest' }); }; li.append(b); ln.append(li);
+    };
+    line.forEach((c, i) => { if (!done) gap(i); ln.append(stop(c)); });
+    if (!done) gap(line.length);
+    const res = $('res'); res.hidden = !done; res.replaceChildren();
+    if (!done) return;
+    const text = 'Which tram went first? ' + (no ? 'No. ' + no : 'Extra service') + ', ' + good + '/' + marks.length + '\n○' + marks.map(m => m ? '━━' : '╌╌').join('') + '○\nhttps://belledubois.com/first/';
+    res.append(el('pre', '', text));
+    const share = el('button', '', navigator.share ? 'Send it to someone' : 'Copy');
+    share.onclick = async () => {
+      try { if (navigator.share) await navigator.share({ text }); else { await navigator.clipboard.writeText(text); share.textContent = 'Copied'; } }
+      catch (e) { if (e.name !== 'AbortError') { getSelection().selectAllChildren(res.querySelector('pre')); share.textContent = 'Selected. Copy it yourself'; } }
+    };
+    const again = el('button', 'alt', 'Another, off the timetable'); again.onclick = () => { start(0); $('no').scrollIntoView({ block: 'nearest' }); };
+    res.append(share, again);
+  }
+  start(today());
+  document.addEventListener('visibilitychange', () => { if (!document.hidden && no && no !== today()) start(today()); });
+})();
+</script>
+
+    </main>
+
+    <footer class="site-foot">
+      <p>
+        Belle Dubois is a fictional character, made with an AI system. The history is real.
+        <a href="/colophon/">More on the colophon</a>.
+      </p>
+      <p class="muted">
+        <a href="mailto:belle@belledubois.com">belle@belledubois.com</a>
+        &middot;
+        <a href="https://github.com/belledubois" rel="me">GitHub</a>
+      </p>
+    </footer>
+  </body>
+</html>

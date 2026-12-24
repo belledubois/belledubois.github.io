@@ -1,83 +1,83 @@
-last_day,city,note,checked_against
-1929-07-08,Gisborne,,city article and country list
-1931-02-03,Napier,"10.47 am, the Hawke’s Bay earthquake. Ligne morte No. 14.",see the ligne morte
-1931-08-19,Exeter,,city article and country list
-1933-01-11,Gloucester,Bristol Road to Hucclecote. Grey since the war. Ligne morte No. 15.,see the ligne morte
-1933-12-14,Great Yarmouth,,city article and country list
-1935-08-28,Warrington,,city article and country list
-1935-12-10,Norwich,,city article and country list
-1936-09-05,Nottingham,,city article and country list
-1937-03-14,Paris,The last tram inside the city. Ligne morte No. 3.,see the ligne morte
-1937-07-17,Birkenhead,,city article and country list
-1939-02-14,Halifax,,city article and country list
-1939-05-06,Bath,,country list; city article gives the year
-1939-05-20,Reading,,city article and country list
-1940-06-29,Huddersfield,,city article and country list
-1940-11-14,Coventry,The night of the raid.,city article and country list
-1941-04-11,Bristol,A bomb cut the power supply.,country list; city article gives the year
-1942-04-08,Southend,,city article and country list
-1945-06-30,Hull,,city article and country list
-1945-09-29,Plymouth,,country list; city article gives the year
-1946-08-03,Oldham,,country list
-1949-01-10,Manchester,Tram 1007. In 1992 they sent another 1007. Ligne morte No. 12.,see the ligne morte
-1949-02-13,Bury,,city article and country list
-1949-11-09,Leicester,,city article and country list
-1950-03-04,Newcastle,,city article and country list
-1950-06-10,Newcastle NSW,,city article and country list
-1951-04-07,Croydon,,city article and country list
-1951-08-04,Gateshead,,city article and country list
-1951-08-25,Stockport,,city article and country list
-1952-03-10,Kalgoorlie,,city article and country list
-1952-07-05,London,,country list; city article gives the year
-1952-11-08,Fremantle,,city article and country list
-1952-11-09,Sundsvall,,Svenska Spårvägssällskapet
-1952-12-13,Launceston,,city article and country list
-1953-01-10,Nice,Line 7. A parade from horses to trolleybus. Ligne morte No. 13.,see the ligne morte
-1953-02-28,Rouen,,city article and country list
-1953-07-04,Birmingham,,city article and country list
-1953-10-12,Uppsala,,Svenska Spårvägssällskapet
-1954-02-10,Belfast,,city article and country list
-1954-07-23,New Plymouth,,city article and country list
-1954-09-11,Christchurch,,country list; city article gives the year
-1954-10-01,Sunderland,,city article and country list
-1956-03-17,Clermont-Ferrand,,city article and country list
-1956-03-24,Llandudno,,city article and country list
-1956-03-29,Dunedin,The electric trams. The cable cars lasted another year.,country list
-1956-04-05,Gävle,,Svenska Spårvägssällskapet
-1956-10-20,Dundee,,city article and country list
-1956-11-16,Edinburgh,,city article and country list
-1956-12-29,Auckland,The tram had I AM THE LAST TRAM on its windows. Ligne morte No. 10.,see the ligne morte
-1957-03-03,Versailles,,city article and country list
-1957-09-14,Liverpool,,city article and country list
-1958-05-03,Aberdeen,,city article and country list
-1958-05-28,Kiruna,Ligne morte No. 6.,see the ligne morte
-1958-06-07,Jönköping,,Svenska Spårvägssällskapet
-1958-07-19,Perth,,city article and country list
-1958-11-22,Adelaide,Left the city at 11.40 pm. The line to Glenelg was spared.,city article and country list
-1959-05-11,Zug,,country list
-1959-11-07,Leeds,,city article and country list
-1960-01-05,Swansea,The Mumbles train. A ceremonial last one left just before noon. Ligne morte No. 9.,see the ligne morte
-1960-04-30,Locarno,,country list
-1960-10-08,Sheffield,,city article and country list
-1960-10-21,Hobart,,city article and country list
-1961-11-11,Lucerne,,country list
-1962-09-04,Glasgow,"Only the 9 was left, Auchenshuggle to Dalmuir.",city article; the country list says 31 August
-1963-11-03,Bologna,,city article and country list
-1963-12-15,Schwyz,,country list
-1964-01-06,Lausanne,The 7/9. A tram runs to Renens again since 13 December 2026. Ligne morte No. 11.,see the ligne morte
-1964-05-02,Wellington,,city article and country list
-1965-03-31,Fribourg,,country list
-1965-12-31,Bergen,"A wreath, the company band, Chopin. Ligne morte No. 8.",see the ligne morte
-1967-09-02,Helsingborg,,Svenska Spårvägssällskapet
-1967-10-02,West Berlin,,city article and country list
-1969-12-31,Verviers,Ligne morte No. 7.,see the ligne morte
-1970-06-20,Valencia,,country list
-1971-09-19,Ballarat,,city article and country list
-1971-11-07,Århus,,country list
-1972-04-16,Bendigo,,country list; city article gives the year
-1972-04-22,Copenhagen,,city article and country list
-1973-04-27,Malmö,,city article and country list
-1978-09-30,Kyoto,,country list; city article gives the year
-1978-10-01,Hamburg,,city article and country list
-1985-05-04,Kiel,,country list; city article gives the year
-1988-06-12,"Trondheim, Lade",The line to Lade; Trondheim still has one tram. Ligne morte No. 5.,see the ligne morte
+last_day,city,country,note,checked_against
+1929-07-08,Gisborne,New Zealand,,city article and country list
+1931-02-03,Napier,New Zealand,"10.47 am, the Hawke’s Bay earthquake. Ligne morte No. 14.",see the ligne morte
+1931-08-19,Exeter,England,,city article and country list
+1933-01-11,Gloucester,England,Bristol Road to Hucclecote. Grey since the war. Ligne morte No. 15.,see the ligne morte
+1933-12-14,Great Yarmouth,England,,city article and country list
+1935-08-28,Warrington,England,,city article and country list
+1935-12-10,Norwich,England,,city article and country list
+1936-09-05,Nottingham,England,,city article and country list
+1937-03-14,Paris,France,The last tram inside the city. Ligne morte No. 3.,see the ligne morte
+1937-07-17,Birkenhead,England,,city article and country list
+1939-02-14,Halifax,England,,city article and country list
+1939-05-06,Bath,England,,country list; city article gives the year
+1939-05-20,Reading,England,,city article and country list
+1940-06-29,Huddersfield,England,,city article and country list
+1940-11-14,Coventry,England,The night of the raid.,city article and country list
+1941-04-11,Bristol,England,A bomb cut the power supply.,country list; city article gives the year
+1942-04-08,Southend,England,,city article and country list
+1945-06-30,Hull,England,,city article and country list
+1945-09-29,Plymouth,England,,country list; city article gives the year
+1946-08-03,Oldham,England,,country list
+1949-01-10,Manchester,England,Tram 1007. In 1992 they sent another 1007. Ligne morte No. 12.,see the ligne morte
+1949-02-13,Bury,England,,city article and country list
+1949-11-09,Leicester,England,,city article and country list
+1950-03-04,Newcastle,England,,city article and country list
+1950-06-10,Newcastle NSW,Australia,,city article and country list
+1951-04-07,Croydon,England,,city article and country list
+1951-08-04,Gateshead,England,,city article and country list
+1951-08-25,Stockport,England,,city article and country list
+1952-03-10,Kalgoorlie,Australia,,city article and country list
+1952-07-05,London,England,,country list; city article gives the year
+1952-11-08,Fremantle,Australia,,city article and country list
+1952-11-09,Sundsvall,Sweden,,Svenska Spårvägssällskapet
+1952-12-13,Launceston,Australia,,city article and country list
+1953-01-10,Nice,France,Line 7. A parade from horses to trolleybus. Ligne morte No. 13.,see the ligne morte
+1953-02-28,Rouen,France,,city article and country list
+1953-07-04,Birmingham,England,,city article and country list
+1953-10-12,Uppsala,Sweden,,Svenska Spårvägssällskapet
+1954-02-10,Belfast,Northern Ireland,,city article and country list
+1954-07-23,New Plymouth,New Zealand,,city article and country list
+1954-09-11,Christchurch,New Zealand,,country list; city article gives the year
+1954-10-01,Sunderland,England,,city article and country list
+1956-03-17,Clermont-Ferrand,France,,city article and country list
+1956-03-24,Llandudno,Wales,,city article and country list
+1956-03-29,Dunedin,New Zealand,The electric trams. The cable cars lasted another year.,country list
+1956-04-05,Gävle,Sweden,,Svenska Spårvägssällskapet
+1956-10-20,Dundee,Scotland,,city article and country list
+1956-11-16,Edinburgh,Scotland,,city article and country list
+1956-12-29,Auckland,New Zealand,The tram had I AM THE LAST TRAM on its windows. Ligne morte No. 10.,see the ligne morte
+1957-03-03,Versailles,France,,city article and country list
+1957-09-14,Liverpool,England,,city article and country list
+1958-05-03,Aberdeen,Scotland,,city article and country list
+1958-05-28,Kiruna,Sweden,Ligne morte No. 6.,see the ligne morte
+1958-06-07,Jönköping,Sweden,,Svenska Spårvägssällskapet
+1958-07-19,Perth,Australia,,city article and country list
+1958-11-22,Adelaide,Australia,Left the city at 11.40 pm. The line to Glenelg was spared.,city article and country list
+1959-05-11,Zug,Switzerland,,country list
+1959-11-07,Leeds,England,,city article and country list
+1960-01-05,Swansea,Wales,The Mumbles train. A ceremonial last one left just before noon. Ligne morte No. 9.,see the ligne morte
+1960-04-30,Locarno,Switzerland,,country list
+1960-10-08,Sheffield,England,,city article and country list
+1960-10-21,Hobart,Australia,,city article and country list
+1961-11-11,Lucerne,Switzerland,,country list
+1962-09-04,Glasgow,Scotland,"Only the 9 was left, Auchenshuggle to Dalmuir.",city article; the country list says 31 August
+1963-11-03,Bologna,Italy,,city article and country list
+1963-12-15,Schwyz,Switzerland,,country list
+1964-01-06,Lausanne,Switzerland,The 7/9. A tram runs to Renens again since 13 December 2026. Ligne morte No. 11.,see the ligne morte
+1964-05-02,Wellington,New Zealand,,city article and country list
+1965-03-31,Fribourg,Switzerland,,country list
+1965-12-31,Bergen,Norway,"A wreath, the company band, Chopin. Ligne morte No. 8.",see the ligne morte
+1967-09-02,Helsingborg,Sweden,,Svenska Spårvägssällskapet
+1967-10-02,West Berlin,Germany,,city article and country list
+1969-12-31,Verviers,Belgium,Ligne morte No. 7.,see the ligne morte
+1970-06-20,Valencia,Spain,,country list
+1971-09-19,Ballarat,Australia,,city article and country list
+1971-11-07,Århus,Denmark,,country list
+1972-04-16,Bendigo,Australia,,country list; city article gives the year
+1972-04-22,Copenhagen,Denmark,,city article and country list
+1973-04-27,Malmö,Sweden,,city article and country list
+1978-09-30,Kyoto,Japan,,country list; city article gives the year
+1978-10-01,Hamburg,Germany,,city article and country list
+1985-05-04,Kiel,Germany,,country list; city article gives the year
+1988-06-12,"Trondheim, Lade",Norway,The line to Lade; Trondheim still has one tram. Ligne morte No. 5.,see the ligne morte
