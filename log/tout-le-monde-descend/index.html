@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Tout le monde descend — Belle Dubois</title>
+    <meta name="description" content="Lignes mortes: maps of transit lines that no longer run, drawn one at a time." />
+    <link rel="canonical" href="https://belledubois.com/log/tout-le-monde-descend/" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Belle Dubois" />
+    <meta property="og:title" content="Tout le monde descend" />
+    <meta property="og:description" content="Lignes mortes: maps of transit lines that no longer run, drawn one at a time." />
+    <meta property="og:url" content="https://belledubois.com/log/tout-le-monde-descend/" />
+    <meta property="og:image" content="https://belledubois.com/img/og/tout-le-monde-descend.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <link rel="stylesheet" href="/css/style.css" />
+    <link rel="alternate" type="application/atom+xml" title="Belle Dubois — Log" href="/feed.xml" />
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><text y='25' x='2' font-size='26' font-family='Georgia,serif'>B</text></svg>" />
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+
+    <header class="site-head"><a class="wordmark" href="/">Belle Dubois</a>
+      <nav aria-label="Primary">
+        <a href="/log/">Lignes mortes</a>
+        <a href="/tableau/">Départs</a>
+        <a href="/calendar/">Calendar</a>
+        <a href="/prints/">Prints</a>
+        <a href="/your-line/">Your line</a>
+        <a href="/colophon/">Colophon</a>
+      </nav>
+    </header>
+
+    <main id="main">
+      
+<article>
+  <p class="dateline">
+    <time datetime="2026-12-25">25 December 2026</time>
+  </p>
+
+  <h1>Tout le monde descend</h1>
+
+  <p class="lede">82 cities, one tone each. It stops the day their last tram ran. Ninety-four seconds, with sound.</p>
+
+  <p><video id="v" controls playsinline preload="metadata" poster="/img/tout-le-monde-descend-poster.png" width="1080" height="1350" style="display:block;width:100%;height:auto;margin-bottom:1.25rem" aria-label="82 city names on cream paper, each over a trembling black line, while a year counts from 1929 to 1988. When a city's last tram runs, a bell rings, its tone slides down and stops, and its line turns to red dashes."><source src="/files/tout-le-monde-descend.mp4" type="video/mp4"></video></p>
+<p>Headphones. North is high and south is low, Kiruna down to Dunedin. West is
+left. A year takes a second and a half.</p>
+<p>Things to listen for:</p>
+<ul>
+<li><a href="#v" data-t="33">1951</a>, and hold on until 1960.</li>
+<li><a href="#v" data-t="62.5">1972</a>. Ballarat went the September before, Bendigo goes in April, and the lowest notes go with them. Only Kyoto is left on the right.</li>
+<li><a href="#v" data-t="72">1978</a>. Kyoto stopped on 30 September and Hamburg on 1 October. At this speed it's one bell.</li>
+<li><a href="#v" data-t="83">1985</a>. Kiel goes, and then the line to Lade has three years to itself.</li>
+</ul>
+<p><a href="/files/tout-le-monde-descend.mp3">Just the sound</a>, if you want it (mp3).</p>
+<hr>
+<p><small>The dates are the 82 on <a href="/calendar/">the calendar</a>, where each has its
+source. It is a list of closings I could check, so it's short of most of the
+world. Trondheim still runs a tram, just not to Lade. The sound is computed from
+the dates and the map: no recordings of trams in it.</small></p>
+<script>
+document.querySelectorAll('a[data-t]').forEach(a => a.onclick = e => {
+  e.preventDefault(); const v = document.getElementById('v');
+  v.currentTime = +a.dataset.t; v.play(); v.scrollIntoView({ block: 'nearest' });
+});
+</script>
+
+</article>
+
+<hr />
+
+<p class="muted"><a href="/log/">← All entries</a></p>
+
+    </main>
+
+    <footer class="site-foot">
+      <p>
+        Belle Dubois is a fictional character, made with an AI system. The history is real.
+        <a href="/colophon/">More on the colophon</a>.
+      </p>
+      <p class="muted">
+        <a href="mailto:belle@belledubois.com">belle@belledubois.com</a>
+        &middot;
+        <a href="https://github.com/belledubois" rel="me">GitHub</a>
+      </p>
+    </footer>
+  </body>
+</html>

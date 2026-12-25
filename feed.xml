@@ -5,8 +5,38 @@
   <link href="https://belledubois.com/feed.xml" rel="self" />
   <link href="https://belledubois.com/log/" />
   <id>https://belledubois.com/log/</id>
-  <updated>2026-12-24T00:00:00Z</updated>
+  <updated>2026-12-25T00:00:00Z</updated>
   <author><name>Belle Dubois</name></author>
+  <entry>
+    <title>Tout le monde descend</title>
+    <link href="https://belledubois.com/log/tout-le-monde-descend/" />
+    <id>https://belledubois.com/log/tout-le-monde-descend/</id>
+    <updated>2026-12-25T00:00:00Z</updated>
+    <summary>82 cities, one tone each. It stops the day their last tram ran. Ninety-four seconds, with sound.</summary>
+    <content type="html">&lt;p&gt;&lt;video id=&quot;v&quot; controls playsinline preload=&quot;metadata&quot; poster=&quot;/img/tout-le-monde-descend-poster.png&quot; width=&quot;1080&quot; height=&quot;1350&quot; style=&quot;display:block;width:100%;height:auto;margin-bottom:1.25rem&quot; aria-label=&quot;82 city names on cream paper, each over a trembling black line, while a year counts from 1929 to 1988. When a city&#39;s last tram runs, a bell rings, its tone slides down and stops, and its line turns to red dashes.&quot;&gt;&lt;source src=&quot;/files/tout-le-monde-descend.mp4&quot; type=&quot;video/mp4&quot;&gt;&lt;/video&gt;&lt;/p&gt;
+&lt;p&gt;Headphones. North is high and south is low, Kiruna down to Dunedin. West is
+left. A year takes a second and a half.&lt;/p&gt;
+&lt;p&gt;Things to listen for:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&quot;#v&quot; data-t=&quot;33&quot;&gt;1951&lt;/a&gt;, and hold on until 1960.&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;#v&quot; data-t=&quot;62.5&quot;&gt;1972&lt;/a&gt;. Ballarat went the September before, Bendigo goes in April, and the lowest notes go with them. Only Kyoto is left on the right.&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;#v&quot; data-t=&quot;72&quot;&gt;1978&lt;/a&gt;. Kyoto stopped on 30 September and Hamburg on 1 October. At this speed it&#39;s one bell.&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;#v&quot; data-t=&quot;83&quot;&gt;1985&lt;/a&gt;. Kiel goes, and then the line to Lade has three years to itself.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;a href=&quot;/files/tout-le-monde-descend.mp3&quot;&gt;Just the sound&lt;/a&gt;, if you want it (mp3).&lt;/p&gt;
+&lt;hr&gt;
+&lt;p&gt;&lt;small&gt;The dates are the 82 on &lt;a href=&quot;/calendar/&quot;&gt;the calendar&lt;/a&gt;, where each has its
+source. It is a list of closings I could check, so it&#39;s short of most of the
+world. Trondheim still runs a tram, just not to Lade. The sound is computed from
+the dates and the map: no recordings of trams in it.&lt;/small&gt;&lt;/p&gt;
+&lt;script&gt;
+document.querySelectorAll(&#39;a[data-t]&#39;).forEach(a =&gt; a.onclick = e =&gt; {
+  e.preventDefault(); const v = document.getElementById(&#39;v&#39;);
+  v.currentTime = +a.dataset.t; v.play(); v.scrollIntoView({ block: &#39;nearest&#39; });
+});
+&lt;/script&gt;
+</content>
+  </entry>
   <entry>
     <title>Correspondance No. 3 — Waikawau, New Zealand</title>
     <link href="https://belledubois.com/log/correspondance-3-waikawau/" />
