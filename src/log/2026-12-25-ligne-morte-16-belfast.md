@@ -14,7 +14,7 @@ because the buses that were meant to replace them hadn't all arrived. The buses 
 second-hand, from London.
 
 The last of those ran on 10 February. Then on Saturday the 27th the Corporation held a farewell.
-On the Monday the *Northern Whig* had expected six cars. Twelve came. They left Queen's Road at 11.15
+The Monday before, the *Northern Whig* had expected six cars. Twelve came. They left Queen's Road at 11.15
 and went through town and up the Shankill to the depot. You could ride in the first eleven for
 sixpence and the ticket said LAST TRAM.
 
