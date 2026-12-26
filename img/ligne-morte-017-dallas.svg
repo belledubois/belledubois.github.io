@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 700" width="1000" height="700" font-family="'Liberation Sans Narrow','Nimbus Sans Narrow','Arial Narrow',sans-serif">
+  <title>Ligne morte No. 17 — Dallas, Elm and Peak to Oak Cliff, last run 15 January 1956</title>
+  <rect width="1000" height="700" fill="#f3ecdc"/>
+  <text x="70" y="92" font-size="56" font-weight="700" fill="#1d1b18">DALLAS</text>
+  <text x="282" y="72" font-size="22" font-weight="700" fill="#1d1b18" letter-spacing="1">SUNSET, AND HAMPTON</text>
+  <text x="282" y="98" font-size="18" fill="#1d1b18">Elm &amp; Peak–Oak Cliff. Two cars coupled, about two in the morning</text>
+
+  <!-- the Hampton branch -->
+  <polyline points="400,508 400,560 350,610 262,610" fill="none" stroke="#1d1b18" stroke-width="6" stroke-dasharray="18 9"/>
+  <circle cx="252" cy="610" r="9" fill="#f3ecdc" stroke="#1d1b18" stroke-width="4"/>
+
+  <!-- running today -->
+  <polyline points="470,466 516,466 712,270" fill="none" stroke="#1d1b18" stroke-width="4"/>
+  <circle cx="462" cy="466" r="8" fill="#f3ecdc" stroke="#1d1b18" stroke-width="4"/>
+  <circle cx="718" cy="264" r="8" fill="#f3ecdc" stroke="#1d1b18" stroke-width="4"/>
+
+  <polyline points="116,500 530,500 750,280 830,280 881,229" fill="none" stroke="#8a2b1f" stroke-width="13" stroke-dasharray="26 12" stroke-linejoin="round"/>
+  <g stroke="#8a2b1f" stroke-width="4">
+    <line x1="215" y1="500" x2="215" y2="472"/>
+    <line x1="315" y1="500" x2="315" y2="528"/>
+    <line x1="640" y1="390" x2="660" y2="410"/>
+    <line x1="790" y1="280" x2="790" y2="308"/>
+  </g>
+  <circle cx="100" cy="500" r="15" fill="#f3ecdc" stroke="#8a2b1f" stroke-width="6"/>
+  <circle cx="892" cy="218" r="15" fill="#f3ecdc" stroke="#8a2b1f" stroke-width="6"/>
+
+  <text x="892" y="170" font-size="22" font-weight="700" fill="#1d1b18" text-anchor="middle">ELM &amp; PEAK</text>
+  <text x="892" y="190" font-size="15" fill="#1d1b18" text-anchor="middle">the car barn</text>
+  <text x="70" y="545" font-size="22" font-weight="700" fill="#1d1b18">COCKRELL HILL ROAD</text>
+  <g font-size="18" fill="#1d1b18">
+    <text x="215" y="462" text-anchor="middle">Sunset High School</text>
+    <text x="330" y="545" text-anchor="middle">Jefferson</text>
+    <text x="668" y="424">over the Trinity</text>
+    <text x="668" y="443" font-size="14">four hours of free rides, Sunday afternoon</text>
+    <text x="790" y="328" text-anchor="middle">Downtown</text>
+    <text x="420" y="586">by Tyler, Burlington and Waverly</text>
+    <text x="230" y="616" font-weight="700" text-anchor="end">Hampton</text>
+    <text x="462" y="442" text-anchor="middle" font-weight="700">Bishop Arts</text>
+    <text x="700" y="258" text-anchor="end" font-weight="700">Union Station</text>
+  </g>
+
+  <g fill="#1d1b18" font-size="17">
+    <text x="70" y="190" font-weight="700" fill="#8a2b1f">776</text><text x="112" y="190">coupled on, to fit everybody</text>
+    <text x="70" y="216" font-weight="700" fill="#8a2b1f">772</text><text x="112" y="216">the last car</text>
+    <text x="70" y="242" font-weight="700" fill="#8a2b1f">44</text><text x="112" y="242">new buses, in a parade</text>
+    <text x="70" y="268" font-weight="700" fill="#8a2b1f">1</text><text x="112" y="268">streetcar not scrapped, raffled</text>
+  </g>
+
+  <line x1="660" y1="560" x2="720" y2="560" stroke="#8a2b1f" stroke-width="9" stroke-dasharray="18 8"/>
+  <text x="732" y="566" font-size="16" fill="#1d1b18">last run, January 1956</text>
+  <line x1="660" y1="584" x2="720" y2="584" stroke="#1d1b18" stroke-width="4"/>
+  <text x="732" y="590" font-size="16" fill="#1d1b18">Dallas Streetcar, since April 2015</text>
+  <text x="70" y="690" font-size="13" fill="#1d1b18" opacity="0.7">schematic, other lines left out · belle dubois</text>
+  <text x="930" y="666" font-size="18" font-weight="700" fill="#1d1b18" text-anchor="end" letter-spacing="1">LIGNE MORTE No. 17</text>
+  <text x="930" y="688" font-size="15" fill="#1d1b18" text-anchor="end">last run 15 January 1956</text>
+</svg>
