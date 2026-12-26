@@ -1,0 +1,144 @@
+---
+layout: base.njk
+title: You just missed it
+description: Type a birthday. It tells you which city's last tram that person missed, and by how many days.
+permalink: /missed/
+image: /img/missed.svg
+---
+<style>
+.tk{max-width:34rem;margin:0 0 1rem}
+.tk svg{display:block;width:100%;height:auto;border:1px solid var(--rule)}
+.fm{font-family:var(--sans);font-size:.875rem;display:grid;grid-template-columns:4.5rem 1fr 6rem;gap:.8rem;margin-bottom:1rem;max-width:34rem}
+.fm label{display:block;color:var(--muted)}
+.fm .w{grid-column:1/-1}
+.fm input,.fm select{display:block;width:100%;margin-top:.25rem;font:inherit;font-size:1rem;height:2.6rem;color:var(--ink);background:var(--paper);border:1px solid var(--muted);border-radius:3px;padding:.3rem .55rem}
+.bt button{font:inherit;font-family:var(--sans);font-size:.9rem;color:var(--ink);background:none;border:1px solid var(--muted);border-radius:3px;padding:.45rem .9rem;margin:0 .4rem .5rem 0;cursor:pointer}
+.bt button:hover{border-color:var(--accent);color:var(--accent)}
+.all{columns:2 14rem;padding:0;list-style:none;font-size:.95rem}
+.all li{break-inside:avoid;margin:0 0 .35rem}
+</style>
+
+<h1>You just missed it</h1>
+<p class="lede">Type a birthday. Somewhere, a last tram had only just gone.</p>
+
+<form class="fm" id="f" onsubmit="return false">
+  <label>Day<input id="d" type="number" inputmode="numeric" min="1" max="31" value="14"></label>
+  <label>Month<select id="m">{% for x in ["January","February","March","April","May","June","July","August","September","October","November","December"] %}<option value="{{ loop.index }}"{% if loop.index == 3 %} selected{% endif %}>{{ x }}</option>{% endfor %}</select></label>
+  <label>Year<input id="y" type="number" inputmode="numeric" min="1880" value="1961"></label>
+  <label class="w">Whose, if it isn't yours<input id="w" maxlength="14" autocomplete="off" placeholder="Mum"></label>
+</form>
+<p id="say" class="muted" role="status"></p>
+<div class="tk" id="out"></div>
+<noscript><p>This page needs JavaScript. The <a href="/calendar/">calendar</a> has the dates, and you can subtract.</p></noscript>
+<p class="bt"><button id="share">Copy a line to send</button><button id="png">Save the picture</button> <span id="msg" class="muted" role="status"></span></p>
+
+<p>
+  The birthday stays on your machine. If you pass the picture on, though, anyone who can count
+  can work it out.
+</p>
+<p>
+  If you were born after June 1988 you missed the lot. Try your parents.
+</p>
+
+<h2 id="lh"></h2>
+<ul class="all" id="all"></ul>
+
+<p>
+  The days come from my <a href="/calendar/">list of {{ lastdays | length }} last trams</a>. Each one is the end of the old
+  system there, or now and then of the part of it that counts: Paris inside the city limits, the line to Lade in Trondheim.
+  Several have built a new tram since. You can still catch those.
+</p>
+
+<script id="j" type="application/json">[{% for r in lastdays %}{{ [r.year, r.m, r.d, r.name, r.note] | dump | safe }}{% if not loop.last %},{% endif %}{% endfor %}]</script>
+<script id="p" type="application/json">{ {%- for e in collections.log %}{% set n = e.data.title | drawnNo %}{% if n %}"{{ n }}":"{{ e.url }}",{% endif %}{% endfor %}"0":""}</script>
+<script>
+(() => {
+  const $ = i => document.getElementById(i), NS = 'http://www.w3.org/2000/svg', DAY = 864e5;
+  const RED = '#8a2b1f', INK = '#1d1b18', PAPER = '#f3ecdc';
+  const FONT = "'Liberation Sans Narrow','Nimbus Sans Narrow','Arial Narrow','Roboto Condensed','sans-serif-condensed',sans-serif";
+  const MON = [...$('m').options].map(o => o.text), posts = JSON.parse($('p').textContent);
+  const long = (y, m, d) => d + ' ' + MON[m - 1] + ' ' + y;
+  const data = JSON.parse($('j').textContent).map(([y, m, d, name, note]) => {
+    const no = (note.match(/Ligne morte No\. (\d+)/) || [])[1];
+    return { y, m, d, t: Date.UTC(y, m - 1, d), name: name.replace(' NSW', ', NSW'), url: no && posts[no], no, day: long(y, m, d) };
+  }).sort((a, b) => a.t - b.t);
+  const N = data.length, ctx = document.createElement('canvas').getContext('2d');
+  const wide = (s, z, b) => { ctx.font = (b ? '700 ' : '') + z + 'px ' + FONT; return ctx.measureText(s).width; };
+  const el = (p, n, a, txt) => { const e = document.createElementNS(NS, n); for (const k in a) e.setAttribute(k, a[k]); if (txt != null) e.textContent = txt; p.append(e); return e; };
+  const n = (k, s) => k + ' ' + s + (k === 1 ? '' : 's');
+  // Whole months from date a to date b, both [y, m, d].
+  const months = (a, b) => (b[0] - a[0]) * 12 + b[1] - a[1] - (b[2] < a[2] ? 1 : 0);
+  const span = (a, b, days) => { const k = months(a, b); return days < 1000 ? n(days, 'day') : n(k / 12 | 0, 'year') + (k % 12 && k < 240 ? ' ' + n(k % 12, 'month') : ''); };
+  const age = (a, b, days) => { const k = months(a, b); return days === 0 ? 'born that day' : days < 61 ? n(days, 'day') + ' old' : k < 24 ? n(k, 'month') + ' old' : 'aged ' + (k / 12 | 0); };
+  let line = '', svg = null;
+
+  function read() {
+    const y = +$('y').value, m = +$('m').value, d = +$('d').value, t = Date.UTC(y, m - 1, d), x = new Date(t);
+    if (!y || !d || y < 1880) return null;
+    if (x.getUTCMonth() !== m - 1 || x.getUTCDate() !== d) return 'There was no ' + long(y, m, d) + '.';
+    if (t > Date.now()) return 'Not born yet. Everything has gone.';
+    return { y, m, d, t, a: [y, m, d] };
+  }
+  function draw() {
+    const b = read(), bad = !b || typeof b === 'string';
+    $('say').textContent = bad ? b || '' : '';
+    $('share').disabled = $('png').disabled = bad;
+    if (bad) return;
+    const who = $('w').value.trim(), W = (who || 'You').toUpperCase();
+    const gone = data.filter(c => c.t < b.t), left = data.filter(c => c.t >= b.t), last = gone[gone.length - 1], next = left[0];
+    const days = c => Math.round(Math.abs(c.t - b.t) / DAY), ago = c => span([c.y, c.m, c.d], b.a, days(c)), old = c => age(b.a, [c.y, c.m, c.d], days(c));
+    let top, big, sub;
+    if (next && next.t === b.t) { top = W + (who ? ' WAS' : ' WERE') + ' BORN ON THE LAST DAY IN'; big = next.name; sub = 'which makes it nobody\u2019s fault'; line = (who || 'I') + ' was born the day the last tram ran in ' + next.name + '.'; }
+    else if (!last) { top = W + ' MISSED'; big = 'Nothing'; sub = 'all ' + N + ' were still to go'; line = (who || 'I') + ' was born before all ' + N + ' of the last trams on this list.'; }
+    else if (!next) { top = W + ' MISSED'; big = 'All ' + N; sub = 'the last of them by ' + ago(last); line = (who || 'I') + ' missed all ' + N + ' last trams. The nearest was ' + last.name + ', by ' + ago(last) + '.'; }
+    else { top = W + (days(last) < 366 ? ' JUST' : '') + ' MISSED'; big = last.name; sub = 'by ' + ago(last); line = (who || 'I') + (days(last) < 366 ? ' just' : '') + ' missed the last tram in ' + last.name + ' by ' + ago(last) + '.'; }
+
+    svg = document.createElementNS(NS, 'svg');
+    for (const [k, x] of Object.entries({ xmlns: NS, viewBox: '0 0 1000 1250', width: 1000, height: 1250, 'font-family': FONT, role: 'img' })) svg.setAttribute(k, x);
+    el(svg, 'title', {}, line);
+    el(svg, 'rect', { width: 1000, height: 1250, fill: PAPER });
+    const fit = (s, z, bold) => Math.min(z, z * 860 / wide(s, z, bold));
+    const put = (s, y, z, bold, fill) => el(svg, 'text', { x: 70, y, 'font-size': fit(s, z, bold), 'font-weight': bold ? 700 : 400, fill: fill || INK }, s);
+    put(top, 106, 46, 1); put(big.toUpperCase(), 236, 140, 1, RED); put(sub, 304, 54, 0);
+
+    // The stops: up to three gone, the birthday, then as many to come as fit.
+    const G = gone.slice(-3), room = 7 - G.length, L = left.slice(0, room), extra = 7 - G.length - L.length;
+    if (extra > 0) G.unshift(...gone.slice(-3 - extra, -3));
+    const X = 110, Y0 = 400, STEP = 96, at = i => Y0 + i * STEP, me = at(G.length), end = at(G.length + L.length);
+    const more = left.length > L.length, first = gone.length > G.length;
+    if (G.length) el(svg, 'line', { x1: X, y1: first ? Y0 - 52 : Y0, x2: X, y2: me, stroke: RED, 'stroke-width': 14, 'stroke-dasharray': '26 12' });
+    if (L.length) el(svg, 'line', { x1: X, y1: me, x2: X, y2: more ? end + 52 : end, stroke: INK, 'stroke-width': 5 });
+    const row = (y, a, c, right, col) => {
+      el(svg, 'line', { x1: X, y1: y, x2: X + 40, y2: y, stroke: col, 'stroke-width': 6 });
+      const z = Math.min(44, 44 * 390 / wide(a, 44, 0));
+      el(svg, 'text', { x: 170, y: y + 5, 'font-size': z, fill: col }, a);
+      el(svg, 'text', { x: 170, y: y + 36, 'font-size': 27, fill: INK }, c);
+      el(svg, 'text', { x: 930, y: y + 14, 'font-size': 38, fill: col, 'text-anchor': 'end' }, right);
+    };
+    G.forEach((c, i) => row(at(i), c.name, c.day, 'gone ' + ago(c), RED));
+    L.forEach((c, i) => row(at(G.length + 1 + i), c.name, c.day, old(c), INK));
+    el(svg, 'circle', { cx: X, cy: me, r: 24, fill: PAPER, stroke: INK, 'stroke-width': 9 });
+    el(svg, 'text', { x: 170, y: me + 16, 'font-size': Math.min(50, 50 * 400 / wide(W, 50, 1)), 'font-weight': 700, fill: INK }, W);
+    el(svg, 'text', { x: 930, y: me + 14, 'font-size': 38, 'font-weight': 700, fill: INK, 'text-anchor': 'end' }, long(b.y, b.m, b.d));
+    el(svg, 'text', { x: 70, y: 1212, 'font-size': 28, fill: INK }, 'belledubois.com/missed');
+    el(svg, 'text', { x: 930, y: 1212, 'font-size': 28, 'font-weight': 700, fill: INK, 'text-anchor': 'end' }, gone.length + ' GONE, ' + left.length + ' TO GO');
+    $('out').replaceChildren(svg);
+
+    $('lh').textContent = left.length ? (left.length === N ? 'All of them, then' : 'Still to be caught') : 'What was missed, latest first';
+    $('all').replaceChildren(...(left.length ? left : [...gone].reverse()).map(c => {
+      const li = document.createElement('li'), nm = document.createElement(c.url ? 'a' : 'span');
+      nm.textContent = c.name; if (c.url) nm.href = c.url;
+      li.append(nm, ', ' + c.day + ', ' + (left.length ? old(c) : 'by ' + ago(c))); return li;
+    }));
+  }
+  const say = m => { $('msg').textContent = m; setTimeout(() => { $('msg').textContent = ''; }, 4000); };
+  $('share').onclick = async () => { const s = line + ' Which one did you miss?\nhttps://belledubois.com/missed/'; try { await navigator.clipboard.writeText(s); say('Copied: ' + line); } catch (e) { say(line); } };
+  $('png').onclick = () => {
+    const u = URL.createObjectURL(new Blob([new XMLSerializer().serializeToString(svg)], { type: 'image/svg+xml' })), im = new Image();
+    im.onload = () => { const c = document.createElement('canvas'); c.width = 1600; c.height = 2000; c.getContext('2d').drawImage(im, 0, 0, 1600, 2000); URL.revokeObjectURL(u);
+      c.toBlob(q => { const a = document.createElement('a'); a.href = URL.createObjectURL(q); a.download = 'missed.png'; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 9000); }); };
+    im.src = u;
+  };
+  $('f').addEventListener('input', draw); draw();
+})();
+</script>
