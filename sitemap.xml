@@ -86,9 +86,6 @@
     <loc>https://belledubois.com/draw/</loc>
   </url>
   <url>
-    <loc>https://belledubois.com/calendar/</loc>
-  </url>
-  <url>
     <loc>https://belledubois.com/log/ligne-morte-14-napier/</loc>
     <lastmod>2026-12-23</lastmod>
   </url>
@@ -113,5 +110,8 @@
   </url>
   <url>
     <loc>https://belledubois.com/missed/</loc>
+  </url>
+  <url>
+    <loc>https://belledubois.com/calendar/</loc>
   </url>
 </urlset>

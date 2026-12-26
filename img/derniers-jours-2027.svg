@@ -3,7 +3,7 @@
 <rect width="1680" height="1188" fill="#f3ecdc"/>
 <text x="60" y="92" font-size="64" font-weight="700" fill="#1d1b18">DERNIERS JOURS 2027</text>
 <text x="1620" y="66" font-size="22" font-weight="700" fill="#1d1b18" text-anchor="end" letter-spacing="1">THE DAYS THE LAST TRAM RAN</text>
-<text x="1620" y="92" font-size="18" fill="#1d1b18" text-anchor="end">82 closings, 1929 to 1988, on the dates they happened</text>
+<text x="1620" y="92" font-size="18" fill="#1d1b18" text-anchor="end">102 closings, 1929 to 1988, on the dates they happened</text>
 <text x="62" y="148" font-size="21" font-weight="700" fill="#1d1b18" letter-spacing="0.5">JANUARY</text>
 <line x1="94" y1="178.0" x2="94" y2="1084.0" stroke="#1d1b18" stroke-width="2.5"/>
 <text x="82" y="183.5" font-size="16" text-anchor="end" fill="#1d1b18" font-weight="400">1</text>
@@ -45,7 +45,9 @@
 <text x="82" y="576.1" font-size="16" text-anchor="end" fill="#1d1b18" font-weight="400">14</text>
 <line x1="94" y1="570.6" x2="101" y2="570.6" stroke="#1d1b18" stroke-width="2"/>
 <text x="82" y="606.3" font-size="16" text-anchor="end" fill="#1d1b18" font-weight="400">15</text>
-<line x1="94" y1="600.8" x2="101" y2="600.8" stroke="#1d1b18" stroke-width="2"/>
+<circle cx="94" cy="600.8" r="6.5" fill="#f3ecdc" stroke="#8a2b1f" stroke-width="3.5"/>
+<text x="106" y="602.8" font-size="15.5" font-weight="700" fill="#8a2b1f">Dallas</text>
+<text x="106" y="614.8" font-size="12.5" fill="#8a2b1f">1956</text>
 <text x="82" y="636.5" font-size="16" text-anchor="end" fill="#1d1b18" font-weight="400">16</text>
 <line x1="94" y1="631.0" x2="101" y2="631.0" stroke="#1d1b18" stroke-width="2"/>
 <text x="82" y="666.7" font-size="16" text-anchor="end" fill="#1d1b18" font-weight="700">17</text>
@@ -65,7 +67,9 @@
 <line x1="94" y1="842.4" x2="101" y2="842.4" stroke="#1d1b18" stroke-width="2"/>
 <text x="82" y="878.1" font-size="16" text-anchor="end" fill="#1d1b18" font-weight="700">24</text>
 <line x1="64" y1="882.1" x2="82" y2="882.1" stroke="#1d1b18" stroke-width="1.5"/>
-<line x1="94" y1="872.6" x2="101" y2="872.6" stroke="#1d1b18" stroke-width="2"/>
+<circle cx="94" cy="872.6" r="6.5" fill="#f3ecdc" stroke="#8a2b1f" stroke-width="3.5"/>
+<text x="106" y="874.6" font-size="15.5" font-weight="700" fill="#8a2b1f">Cleveland</text>
+<text x="106" y="886.6" font-size="12.5" fill="#8a2b1f">1954</text>
 <text x="82" y="908.3" font-size="16" text-anchor="end" fill="#1d1b18" font-weight="400">25</text>
 <line x1="94" y1="902.8" x2="101" y2="902.8" stroke="#1d1b18" stroke-width="2"/>
 <text x="82" y="938.5" font-size="16" text-anchor="end" fill="#1d1b18" font-weight="400">26</text>
@@ -73,7 +77,9 @@
 <text x="82" y="968.7" font-size="16" text-anchor="end" fill="#1d1b18" font-weight="400">27</text>
 <line x1="94" y1="963.2" x2="101" y2="963.2" stroke="#1d1b18" stroke-width="2"/>
 <text x="82" y="998.9" font-size="16" text-anchor="end" fill="#1d1b18" font-weight="400">28</text>
-<line x1="94" y1="993.4" x2="101" y2="993.4" stroke="#1d1b18" stroke-width="2"/>
+<circle cx="94" cy="993.4" r="6.5" fill="#f3ecdc" stroke="#8a2b1f" stroke-width="3.5"/>
+<text x="106" y="995.4" font-size="11.5" font-weight="700" fill="#8a2b1f">Washington DC</text>
+<text x="106" y="1007.4" font-size="12.5" fill="#8a2b1f">1962</text>
 <text x="82" y="1029.1" font-size="16" text-anchor="end" fill="#1d1b18" font-weight="400">29</text>
 <line x1="94" y1="1023.6" x2="101" y2="1023.6" stroke="#1d1b18" stroke-width="2"/>
 <text x="82" y="1059.3" font-size="16" text-anchor="end" fill="#1d1b18" font-weight="400">30</text>
@@ -143,7 +149,9 @@
 <text x="213" y="878.1" font-size="16" text-anchor="end" fill="#1d1b18" font-weight="400">24</text>
 <line x1="225" y1="872.6" x2="232" y2="872.6" stroke="#1d1b18" stroke-width="2"/>
 <text x="213" y="908.3" font-size="16" text-anchor="end" fill="#1d1b18" font-weight="400">25</text>
-<line x1="225" y1="902.8" x2="232" y2="902.8" stroke="#1d1b18" stroke-width="2"/>
+<circle cx="225" cy="902.8" r="6.5" fill="#f3ecdc" stroke="#8a2b1f" stroke-width="3.5"/>
+<text x="237" y="904.8" font-size="15.5" font-weight="700" fill="#8a2b1f">Sydney</text>
+<text x="237" y="916.8" font-size="12.5" fill="#8a2b1f">1961</text>
 <text x="213" y="938.5" font-size="16" text-anchor="end" fill="#1d1b18" font-weight="400">26</text>
 <line x1="225" y1="933.0" x2="232" y2="933.0" stroke="#1d1b18" stroke-width="2"/>
 <text x="213" y="968.7" font-size="16" text-anchor="end" fill="#1d1b18" font-weight="400">27</text>
@@ -158,7 +166,9 @@
 <text x="344" y="183.5" font-size="16" text-anchor="end" fill="#1d1b18" font-weight="400">1</text>
 <line x1="356" y1="178.0" x2="363" y2="178.0" stroke="#1d1b18" stroke-width="2"/>
 <text x="344" y="213.7" font-size="16" text-anchor="end" fill="#1d1b18" font-weight="400">2</text>
-<line x1="356" y1="208.2" x2="363" y2="208.2" stroke="#1d1b18" stroke-width="2"/>
+<circle cx="356" cy="208.2" r="6.5" fill="#f3ecdc" stroke="#8a2b1f" stroke-width="3.5"/>
+<text x="368" y="210.2" font-size="15.5" font-weight="700" fill="#8a2b1f">Milwaukee</text>
+<text x="368" y="222.2" font-size="12.5" fill="#8a2b1f">1958</text>
 <text x="344" y="243.9" font-size="16" text-anchor="end" fill="#1d1b18" font-weight="400">3</text>
 <circle cx="356" cy="238.4" r="6.5" fill="#f3ecdc" stroke="#8a2b1f" stroke-width="3.5"/>
 <text x="368" y="240.4" font-size="15.0" font-weight="700" fill="#8a2b1f">Versailles</text>
@@ -235,8 +245,8 @@
 <line x1="356" y1="1053.8" x2="363" y2="1053.8" stroke="#1d1b18" stroke-width="2"/>
 <text x="344" y="1089.5" font-size="16" text-anchor="end" fill="#1d1b18" font-weight="400">31</text>
 <circle cx="356" cy="1084.0" r="6.5" fill="#f3ecdc" stroke="#8a2b1f" stroke-width="3.5"/>
-<text x="368" y="1086.0" font-size="15.5" font-weight="700" fill="#8a2b1f">Fribourg</text>
-<text x="368" y="1098.0" font-size="12.5" fill="#8a2b1f">1965</text>
+<text x="368" y="1082.5" font-size="12.5" fill="#8a2b1f"><tspan font-weight="700">Los Angeles</tspan> 1963</text>
+<text x="368" y="1095.5" font-size="12.5" fill="#8a2b1f"><tspan font-weight="700">Fribourg</tspan> 1965</text>
 <text x="455" y="148" font-size="21" font-weight="700" fill="#1d1b18" letter-spacing="0.5">APRIL</text>
 <line x1="487" y1="178.0" x2="487" y2="1053.8" stroke="#1d1b18" stroke-width="2.5"/>
 <text x="475" y="183.5" font-size="16" text-anchor="end" fill="#1d1b18" font-weight="400">1</text>
@@ -260,8 +270,8 @@
 <text x="499" y="373.2" font-size="12.5" fill="#8a2b1f">1951</text>
 <text x="475" y="394.9" font-size="16" text-anchor="end" fill="#1d1b18" font-weight="400">8</text>
 <circle cx="487" cy="389.4" r="6.5" fill="#f3ecdc" stroke="#8a2b1f" stroke-width="3.5"/>
-<text x="499" y="391.4" font-size="15.5" font-weight="700" fill="#8a2b1f">Southend</text>
-<text x="499" y="403.4" font-size="12.5" fill="#8a2b1f">1942</text>
+<text x="499" y="387.9" font-size="12.5" fill="#8a2b1f"><tspan font-weight="700">Southend</tspan> 1942</text>
+<text x="499" y="400.9" font-size="12.5" fill="#8a2b1f"><tspan font-weight="700">Detroit</tspan> 1956</text>
 <text x="475" y="425.1" font-size="16" text-anchor="end" fill="#1d1b18" font-weight="400">9</text>
 <line x1="487" y1="419.6" x2="494" y2="419.6" stroke="#1d1b18" stroke-width="2"/>
 <text x="475" y="455.3" font-size="16" text-anchor="end" fill="#1d1b18" font-weight="400">10</text>
@@ -274,7 +284,9 @@
 <text x="475" y="515.7" font-size="16" text-anchor="end" fill="#1d1b18" font-weight="400">12</text>
 <line x1="487" y1="510.2" x2="494" y2="510.2" stroke="#1d1b18" stroke-width="2"/>
 <text x="475" y="545.9" font-size="16" text-anchor="end" fill="#1d1b18" font-weight="400">13</text>
-<line x1="487" y1="540.4" x2="494" y2="540.4" stroke="#1d1b18" stroke-width="2"/>
+<circle cx="487" cy="540.4" r="6.5" fill="#f3ecdc" stroke="#8a2b1f" stroke-width="3.5"/>
+<text x="499" y="542.4" font-size="15.5" font-weight="700" fill="#8a2b1f">Brisbane</text>
+<text x="499" y="554.4" font-size="12.5" fill="#8a2b1f">1969</text>
 <text x="475" y="576.1" font-size="16" text-anchor="end" fill="#1d1b18" font-weight="400">14</text>
 <line x1="487" y1="570.6" x2="494" y2="570.6" stroke="#1d1b18" stroke-width="2"/>
 <text x="475" y="606.3" font-size="16" text-anchor="end" fill="#1d1b18" font-weight="400">15</text>
@@ -301,7 +313,9 @@
 <text x="475" y="847.9" font-size="16" text-anchor="end" fill="#1d1b18" font-weight="400">23</text>
 <line x1="487" y1="842.4" x2="494" y2="842.4" stroke="#1d1b18" stroke-width="2"/>
 <text x="475" y="878.1" font-size="16" text-anchor="end" fill="#1d1b18" font-weight="400">24</text>
-<line x1="487" y1="872.6" x2="494" y2="872.6" stroke="#1d1b18" stroke-width="2"/>
+<circle cx="487" cy="872.6" r="6.5" fill="#f3ecdc" stroke="#8a2b1f" stroke-width="3.5"/>
+<text x="499" y="874.6" font-size="15.5" font-weight="700" fill="#8a2b1f">San Diego</text>
+<text x="499" y="886.6" font-size="12.5" fill="#8a2b1f">1949</text>
 <text x="475" y="908.3" font-size="16" text-anchor="end" fill="#1d1b18" font-weight="700">25</text>
 <line x1="457" y1="912.3" x2="475" y2="912.3" stroke="#1d1b18" stroke-width="1.5"/>
 <line x1="487" y1="902.8" x2="494" y2="902.8" stroke="#1d1b18" stroke-width="2"/>
@@ -314,7 +328,9 @@
 <text x="475" y="998.9" font-size="16" text-anchor="end" fill="#1d1b18" font-weight="400">28</text>
 <line x1="487" y1="993.4" x2="494" y2="993.4" stroke="#1d1b18" stroke-width="2"/>
 <text x="475" y="1029.1" font-size="16" text-anchor="end" fill="#1d1b18" font-weight="400">29</text>
-<line x1="487" y1="1023.6" x2="494" y2="1023.6" stroke="#1d1b18" stroke-width="2"/>
+<circle cx="487" cy="1023.6" r="6.5" fill="#f3ecdc" stroke="#8a2b1f" stroke-width="3.5"/>
+<text x="499" y="1025.6" font-size="15.0" font-weight="700" fill="#8a2b1f">Cincinnati</text>
+<text x="499" y="1037.6" font-size="12.5" fill="#8a2b1f">1951</text>
 <text x="475" y="1059.3" font-size="16" text-anchor="end" fill="#1d1b18" font-weight="400">30</text>
 <circle cx="487" cy="1053.8" r="6.5" fill="#f3ecdc" stroke="#8a2b1f" stroke-width="3.5"/>
 <text x="499" y="1055.8" font-size="15.5" font-weight="700" fill="#8a2b1f">Locarno</text>
@@ -409,7 +425,9 @@
 <text x="737" y="213.7" font-size="16" text-anchor="end" fill="#1d1b18" font-weight="400">2</text>
 <line x1="749" y1="208.2" x2="756" y2="208.2" stroke="#1d1b18" stroke-width="2"/>
 <text x="737" y="243.9" font-size="16" text-anchor="end" fill="#1d1b18" font-weight="400">3</text>
-<line x1="749" y1="238.4" x2="756" y2="238.4" stroke="#1d1b18" stroke-width="2"/>
+<circle cx="749" cy="238.4" r="6.5" fill="#f3ecdc" stroke="#8a2b1f" stroke-width="3.5"/>
+<text x="761" y="240.4" font-size="15.5" font-weight="700" fill="#8a2b1f">Denver</text>
+<text x="761" y="252.4" font-size="12.5" fill="#8a2b1f">1950</text>
 <text x="737" y="274.1" font-size="16" text-anchor="end" fill="#1d1b18" font-weight="400">4</text>
 <line x1="749" y1="268.6" x2="756" y2="268.6" stroke="#1d1b18" stroke-width="2"/>
 <text x="737" y="304.3" font-size="16" text-anchor="end" fill="#1d1b18" font-weight="400">5</text>
@@ -456,11 +474,15 @@
 <text x="761" y="753.8" font-size="15.5" font-weight="700" fill="#8a2b1f">Valencia</text>
 <text x="761" y="765.8" font-size="12.5" fill="#8a2b1f">1970</text>
 <text x="737" y="787.5" font-size="16" text-anchor="end" fill="#1d1b18" font-weight="400">21</text>
-<line x1="749" y1="782.0" x2="756" y2="782.0" stroke="#1d1b18" stroke-width="2"/>
+<circle cx="749" cy="782.0" r="6.5" fill="#f3ecdc" stroke="#8a2b1f" stroke-width="3.5"/>
+<text x="761" y="784.0" font-size="15.5" font-weight="700" fill="#8a2b1f">Chicago</text>
+<text x="761" y="796.0" font-size="12.5" fill="#8a2b1f">1958</text>
 <text x="737" y="817.7" font-size="16" text-anchor="end" fill="#1d1b18" font-weight="400">22</text>
 <line x1="749" y1="812.2" x2="756" y2="812.2" stroke="#1d1b18" stroke-width="2"/>
 <text x="737" y="847.9" font-size="16" text-anchor="end" fill="#1d1b18" font-weight="400">23</text>
-<line x1="749" y1="842.4" x2="756" y2="842.4" stroke="#1d1b18" stroke-width="2"/>
+<circle cx="749" cy="842.4" r="6.5" fill="#f3ecdc" stroke="#8a2b1f" stroke-width="3.5"/>
+<text x="761" y="844.4" font-size="13.6" font-weight="700" fill="#8a2b1f">Kansas City</text>
+<text x="761" y="856.4" font-size="12.5" fill="#8a2b1f">1957</text>
 <text x="737" y="878.1" font-size="16" text-anchor="end" fill="#1d1b18" font-weight="400">24</text>
 <line x1="749" y1="872.6" x2="756" y2="872.6" stroke="#1d1b18" stroke-width="2"/>
 <text x="737" y="908.3" font-size="16" text-anchor="end" fill="#1d1b18" font-weight="400">25</text>
@@ -478,8 +500,8 @@
 <text x="761" y="1037.6" font-size="12.5" fill="#8a2b1f">1940</text>
 <text x="737" y="1059.3" font-size="16" text-anchor="end" fill="#1d1b18" font-weight="400">30</text>
 <circle cx="749" cy="1053.8" r="6.5" fill="#f3ecdc" stroke="#8a2b1f" stroke-width="3.5"/>
-<text x="761" y="1055.8" font-size="15.5" font-weight="700" fill="#8a2b1f">Hull</text>
-<text x="761" y="1067.8" font-size="12.5" fill="#8a2b1f">1945</text>
+<text x="761" y="1052.3" font-size="12.5" fill="#8a2b1f"><tspan font-weight="700">Hull</tspan> 1945</text>
+<text x="761" y="1065.3" font-size="12.5" fill="#8a2b1f"><tspan font-weight="700">Fort Collins</tspan> 1951</text>
 <text x="848" y="148" font-size="21" font-weight="700" fill="#1d1b18" letter-spacing="0.5">JULY</text>
 <line x1="880" y1="178.0" x2="880" y2="1084.0" stroke="#1d1b18" stroke-width="2.5"/>
 <text x="868" y="183.5" font-size="16" text-anchor="end" fill="#1d1b18" font-weight="400">1</text>
@@ -636,13 +658,17 @@
 <line x1="981" y1="1033.1" x2="999" y2="1033.1" stroke="#1d1b18" stroke-width="1.5"/>
 <line x1="1011" y1="1023.6" x2="1018" y2="1023.6" stroke="#1d1b18" stroke-width="2"/>
 <text x="999" y="1059.3" font-size="16" text-anchor="end" fill="#1d1b18" font-weight="400">30</text>
-<line x1="1011" y1="1053.8" x2="1018" y2="1053.8" stroke="#1d1b18" stroke-width="2"/>
+<circle cx="1011" cy="1053.8" r="6.5" fill="#f3ecdc" stroke="#8a2b1f" stroke-width="3.5"/>
+<text x="1023" y="1055.8" font-size="15.5" font-weight="700" fill="#8a2b1f">Montreal</text>
+<text x="1023" y="1067.8" font-size="12.5" fill="#8a2b1f">1959</text>
 <text x="999" y="1089.5" font-size="16" text-anchor="end" fill="#1d1b18" font-weight="400">31</text>
 <line x1="1011" y1="1084.0" x2="1018" y2="1084.0" stroke="#1d1b18" stroke-width="2"/>
 <text x="1110" y="148" font-size="21" font-weight="700" fill="#1d1b18" letter-spacing="0.5">SEPTEMBER</text>
 <line x1="1142" y1="178.0" x2="1142" y2="1053.8" stroke="#1d1b18" stroke-width="2.5"/>
 <text x="1130" y="183.5" font-size="16" text-anchor="end" fill="#1d1b18" font-weight="400">1</text>
-<line x1="1142" y1="178.0" x2="1149" y2="178.0" stroke="#1d1b18" stroke-width="2"/>
+<circle cx="1142" cy="178.0" r="6.5" fill="#f3ecdc" stroke="#8a2b1f" stroke-width="3.5"/>
+<text x="1154" y="180.0" font-size="15.5" font-weight="700" fill="#8a2b1f">Edmonton</text>
+<text x="1154" y="192.0" font-size="12.5" fill="#8a2b1f">1951</text>
 <text x="1130" y="213.7" font-size="16" text-anchor="end" fill="#1d1b18" font-weight="400">2</text>
 <circle cx="1142" cy="208.2" r="6.5" fill="#f3ecdc" stroke="#8a2b1f" stroke-width="3.5"/>
 <text x="1154" y="210.2" font-size="13.6" font-weight="700" fill="#8a2b1f">Helsingborg</text>
@@ -688,7 +714,9 @@
 <text x="1130" y="666.7" font-size="16" text-anchor="end" fill="#1d1b18" font-weight="400">17</text>
 <line x1="1142" y1="661.2" x2="1149" y2="661.2" stroke="#1d1b18" stroke-width="2"/>
 <text x="1130" y="696.9" font-size="16" text-anchor="end" fill="#1d1b18" font-weight="400">18</text>
-<line x1="1142" y1="691.4" x2="1149" y2="691.4" stroke="#1d1b18" stroke-width="2"/>
+<circle cx="1142" cy="691.4" r="6.5" fill="#f3ecdc" stroke="#8a2b1f" stroke-width="3.5"/>
+<text x="1154" y="693.4" font-size="15.5" font-weight="700" fill="#8a2b1f">Winnipeg</text>
+<text x="1154" y="705.4" font-size="12.5" fill="#8a2b1f">1955</text>
 <text x="1130" y="727.1" font-size="16" text-anchor="end" fill="#1d1b18" font-weight="700">19</text>
 <line x1="1112" y1="731.1" x2="1130" y2="731.1" stroke="#1d1b18" stroke-width="1.5"/>
 <circle cx="1142" cy="721.6" r="6.5" fill="#f3ecdc" stroke="#8a2b1f" stroke-width="3.5"/>
@@ -703,7 +731,9 @@
 <text x="1130" y="847.9" font-size="16" text-anchor="end" fill="#1d1b18" font-weight="400">23</text>
 <line x1="1142" y1="842.4" x2="1149" y2="842.4" stroke="#1d1b18" stroke-width="2"/>
 <text x="1130" y="878.1" font-size="16" text-anchor="end" fill="#1d1b18" font-weight="400">24</text>
-<line x1="1142" y1="872.6" x2="1149" y2="872.6" stroke="#1d1b18" stroke-width="2"/>
+<circle cx="1142" cy="872.6" r="6.5" fill="#f3ecdc" stroke="#8a2b1f" stroke-width="3.5"/>
+<text x="1154" y="874.6" font-size="15.5" font-weight="700" fill="#8a2b1f">Wanganui</text>
+<text x="1154" y="886.6" font-size="12.5" fill="#8a2b1f">1950</text>
 <text x="1130" y="908.3" font-size="16" text-anchor="end" fill="#1d1b18" font-weight="400">25</text>
 <line x1="1142" y1="902.8" x2="1149" y2="902.8" stroke="#1d1b18" stroke-width="2"/>
 <text x="1130" y="938.5" font-size="16" text-anchor="end" fill="#1d1b18" font-weight="700">26</text>
@@ -810,8 +840,8 @@
 <line x1="1404" y1="208.2" x2="1411" y2="208.2" stroke="#1d1b18" stroke-width="2"/>
 <text x="1392" y="243.9" font-size="16" text-anchor="end" fill="#1d1b18" font-weight="400">3</text>
 <circle cx="1404" cy="238.4" r="6.5" fill="#f3ecdc" stroke="#8a2b1f" stroke-width="3.5"/>
-<text x="1416" y="240.4" font-size="15.5" font-weight="700" fill="#8a2b1f">Bologna</text>
-<text x="1416" y="252.4" font-size="12.5" fill="#8a2b1f">1963</text>
+<text x="1416" y="236.9" font-size="12.5" fill="#8a2b1f"><tspan font-weight="700">Bologna</tspan> 1963</text>
+<text x="1416" y="249.9" font-size="12.5" fill="#8a2b1f"><tspan font-weight="700">Baltimore</tspan> 1963</text>
 <text x="1392" y="274.1" font-size="16" text-anchor="end" fill="#1d1b18" font-weight="400">4</text>
 <line x1="1404" y1="268.6" x2="1411" y2="268.6" stroke="#1d1b18" stroke-width="2"/>
 <text x="1392" y="304.3" font-size="16" text-anchor="end" fill="#1d1b18" font-weight="400">5</text>
@@ -956,8 +986,8 @@
 <line x1="1535" y1="993.4" x2="1542" y2="993.4" stroke="#1d1b18" stroke-width="2"/>
 <text x="1523" y="1029.1" font-size="16" text-anchor="end" fill="#1d1b18" font-weight="400">29</text>
 <circle cx="1535" cy="1023.6" r="6.5" fill="#f3ecdc" stroke="#8a2b1f" stroke-width="3.5"/>
-<text x="1547" y="1025.6" font-size="15.5" font-weight="700" fill="#8a2b1f">Auckland</text>
-<text x="1547" y="1037.6" font-size="12.5" fill="#8a2b1f">1956</text>
+<text x="1547" y="1022.1" font-size="12.5" fill="#8a2b1f"><tspan font-weight="700">Calgary</tspan> 1950</text>
+<text x="1547" y="1035.1" font-size="12.5" fill="#8a2b1f"><tspan font-weight="700">Auckland</tspan> 1956</text>
 <text x="1523" y="1059.3" font-size="16" text-anchor="end" fill="#1d1b18" font-weight="400">30</text>
 <line x1="1535" y1="1053.8" x2="1542" y2="1053.8" stroke="#1d1b18" stroke-width="2"/>
 <text x="1523" y="1089.5" font-size="16" text-anchor="end" fill="#1d1b18" font-weight="400">31</text>
