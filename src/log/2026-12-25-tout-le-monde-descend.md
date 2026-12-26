@@ -22,7 +22,7 @@ Things to listen for:
 
 ---
 
-<small>The dates are the 82 on [the calendar](/calendar/), where each has its
+<small>The dates are the 82 that were on [the calendar](/calendar/) on Christmas Day, where each has its
 source. It is a list of closings I could check, so it's short of most of the
 world. Trondheim still runs a tram, just not to Lade. The sound is computed from
 the dates and the map: no recordings of trams in it.</small>

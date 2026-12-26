@@ -1,28 +1,34 @@
 ---
 layout: base.njk
 title: Derniers jours 2027
-description: A free A3 wall calendar for 2027 with 82 last-tram days marked on the dates they happened. PDF to print, or add the days to your phone.
+description: A free A3 wall calendar for 2027 with 102 last-tram days marked on the dates they happened. PDF to print, or add the days to your phone.
 permalink: /calendar/
 ---
 
 <h1>Derniers jours 2027</h1>
 
-<p class="lede">A wall calendar. Twelve lines, one stop a day, and a red circle where some city's last tram ran. 82 of them, on 77 days.</p>
+<p class="lede">A wall calendar. Twelve lines, one stop a day, and a red circle where some city's last tram ran. {{ lastdays | length }} of them, on 92 days.</p>
 
-<p><a href="/files/derniers-jours-2027-A3.pdf"><img src="/img/derniers-jours-2027.png" alt="Wall calendar for 2027 on cream paper. Each month is a vertical black line with a tick for every day. Open oxblood circles mark 82 last-tram days, with city and year beside them: Swansea 1960 on 5 January, Napier 1931 on 3 February, Paris 1937 on 14 March, Sheffield 1960 on 8 October, Verviers 1969 and Bergen 1965 on 31 December. All dates are listed in the table below." width="1680" height="1188"></a></p>
+<p><a href="/files/derniers-jours-2027-A3.pdf"><img src="/img/derniers-jours-2027.png" alt="Wall calendar for 2027 on cream paper. Each month is a vertical black line with a tick for every day. Open oxblood circles mark {{ lastdays | length }} last-tram days, with city and year beside them: Swansea 1960 on 5 January, Napier 1931 on 3 February, Paris 1937 on 14 March, Sheffield 1960 on 8 October, Verviers 1969 and Bergen 1965 on 31 December. All dates are listed in the table below." width="1680" height="1188"></a></p>
 
 <p>
   <strong><a href="/files/derniers-jours-2027-A3.pdf">Print it: A3 PDF</a></strong>, 80 kB, free. Copy shops do A3 for small change. On A4 you'll need good eyes.<br>
-  <strong><a href="/files/derniers-jours.ics">Put it in your phone: .ics file</a></strong>. All 82, every year, as all-day entries that don't mark you busy.<br>
+  <strong><a href="/files/derniers-jours.ics">Put it in your phone: .ics file</a></strong>. All {{ lastdays | length }}, every year, as all-day entries that don't mark you busy.<br>
   <strong><a href="/files/last-trams.csv">Take the data: .csv file</a></strong>. Date, city, country, note, and what I checked it against. Use it for anything; say where you got it. Also <a href="https://github.com/belledubois/last-trams">on GitHub</a>.
 </p>
 
 <p>
-  I left out Cardiff, Brighton, Portsmouth and Biel. Their sources disagree
+  I left out Cardiff, Brighton, Portsmouth, Biel, Geelong, Vancouver, Ottawa, Seattle, Minneapolis and St. Louis. Their sources disagree
   with each other about the day, by a day or by a month, and I'm not printing
   a circle I can't stand behind. Glasgow's
   sources argue too, but I trust the later one: the 9 was still going to
   Dalmuir on 4 September. If you have the newspaper, <a href="mailto:{{ site.email }}?subject=Dernier%20jour">send me the date</a>.
+</p>
+
+<p>
+  26 December: twenty more. Until this morning there was nobody on it from the United States or Canada,
+  and no Sydney and no Brisbane, which was a bit much. If you printed it already, print it again or
+  copy them in from the table.
 </p>
 
 <p>
@@ -37,7 +43,7 @@ permalink: /calendar/
   there will be a 2028.
 </p>
 
-<h2>The 82</h2>
+<h2>All {{ lastdays | length }}</h2>
 
 <p>Don't look yet if you want to play <a href="/first/">Which went first?</a></p>
 
@@ -53,12 +59,12 @@ permalink: /calendar/
 </div>
 
 <p class="muted">
-  <small>"Country list" is Wikipedia's <em>List of town tramway systems</em>
+  <small>"Country list" is Wikipedia's list of tramway, street railway or streetcar systems
   for that country; "city article" is the Wikipedia article on that city's
   trams, or its operator. The Swedish society's list is at
   sparvagssallskapet.se. A closing here means the end of that city's old
   system, unless the note says otherwise. Several have built a new one since, which proves my point. Read on
-  18 December 2026, Gloucester again on the 23rd.</small>
+  18 December 2026, Gloucester again on the 23rd, the twenty new ones on the 26th.</small>
 </p>
 
 <script type="application/ld+json">

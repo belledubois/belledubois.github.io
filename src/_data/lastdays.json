@@ -50,6 +50,36 @@
   "month": "January"
  },
  {
+  "m": 1,
+  "d": 15,
+  "year": 1956,
+  "name": "Dallas",
+  "country": "United States",
+  "src": "country list, and a local museum, library, newspaper or transit history",
+  "note": "So many came for the last one that they coupled two cars together.",
+  "month": "January"
+ },
+ {
+  "m": 1,
+  "d": 24,
+  "year": 1954,
+  "name": "Cleveland",
+  "country": "United States",
+  "src": "city article and country list",
+  "note": "Free rides on the Madison line.",
+  "month": "January"
+ },
+ {
+  "m": 1,
+  "d": 28,
+  "year": 1962,
+  "name": "Washington DC",
+  "country": "United States",
+  "src": "city article and country list",
+  "note": "Car 766 into the Navy Yard barn, early on a Sunday morning.",
+  "month": "January"
+ },
+ {
   "m": 2,
   "d": 3,
   "year": 1931,
@@ -91,6 +121,16 @@
  },
  {
   "m": 2,
+  "d": 25,
+  "year": 1961,
+  "name": "Sydney",
+  "country": "Australia",
+  "src": "country list, and a local museum, library, newspaper or transit history",
+  "note": "Car 1995 went in at the workshop gate at 4.26 pm. Another account says 4.48.",
+  "month": "February"
+ },
+ {
+  "m": 2,
   "d": 28,
   "year": 1953,
   "name": "Rouen",
@@ -98,6 +138,16 @@
   "src": "city article and country list",
   "note": "",
   "month": "February"
+ },
+ {
+  "m": 3,
+  "d": 2,
+  "year": 1958,
+  "name": "Milwaukee",
+  "country": "United States",
+  "src": "city article and country list",
+  "note": "",
+  "month": "March"
  },
  {
   "m": 3,
@@ -172,6 +222,16 @@
  {
   "m": 3,
   "d": 31,
+  "year": 1963,
+  "name": "Los Angeles",
+  "country": "United States",
+  "src": "city article and country list",
+  "note": "",
+  "month": "March"
+ },
+ {
+  "m": 3,
+  "d": 31,
   "year": 1965,
   "name": "Fribourg",
   "country": "Switzerland",
@@ -211,12 +271,32 @@
  },
  {
   "m": 4,
+  "d": 8,
+  "year": 1956,
+  "name": "Detroit",
+  "country": "United States",
+  "src": "country list, and a local museum, library, newspaper or transit history",
+  "note": "Twenty-four cars up Woodward. The last had a sign on it: ADIOS.",
+  "month": "April"
+ },
+ {
+  "m": 4,
   "d": 11,
   "year": 1941,
   "name": "Bristol",
   "country": "England",
   "src": "country list; city article gives the year",
   "note": "A bomb cut the power supply.",
+  "month": "April"
+ },
+ {
+  "m": 4,
+  "d": 13,
+  "year": 1969,
+  "name": "Brisbane",
+  "country": "Australia",
+  "src": "country list, and a local museum, library, newspaper or transit history",
+  "note": "The official last was car 554. Car 534 was still out after it.",
   "month": "April"
  },
  {
@@ -241,10 +321,30 @@
  },
  {
   "m": 4,
+  "d": 24,
+  "year": 1949,
+  "name": "San Diego",
+  "country": "United States",
+  "src": "country list, and a local museum, library, newspaper or transit history",
+  "note": "",
+  "month": "April"
+ },
+ {
+  "m": 4,
   "d": 27,
   "year": 1973,
   "name": "Malmö",
   "country": "Sweden",
+  "src": "city article and country list",
+  "note": "",
+  "month": "April"
+ },
+ {
+  "m": 4,
+  "d": 29,
+  "year": 1951,
+  "name": "Cincinnati",
+  "country": "United States",
   "src": "city article and country list",
   "note": "",
   "month": "April"
@@ -331,6 +431,16 @@
  },
  {
   "m": 6,
+  "d": 3,
+  "year": 1950,
+  "name": "Denver",
+  "country": "United States",
+  "src": "country list, and a local museum, library, newspaper or transit history",
+  "note": "",
+  "month": "June"
+ },
+ {
+  "m": 6,
   "d": 7,
   "year": 1958,
   "name": "Jönköping",
@@ -371,6 +481,26 @@
  },
  {
   "m": 6,
+  "d": 21,
+  "year": 1958,
+  "name": "Chicago",
+  "country": "United States",
+  "src": "city article and country list",
+  "note": "",
+  "month": "June"
+ },
+ {
+  "m": 6,
+  "d": 23,
+  "year": 1957,
+  "name": "Kansas City",
+  "country": "United States",
+  "src": "country list, and a local museum, library, newspaper or transit history",
+  "note": "The ordinary cars stopped the day before. This one was free.",
+  "month": "June"
+ },
+ {
+  "m": 6,
   "d": 29,
   "year": 1940,
   "name": "Huddersfield",
@@ -385,6 +515,16 @@
   "year": 1945,
   "name": "Hull",
   "country": "England",
+  "src": "city article and country list",
+  "note": "",
+  "month": "June"
+ },
+ {
+  "m": 6,
+  "d": 30,
+  "year": 1951,
+  "name": "Fort Collins",
+  "country": "United States",
   "src": "city article and country list",
   "note": "",
   "month": "June"
@@ -500,6 +640,26 @@
   "month": "August"
  },
  {
+  "m": 8,
+  "d": 30,
+  "year": 1959,
+  "name": "Montreal",
+  "country": "Canada",
+  "src": "city article and country list",
+  "note": "",
+  "month": "August"
+ },
+ {
+  "m": 9,
+  "d": 1,
+  "year": 1951,
+  "name": "Edmonton",
+  "country": "Canada",
+  "src": "city article and country list",
+  "note": "",
+  "month": "September"
+ },
+ {
   "m": 9,
   "d": 2,
   "year": 1967,
@@ -551,10 +711,30 @@
  },
  {
   "m": 9,
+  "d": 18,
+  "year": 1955,
+  "name": "Winnipeg",
+  "country": "Canada",
+  "src": "city article and country list",
+  "note": "",
+  "month": "September"
+ },
+ {
+  "m": 9,
   "d": 19,
   "year": 1971,
   "name": "Ballarat",
   "country": "Australia",
+  "src": "city article and country list",
+  "note": "",
+  "month": "September"
+ },
+ {
+  "m": 9,
+  "d": 24,
+  "year": 1950,
+  "name": "Wanganui",
+  "country": "New Zealand",
   "src": "city article and country list",
   "note": "",
   "month": "September"
@@ -655,6 +835,16 @@
   "year": 1963,
   "name": "Bologna",
   "country": "Italy",
+  "src": "city article and country list",
+  "note": "",
+  "month": "November"
+ },
+ {
+  "m": 11,
+  "d": 3,
+  "year": 1963,
+  "name": "Baltimore",
+  "country": "United States",
   "src": "city article and country list",
   "note": "",
   "month": "November"
@@ -787,6 +977,16 @@
   "country": "Switzerland",
   "src": "country list",
   "note": "",
+  "month": "December"
+ },
+ {
+  "m": 12,
+  "d": 29,
+  "year": 1950,
+  "name": "Calgary",
+  "country": "Canada",
+  "src": "country list, and a local museum, library, newspaper or transit history",
+  "note": "Car 14, in from Ogden.",
   "month": "December"
  },
  {
