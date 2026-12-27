@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 700" width="1000" height="700" font-family="'Liberation Sans Narrow','Nimbus Sans Narrow','Arial Narrow',sans-serif">
+  <title>Ligne morte No. 18 — Washington, 14th and Colorado to Navy Yard, last run 28 January 1962; H Street, last run 31 March 2026</title>
+  <rect width="1000" height="700" fill="#f3ecdc"/>
+  <text x="70" y="92" font-size="56" font-weight="700" fill="#1d1b18">WASHINGTON</text>
+  <text x="408" y="72" font-size="22" font-weight="700" fill="#1d1b18" letter-spacing="1">54, AND H STREET TWICE</text>
+  <text x="408" y="98" font-size="18" fill="#1d1b18">Three last streetcars: 1949, 1962, 2026</text>
+
+  <!-- 10/12, Benning, until 1949 -->
+  <polyline points="466,374 500,340 770,340 862,248" fill="none" stroke="#1d1b18" stroke-width="5" stroke-dasharray="16 9"/>
+  <circle cx="869" cy="241" r="8" fill="#f3ecdc" stroke="#1d1b18" stroke-width="4"/>
+
+  <!-- DC Streetcar 2016-2026 -->
+  <polyline points="612,366 781,366 842,305" fill="none" stroke="#1d1b18" stroke-width="12" stroke-dasharray="24 11" stroke-linejoin="round"/>
+  <circle cx="602" cy="366" r="11" fill="#f3ecdc" stroke="#1d1b18" stroke-width="5"/>
+  <circle cx="851" cy="296" r="11" fill="#f3ecdc" stroke="#1d1b18" stroke-width="5"/>
+
+  <!-- 54 -->
+  <polyline points="440,196 440,410 530,500 610,500 650,540 650,606" fill="none" stroke="#8a2b1f" stroke-width="13" stroke-dasharray="26 12" stroke-linejoin="round"/>
+  <g stroke="#8a2b1f" stroke-width="4">
+    <line x1="440" y1="290" x2="412" y2="290"/>
+    <line x1="485" y1="455" x2="465" y2="475"/>
+    <line x1="570" y1="500" x2="570" y2="472"/>
+    <line x1="650" y1="560" x2="678" y2="560"/>
+  </g>
+  <circle cx="440" cy="180" r="15" fill="#f3ecdc" stroke="#8a2b1f" stroke-width="6"/>
+  <circle cx="650" cy="622" r="15" fill="#f3ecdc" stroke="#8a2b1f" stroke-width="6"/>
+
+  <text x="468" y="188" font-size="22" font-weight="700" fill="#1d1b18">14TH &amp; COLORADO</text>
+  <text x="626" y="630" font-size="22" font-weight="700" fill="#1d1b18" text-anchor="end">NAVY YARD</text>
+  <g font-size="18" fill="#1d1b18">
+    <text x="402" y="296" text-anchor="end">14th Street</text>
+    <text x="456" y="490" text-anchor="end">Pennsylvania Avenue</text>
+    <text x="570" y="462" text-anchor="middle">the Capitol</text>
+    <text x="688" y="566">8th Street SE</text>
+    <text x="602" y="398" text-anchor="middle" font-weight="700">Union Station</text>
+    <text x="690" y="398">H Street</text>
+    <text x="872" y="302" font-weight="700">Oklahoma</text>
+    <text x="872" y="321" font-weight="700">Avenue</text>
+    <text x="856" y="236" font-weight="700" text-anchor="end">Kenilworth Avenue</text>
+    <text x="508" y="328">New York Avenue</text>
+  </g>
+
+  <g fill="#1d1b18" font-size="17">
+    <text x="70" y="160" font-weight="700">28 January 1962</text>
+    <text x="70" y="188" font-weight="700" fill="#8a2b1f">2.17</text><text x="112" y="188">last scheduled car leaves Colorado</text>
+    <text x="70" y="214" font-weight="700" fill="#8a2b1f">3.05</text><text x="112" y="214">Navy Yard, ten minutes late</text>
+    <text x="70" y="240" font-weight="700" fill="#8a2b1f">4.45</text><text x="112" y="240">one more, for the enthusiasts</text>
+    <text x="70" y="342" font-weight="700">1 May 1949</text>
+    <text x="70" y="368">buses on H Street. Next morning people</text>
+    <text x="70" y="389">still wait for the car</text>
+    <text x="70" y="430" font-weight="700">31 March 2026</text>
+    <text x="70" y="456" font-weight="700" fill="#8a2b1f">22.40</text><text x="118" y="456">car 201, H Street</text>
+  </g>
+
+  <line x1="720" y1="446" x2="780" y2="446" stroke="#1d1b18" stroke-width="5" stroke-dasharray="16 9"/>
+  <text x="792" y="452" font-size="16" fill="#1d1b18">10 and 12, until 1949</text>
+  <line x1="720" y1="472" x2="780" y2="472" stroke="#8a2b1f" stroke-width="10" stroke-dasharray="18 8"/>
+  <text x="792" y="478" font-size="16" fill="#1d1b18">54, until 1962</text>
+  <line x1="720" y1="498" x2="780" y2="498" stroke="#1d1b18" stroke-width="10" stroke-dasharray="18 8"/>
+  <text x="792" y="504" font-size="16" fill="#1d1b18">DC Streetcar, 2016–2026</text>
+  <text x="70" y="690" font-size="13" fill="#1d1b18" opacity="0.7">schematic, other lines left out · belle dubois</text>
+  <text x="930" y="646" font-size="18" font-weight="700" fill="#1d1b18" text-anchor="end" letter-spacing="1">LIGNE MORTE No. 18</text>
+  <text x="930" y="667" font-size="15" fill="#1d1b18" text-anchor="end">last run 28 January 1962</text>
+  <text x="930" y="687" font-size="15" fill="#1d1b18" text-anchor="end">and again 31 March 2026</text>
+</svg>
