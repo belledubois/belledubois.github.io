@@ -1,0 +1,1110 @@
+{
+ "count": 177,
+ "years": [
+  {
+   "y": 1906,
+   "towns": [
+    {
+     "n": "Aldershot",
+     "note": "",
+     "back": false
+    }
+   ]
+  },
+  {
+   "y": 1913,
+   "towns": [
+    {
+     "n": "Shoreham-by-Sea",
+     "note": "",
+     "back": false
+    }
+   ]
+  },
+  {
+   "y": 1914,
+   "towns": [
+    {
+     "n": "Cambridge",
+     "note": "a horse",
+     "back": false
+    },
+    {
+     "n": "Oxford",
+     "note": "a horse",
+     "back": false
+    }
+   ]
+  },
+  {
+   "y": 1915,
+   "towns": [
+    {
+     "n": "Warrenpoint",
+     "note": "",
+     "back": false
+    }
+   ]
+  },
+  {
+   "y": 1916,
+   "towns": [
+    {
+     "n": "Inchture",
+     "note": "",
+     "back": false
+    }
+   ]
+  },
+  {
+   "y": 1917,
+   "towns": [
+    {
+     "n": "Sheerness",
+     "note": "",
+     "back": false
+    }
+   ]
+  },
+  {
+   "y": 1919,
+   "towns": [
+    {
+     "n": "Glenanne",
+     "note": "",
+     "back": false
+    }
+   ]
+  },
+  {
+   "y": 1920,
+   "towns": [
+    {
+     "n": "Derry",
+     "note": "a horse",
+     "back": false
+    },
+    {
+     "n": "Neath",
+     "note": "town gas",
+     "back": false
+    },
+    {
+     "n": "Stirling",
+     "note": "",
+     "back": false
+    }
+   ]
+  },
+  {
+   "y": 1921,
+   "towns": [
+    {
+     "n": "Folkestone",
+     "note": "",
+     "back": false
+    },
+    {
+     "n": "Taunton",
+     "note": "",
+     "back": false
+    }
+   ]
+  },
+  {
+   "y": 1924,
+   "towns": [
+    {
+     "n": "Keighley",
+     "note": "",
+     "back": false
+    }
+   ]
+  },
+  {
+   "y": 1925,
+   "towns": [
+    {
+     "n": "Castleford",
+     "note": "",
+     "back": false
+    },
+    {
+     "n": "Wantage",
+     "note": "",
+     "back": false
+    },
+    {
+     "n": "Waterloo",
+     "note": "",
+     "back": false
+    }
+   ]
+  },
+  {
+   "y": 1926,
+   "towns": [
+    {
+     "n": "Darlington",
+     "note": "",
+     "back": false
+    },
+    {
+     "n": "Ipswich",
+     "note": "",
+     "back": false
+    },
+    {
+     "n": "Kilmarnock",
+     "note": "",
+     "back": false
+    },
+    {
+     "n": "Morecambe",
+     "note": "a horse",
+     "back": false
+    },
+    {
+     "n": "Portstewart",
+     "note": "",
+     "back": false
+    },
+    {
+     "n": "Wolverton",
+     "note": "",
+     "back": false
+    }
+   ]
+  },
+  {
+   "y": 1927,
+   "towns": [
+    {
+     "n": "Bankhead",
+     "note": "",
+     "back": false
+    },
+    {
+     "n": "Camborne",
+     "note": "",
+     "back": false
+    },
+    {
+     "n": "Chesterfield",
+     "note": "",
+     "back": false
+    },
+    {
+     "n": "Glossop",
+     "note": "",
+     "back": false
+    },
+    {
+     "n": "Matlock",
+     "note": "a cable",
+     "back": false
+    },
+    {
+     "n": "Pwllheli",
+     "note": "a horse",
+     "back": false
+    },
+    {
+     "n": "West Hartlepool",
+     "note": "",
+     "back": false
+    },
+    {
+     "n": "Wisbech",
+     "note": "",
+     "back": false
+    },
+    {
+     "n": "Wrexham",
+     "note": "",
+     "back": false
+    }
+   ]
+  },
+  {
+   "y": 1928,
+   "towns": [
+    {
+     "n": "Dumbarton",
+     "note": "",
+     "back": false
+    },
+    {
+     "n": "Stoke-on-Trent",
+     "note": "",
+     "back": false
+    },
+    {
+     "n": "Worcester",
+     "note": "",
+     "back": false
+    }
+   ]
+  },
+  {
+   "y": 1929,
+   "towns": [
+    {
+     "n": "Burton upon Trent",
+     "note": "",
+     "back": false
+    },
+    {
+     "n": "Colchester",
+     "note": "",
+     "back": false
+    },
+    {
+     "n": "Gosport",
+     "note": "",
+     "back": false
+    },
+    {
+     "n": "Gravesend",
+     "note": "",
+     "back": false
+    },
+    {
+     "n": "Greenock",
+     "note": "",
+     "back": false
+    },
+    {
+     "n": "Hastings",
+     "note": "",
+     "back": false
+    },
+    {
+     "n": "Jarrow",
+     "note": "",
+     "back": false
+    },
+    {
+     "n": "Kidderminster",
+     "note": "",
+     "back": false
+    },
+    {
+     "n": "Lincoln",
+     "note": "",
+     "back": false
+    },
+    {
+     "n": "Mexborough",
+     "note": "",
+     "back": false
+    },
+    {
+     "n": "Perth",
+     "note": "",
+     "back": false
+    },
+    {
+     "n": "Swindon",
+     "note": "",
+     "back": false
+    },
+    {
+     "n": "Wolverhampton",
+     "note": "",
+     "back": true
+    }
+   ]
+  },
+  {
+   "y": 1930,
+   "towns": [
+    {
+     "n": "Barnsley",
+     "note": "",
+     "back": false
+    },
+    {
+     "n": "Chatham",
+     "note": "",
+     "back": false
+    },
+    {
+     "n": "Cheltenham",
+     "note": "",
+     "back": false
+    },
+    {
+     "n": "Chester",
+     "note": "",
+     "back": false
+    },
+    {
+     "n": "Dudley",
+     "note": "due back in 2027",
+     "back": false
+    },
+    {
+     "n": "Haslingden",
+     "note": "",
+     "back": false
+    },
+    {
+     "n": "Kinver",
+     "note": "",
+     "back": false
+    },
+    {
+     "n": "Lancaster",
+     "note": "",
+     "back": false
+    },
+    {
+     "n": "Leamington Spa",
+     "note": "",
+     "back": false
+    },
+    {
+     "n": "Maidstone",
+     "note": "",
+     "back": false
+    },
+    {
+     "n": "Peterborough",
+     "note": "",
+     "back": false
+    },
+    {
+     "n": "Wallsend",
+     "note": "",
+     "back": false
+    }
+   ]
+  },
+  {
+   "y": 1931,
+   "towns": [
+    {
+     "n": "Ayr",
+     "note": "",
+     "back": false
+    },
+    {
+     "n": "Carlisle",
+     "note": "",
+     "back": false
+    },
+    {
+     "n": "Exeter",
+     "note": "",
+     "back": false
+    },
+    {
+     "n": "Ilkeston",
+     "note": "",
+     "back": false
+    },
+    {
+     "n": "Kirkcaldy",
+     "note": "",
+     "back": false
+    },
+    {
+     "n": "Lowestoft",
+     "note": "",
+     "back": false
+    },
+    {
+     "n": "Motherwell",
+     "note": "",
+     "back": false
+    },
+    {
+     "n": "North Shields",
+     "note": "",
+     "back": false
+    },
+    {
+     "n": "Pontypridd",
+     "note": "",
+     "back": false
+    },
+    {
+     "n": "Scarborough",
+     "note": "",
+     "back": false
+    },
+    {
+     "n": "Wigan",
+     "note": "",
+     "back": false
+    }
+   ]
+  },
+  {
+   "y": 1932,
+   "towns": [
+    {
+     "n": "Accrington",
+     "note": "",
+     "back": false
+    },
+    {
+     "n": "Barrow-in-Furness",
+     "note": "",
+     "back": false
+    },
+    {
+     "n": "Cruden Bay",
+     "note": "",
+     "back": false
+    },
+    {
+     "n": "Leven",
+     "note": "",
+     "back": false
+    },
+    {
+     "n": "Luton",
+     "note": "",
+     "back": false
+    },
+    {
+     "n": "Mansfield",
+     "note": "",
+     "back": false
+    },
+    {
+     "n": "Rawtenstall",
+     "note": "",
+     "back": false
+    },
+    {
+     "n": "Rochdale",
+     "note": "",
+     "back": true
+    },
+    {
+     "n": "Wakefield",
+     "note": "",
+     "back": false
+    }
+   ]
+  },
+  {
+   "y": 1933,
+   "towns": [
+    {
+     "n": "Atherton",
+     "note": "",
+     "back": false
+    },
+    {
+     "n": "Gloucester",
+     "note": "",
+     "back": false
+    },
+    {
+     "n": "Glyn Ceiriog",
+     "note": "steam",
+     "back": false
+    },
+    {
+     "n": "Great Yarmouth",
+     "note": "",
+     "back": false
+    },
+    {
+     "n": "Llanelli",
+     "note": "",
+     "back": false
+    },
+    {
+     "n": "Wallasey",
+     "note": "",
+     "back": false
+    },
+    {
+     "n": "Walsall",
+     "note": "",
+     "back": false
+    },
+    {
+     "n": "Wath-upon-Dearne",
+     "note": "",
+     "back": false
+    }
+   ]
+  },
+  {
+   "y": 1934,
+   "towns": [
+    {
+     "n": "Colne",
+     "note": "",
+     "back": false
+    },
+    {
+     "n": "Derby",
+     "note": "",
+     "back": false
+    },
+    {
+     "n": "Dewsbury",
+     "note": "",
+     "back": false
+    },
+    {
+     "n": "Middlesbrough",
+     "note": "",
+     "back": false
+    },
+    {
+     "n": "Nelson",
+     "note": "",
+     "back": false
+    },
+    {
+     "n": "Northampton",
+     "note": "",
+     "back": false
+    },
+    {
+     "n": "Preston",
+     "note": "",
+     "back": false
+    },
+    {
+     "n": "Rhondda",
+     "note": "",
+     "back": false
+    },
+    {
+     "n": "Southport",
+     "note": "",
+     "back": false
+    },
+    {
+     "n": "Torquay",
+     "note": "",
+     "back": false
+    }
+   ]
+  },
+  {
+   "y": 1935,
+   "towns": [
+    {
+     "n": "Aberdare",
+     "note": "",
+     "back": false
+    },
+    {
+     "n": "Burnley",
+     "note": "",
+     "back": false
+    },
+    {
+     "n": "Dartford",
+     "note": "",
+     "back": false
+    },
+    {
+     "n": "Doncaster",
+     "note": "",
+     "back": false
+    },
+    {
+     "n": "Horndean",
+     "note": "",
+     "back": false
+    },
+    {
+     "n": "Middleton",
+     "note": "",
+     "back": false
+    },
+    {
+     "n": "Norwich",
+     "note": "",
+     "back": false
+    },
+    {
+     "n": "Poole",
+     "note": "",
+     "back": false
+    },
+    {
+     "n": "Warrington",
+     "note": "",
+     "back": false
+    },
+    {
+     "n": "York",
+     "note": "",
+     "back": false
+    }
+   ]
+  },
+  {
+   "y": 1936,
+   "towns": [
+    {
+     "n": "Bournemouth",
+     "note": "",
+     "back": false
+    },
+    {
+     "n": "Dover",
+     "note": "",
+     "back": false
+    },
+    {
+     "n": "Falkirk",
+     "note": "",
+     "back": false
+    },
+    {
+     "n": "Nottingham",
+     "note": "",
+     "back": true
+    },
+    {
+     "n": "Portsmouth",
+     "note": "",
+     "back": false
+    },
+    {
+     "n": "Rothesay",
+     "note": "",
+     "back": false
+    },
+    {
+     "n": "St. Helens",
+     "note": "",
+     "back": false
+    }
+   ]
+  },
+  {
+   "y": 1937,
+   "towns": [
+    {
+     "n": "Birkenhead",
+     "note": "",
+     "back": false
+    },
+    {
+     "n": "Cleethorpes",
+     "note": "",
+     "back": false
+    },
+    {
+     "n": "Dunfermline",
+     "note": "",
+     "back": false
+    },
+    {
+     "n": "Grimsby",
+     "note": "",
+     "back": false
+    },
+    {
+     "n": "Lytham",
+     "note": "",
+     "back": false
+    },
+    {
+     "n": "Margate",
+     "note": "",
+     "back": false
+    },
+    {
+     "n": "Newport",
+     "note": "",
+     "back": false
+    },
+    {
+     "n": "Swansea",
+     "note": "the town cars",
+     "back": false
+    },
+    {
+     "n": "Weston-super-Mare",
+     "note": "",
+     "back": false
+    }
+   ]
+  },
+  {
+   "y": 1938,
+   "towns": [
+    {
+     "n": "Radcliffe",
+     "note": "",
+     "back": false
+    }
+   ]
+  },
+  {
+   "y": 1939,
+   "towns": [
+    {
+     "n": "Bath",
+     "note": "",
+     "back": false
+    },
+    {
+     "n": "Brighton",
+     "note": "",
+     "back": false
+    },
+    {
+     "n": "Halifax",
+     "note": "",
+     "back": false
+    },
+    {
+     "n": "Merthyr Tydfil",
+     "note": "",
+     "back": false
+    },
+    {
+     "n": "Reading",
+     "note": "",
+     "back": false
+    },
+    {
+     "n": "Rye",
+     "note": "",
+     "back": false
+    }
+   ]
+  },
+  {
+   "y": 1940,
+   "towns": [
+    {
+     "n": "Coventry",
+     "note": "",
+     "back": false
+    },
+    {
+     "n": "Huddersfield",
+     "note": "",
+     "back": false
+    }
+   ]
+  },
+  {
+   "y": 1941,
+   "towns": [
+    {
+     "n": "Bristol",
+     "note": "",
+     "back": false
+    }
+   ]
+  },
+  {
+   "y": 1942,
+   "towns": [
+    {
+     "n": "Southend-on-Sea",
+     "note": "",
+     "back": false
+    }
+   ]
+  },
+  {
+   "y": 1945,
+   "towns": [
+    {
+     "n": "Hull",
+     "note": "",
+     "back": false
+    },
+    {
+     "n": "Plymouth",
+     "note": "",
+     "back": false
+    },
+    {
+     "n": "Stalybridge",
+     "note": "",
+     "back": false
+    }
+   ]
+  },
+  {
+   "y": 1946,
+   "towns": [
+    {
+     "n": "Darwen",
+     "note": "",
+     "back": false
+    },
+    {
+     "n": "Oldham",
+     "note": "",
+     "back": true
+    },
+    {
+     "n": "South Shields",
+     "note": "",
+     "back": false
+    }
+   ]
+  },
+  {
+   "y": 1947,
+   "towns": [
+    {
+     "n": "Ashton-under-Lyne",
+     "note": "",
+     "back": true
+    },
+    {
+     "n": "Bolton",
+     "note": "",
+     "back": false
+    },
+    {
+     "n": "Salford",
+     "note": "",
+     "back": true
+    }
+   ]
+  },
+  {
+   "y": 1948,
+   "towns": [
+    {
+     "n": "Bessbrook",
+     "note": "",
+     "back": false
+    }
+   ]
+  },
+  {
+   "y": 1949,
+   "towns": [
+    {
+     "n": "Blackburn",
+     "note": "",
+     "back": false
+    },
+    {
+     "n": "Bury",
+     "note": "",
+     "back": true
+    },
+    {
+     "n": "Leicester",
+     "note": "",
+     "back": false
+    },
+    {
+     "n": "Manchester",
+     "note": "",
+     "back": true
+    },
+    {
+     "n": "Portrush",
+     "note": "",
+     "back": false
+    },
+    {
+     "n": "Rotherham",
+     "note": "",
+     "back": true
+    },
+    {
+     "n": "Southampton",
+     "note": "",
+     "back": false
+    }
+   ]
+  },
+  {
+   "y": 1950,
+   "towns": [
+    {
+     "n": "Bradford",
+     "note": "",
+     "back": false
+    },
+    {
+     "n": "Cardiff",
+     "note": "",
+     "back": false
+    },
+    {
+     "n": "Newcastle",
+     "note": "its own; Gateshead’s cars came over the bridge until 1951",
+     "back": false
+    }
+   ]
+  },
+  {
+   "y": 1951,
+   "towns": [
+    {
+     "n": "Croydon",
+     "note": "",
+     "back": true
+    },
+    {
+     "n": "Gateshead",
+     "note": "",
+     "back": false
+    },
+    {
+     "n": "Stockport",
+     "note": "",
+     "back": false
+    }
+   ]
+  },
+  {
+   "y": 1952,
+   "towns": [
+    {
+     "n": "London",
+     "note": "",
+     "back": false
+    }
+   ]
+  },
+  {
+   "y": 1953,
+   "towns": [
+    {
+     "n": "Birmingham",
+     "note": "",
+     "back": true
+    }
+   ]
+  },
+  {
+   "y": 1954,
+   "towns": [
+    {
+     "n": "Belfast",
+     "note": "",
+     "back": false
+    },
+    {
+     "n": "Musselburgh",
+     "note": "Edinburgh’s cars",
+     "back": false
+    },
+    {
+     "n": "Sunderland",
+     "note": "",
+     "back": false
+    }
+   ]
+  },
+  {
+   "y": 1956,
+   "towns": [
+    {
+     "n": "Coatbridge",
+     "note": "Glasgow’s cars, 3 November",
+     "back": false
+    },
+    {
+     "n": "Dundee",
+     "note": "",
+     "back": false
+    },
+    {
+     "n": "Edinburgh",
+     "note": "",
+     "back": true
+    },
+    {
+     "n": "Llandudno",
+     "note": "the electric ones; the cable tram up the Great Orme still runs",
+     "back": false
+    }
+   ]
+  },
+  {
+   "y": 1957,
+   "towns": [
+    {
+     "n": "Fintona",
+     "note": "a horse",
+     "back": false
+    },
+    {
+     "n": "Liverpool",
+     "note": "",
+     "back": false
+    },
+    {
+     "n": "Paisley",
+     "note": "Glasgow’s cars, 11 May",
+     "back": false
+    }
+   ]
+  },
+  {
+   "y": 1958,
+   "towns": [
+    {
+     "n": "Aberdeen",
+     "note": "",
+     "back": false
+    }
+   ]
+  },
+  {
+   "y": 1959,
+   "towns": [
+    {
+     "n": "Leeds",
+     "note": "",
+     "back": false
+    }
+   ]
+  },
+  {
+   "y": 1960,
+   "towns": [
+    {
+     "n": "Mumbles",
+     "note": "the pier railway, by then electric",
+     "back": false
+    },
+    {
+     "n": "Sheffield",
+     "note": "",
+     "back": true
+    }
+   ]
+  },
+  {
+   "y": 1961,
+   "towns": [
+    {
+     "n": "Immingham",
+     "note": "the last tram out was at 14.12",
+     "back": false
+    }
+   ]
+  },
+  {
+   "y": 1962,
+   "towns": [
+    {
+     "n": "Glasgow",
+     "note": "",
+     "back": false
+    }
+   ]
+  }
+ ]
+}

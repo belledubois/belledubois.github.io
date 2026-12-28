@@ -1,0 +1,44 @@
+---
+title: "The year the trams stopped"
+date: 2026-12-28T03:20:00
+summary: A map of Britain and Northern Ireland with no coast on it. Every number is a town.
+image: /img/britain-last-trams.svg
+---
+
+<a href="/img/britain-last-trams.svg"><img src="/img/britain-last-trams.svg" alt="A map made only of two-digit numbers on cream paper. Each number stands where a town is and gives the year its last tram ran, so 57 is 1957. Without any coastline the numbers form the shape of Britain, with Northern Ireland to the left. Numbers from the twenties are small and grey, the thirties bold black, the fifties large and red: Glasgow 62, Immingham 61, Sheffield 60, Leeds 59, Aberdeen 58, Liverpool 57, London 52. Lancashire is packed solid. Blackpool has a thick black line in place of a number. Thirteen towns that have trams again are underlined. All towns are listed by year below." width="1000" height="1414"></a>
+
+<p>I put the years down where the towns are and left out the sea. It didn't need one.</p>
+
+<p>Lancashire doesn't fit. The towns are closer together than the numbers are wide, so everything from Preston to
+Stockport has been pushed outwards. Around Manchester, look for your number near where you'd expect it.</p>
+
+<p>96 of the {{ britain.count - 1 }} stopped between 1929 and 1939. People blame the fifties because that is when the big cities went, with
+crowds and photographs. By then there were two dozen towns left to photograph.</p>
+
+<p>Morecambe was still using horses in 1926. Pwllheli was in 1927. Fintona, in County Tyrone, was in 1957.</p>
+
+<p>Blackpool never got round to it.</p>
+
+<h2>Find yours</h2>
+
+<table class="days">
+  <tbody>
+  {%- for y in britain.years %}
+  <tr><td><strong>{{ y.y }}</strong></td><td>{% for t in y.towns %}{% if t.back %}<u>{{ t.n }}</u>{% else %}{{ t.n }}{% endif %}{% if t.note %} <small>({{ t.note }})</small>{% endif %}{% if not loop.last %}, {% endif %}{% endfor %}</td></tr>
+  {%- endfor %}
+  </tbody>
+</table>
+
+<p>Underlined: there are trams again.</p>
+
+<p>If I have your town wrong, or not at all, <a href="mailto:{{ site.email }}?subject=The%20year%20the%20trams%20stopped">tell me</a>. If you want
+it on a wall, it will be an A3 <a href="/prints/">print file</a> like the others.</p>
+
+<hr>
+
+<p><small>Source: Wikipedia, <em>List of town tramway systems in the United Kingdom</em>, read 28 December 2026, which mostly follows Keith
+Turner's directories of British tramways. I compared the years with my own <a href="/calendar/">calendar</a> where a town is on both; I have not
+checked the smaller towns against anything else. The year is the last tram of the old system, whatever pulled it. Where a big neighbour took the
+cars over, I count until the neighbour's stopped. London is one number, plus Croydon. Left out: towns that had finished by the end of 1905, suburbs that ran as part
+of a city, the Isle of Man, Weymouth's quay railway, Seaton (which opened in 1970), Carstairs, where the sources disagree, and Stockton and Thornaby,
+which are under Middlesbrough. Positions are schematic.</small></p>
