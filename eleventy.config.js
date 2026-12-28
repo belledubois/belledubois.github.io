@@ -17,7 +17,7 @@ export default function (eleventyConfig) {
   // that array is shared, and reversing it in place reorders it for every other
   // consumer too.
   eleventyConfig.addCollection("log", (collection) =>
-    [...collection.getFilteredByGlob("src/log/*.md")].sort(
+    [...collection.getFilteredByGlob("src/log/*.{md,njk}")].sort(
       (a, b) => b.data.date - a.data.date,
     ),
   );
