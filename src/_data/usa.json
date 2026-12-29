@@ -1,0 +1,4373 @@
+{
+"count": 686,
+"mapped": 603,
+"stopped": 680,
+"states": [
+{
+"s": "Alabama",
+"towns": [
+{
+"n": "Anniston",
+"y": 1932,
+"back": false,
+"note": ""
+},
+{
+"n": "Bessemer",
+"y": 1915,
+"back": false,
+"note": ""
+},
+{
+"n": "Birmingham",
+"y": 1953,
+"back": false,
+"note": ""
+},
+{
+"n": "Huntsville",
+"y": 1931,
+"back": false,
+"note": ""
+},
+{
+"n": "Mobile",
+"y": 1941,
+"back": false,
+"note": ""
+},
+{
+"n": "Montgomery",
+"y": 1936,
+"back": false,
+"note": ""
+},
+{
+"n": "Selma",
+"y": 1924,
+"back": false,
+"note": ""
+},
+{
+"n": "Sheffield",
+"y": 1933,
+"back": false,
+"note": ""
+},
+{
+"n": "Tuscaloosa",
+"y": 1941,
+"back": false,
+"note": ""
+}
+]
+},
+{
+"s": "Arizona",
+"towns": [
+{
+"n": "Douglas",
+"y": 1920,
+"back": false,
+"note": ""
+},
+{
+"n": "Phoenix",
+"y": 1948,
+"back": true,
+"note": ""
+},
+{
+"n": "Prescott",
+"y": 1911,
+"back": false,
+"note": ""
+},
+{
+"n": "Tucson",
+"y": 1930,
+"back": true,
+"note": ""
+}
+]
+},
+{
+"s": "Arkansas",
+"towns": [
+{
+"n": "Eureka Springs",
+"y": 1922,
+"back": false,
+"note": ""
+},
+{
+"n": "Fort Smith",
+"y": 1933,
+"back": false,
+"note": ""
+},
+{
+"n": "Helena",
+"y": 1933,
+"back": false,
+"note": ""
+},
+{
+"n": "Hot Springs",
+"y": 1938,
+"back": false,
+"note": ""
+},
+{
+"n": "Little Rock",
+"y": 1947,
+"back": true,
+"note": ""
+},
+{
+"n": "Pine Bluff",
+"y": 1934,
+"back": false,
+"note": ""
+},
+{
+"n": "Texarkana",
+"y": 1934,
+"back": false,
+"note": ""
+}
+]
+},
+{
+"s": "California",
+"towns": [
+{
+"n": "Alameda",
+"y": 1933,
+"back": false,
+"note": ""
+},
+{
+"n": "Bakersfield",
+"y": 1942,
+"back": false,
+"note": ""
+},
+{
+"n": "Berkeley",
+"y": 1948,
+"back": false,
+"note": ""
+},
+{
+"n": "Chico",
+"y": 1947,
+"back": false,
+"note": ""
+},
+{
+"n": "Coronado",
+"y": 1947,
+"back": false,
+"note": ""
+},
+{
+"n": "Eureka",
+"y": 1940,
+"back": false,
+"note": ""
+},
+{
+"n": "Fresno",
+"y": 1939,
+"back": false,
+"note": ""
+},
+{
+"n": "Long Beach",
+"y": 1940,
+"back": false,
+"note": ""
+},
+{
+"n": "Los Angeles",
+"y": 1963,
+"back": true,
+"note": ""
+},
+{
+"n": "Oakland",
+"y": 1948,
+"back": false,
+"note": ""
+},
+{
+"n": "Palo Alto",
+"y": 1925,
+"back": false,
+"note": ""
+},
+{
+"n": "Pasadena",
+"y": 1941,
+"back": false,
+"note": ""
+},
+{
+"n": "Pomona",
+"y": 1924,
+"back": false,
+"note": ""
+},
+{
+"n": "Redlands",
+"y": 1936,
+"back": false,
+"note": ""
+},
+{
+"n": "Richmond",
+"y": 1933,
+"back": false,
+"note": ""
+},
+{
+"n": "Riverside",
+"y": 1943,
+"back": false,
+"note": ""
+},
+{
+"n": "Sacramento",
+"y": 1947,
+"back": true,
+"note": ""
+},
+{
+"n": "San Bernardino",
+"y": 1942,
+"back": false,
+"note": ""
+},
+{
+"n": "San Diego",
+"y": 1949,
+"back": true,
+"note": ""
+},
+{
+"n": "San Francisco",
+"y": 0,
+"back": false,
+"note": ""
+},
+{
+"n": "San Jose",
+"y": 1938,
+"back": true,
+"note": ""
+},
+{
+"n": "San Pedro",
+"y": 1938,
+"back": false,
+"note": ""
+},
+{
+"n": "Santa Barbara",
+"y": 1929,
+"back": false,
+"note": ""
+},
+{
+"n": "Santa Cruz",
+"y": 1926,
+"back": false,
+"note": ""
+},
+{
+"n": "Santa Monica",
+"y": 1929,
+"back": false,
+"note": ""
+},
+{
+"n": "South San Francisco",
+"y": 1938,
+"back": false,
+"note": ""
+},
+{
+"n": "Stockton",
+"y": 1941,
+"back": false,
+"note": ""
+}
+]
+},
+{
+"s": "Colorado",
+"towns": [
+{
+"n": "Boulder",
+"y": 1931,
+"back": false,
+"note": ""
+},
+{
+"n": "Colorado Springs",
+"y": 1932,
+"back": false,
+"note": ""
+},
+{
+"n": "Denver",
+"y": 1950,
+"back": true,
+"note": ""
+},
+{
+"n": "Durango",
+"y": 1920,
+"back": false,
+"note": ""
+},
+{
+"n": "Fort Collins",
+"y": 1951,
+"back": false,
+"note": ""
+},
+{
+"n": "Grand Junction",
+"y": 1926,
+"back": false,
+"note": ""
+},
+{
+"n": "Greeley",
+"y": 1922,
+"back": false,
+"note": ""
+},
+{
+"n": "Lakewood",
+"y": 1950,
+"back": false,
+"note": ""
+},
+{
+"n": "Manitou Springs",
+"y": 1928,
+"back": false,
+"note": ""
+},
+{
+"n": "Pueblo",
+"y": 1947,
+"back": false,
+"note": ""
+},
+{
+"n": "Trinidad",
+"y": 1922,
+"back": false,
+"note": ""
+}
+]
+},
+{
+"s": "Connecticut",
+"towns": [
+{
+"n": "Bridgeport",
+"y": 1937,
+"back": false,
+"note": ""
+},
+{
+"n": "Bristol",
+"y": 1935,
+"back": false,
+"note": ""
+},
+{
+"n": "Danbury",
+"y": 1926,
+"back": false,
+"note": ""
+},
+{
+"n": "Derby",
+"y": 1937,
+"back": false,
+"note": ""
+},
+{
+"n": "Greenwich",
+"y": 1927,
+"back": false,
+"note": ""
+},
+{
+"n": "Groton",
+"y": 1928,
+"back": false,
+"note": ""
+},
+{
+"n": "Hartford",
+"y": 1941,
+"back": false,
+"note": ""
+},
+{
+"n": "Meriden",
+"y": 1931,
+"back": false,
+"note": ""
+},
+{
+"n": "Middletown",
+"y": 1929,
+"back": false,
+"note": ""
+},
+{
+"n": "Milford",
+"y": 1937,
+"back": false,
+"note": ""
+},
+{
+"n": "New Britain",
+"y": 1937,
+"back": false,
+"note": ""
+},
+{
+"n": "New Haven",
+"y": 1948,
+"back": false,
+"note": ""
+},
+{
+"n": "New London",
+"y": 1934,
+"back": false,
+"note": ""
+},
+{
+"n": "Norwalk",
+"y": 1935,
+"back": false,
+"note": ""
+},
+{
+"n": "Norwich",
+"y": 1936,
+"back": false,
+"note": ""
+},
+{
+"n": "Stamford",
+"y": 1933,
+"back": false,
+"note": ""
+},
+{
+"n": "Stratford",
+"y": 1934,
+"back": false,
+"note": ""
+},
+{
+"n": "Torrington",
+"y": 1929,
+"back": false,
+"note": ""
+},
+{
+"n": "Wallingford",
+"y": 1937,
+"back": false,
+"note": ""
+},
+{
+"n": "Waterbury",
+"y": 1937,
+"back": false,
+"note": ""
+},
+{
+"n": "Willimantic",
+"y": 1936,
+"back": false,
+"note": ""
+}
+]
+},
+{
+"s": "Delaware",
+"towns": [
+{
+"n": "Wilmington",
+"y": 1940,
+"back": false,
+"note": ""
+}
+]
+},
+{
+"s": "District of Columbia",
+"towns": [
+{
+"n": "Washington",
+"y": 1962,
+"back": false,
+"note": "and again on 31 March 2026"
+}
+]
+},
+{
+"s": "Florida",
+"towns": [
+{
+"n": "Coral Gables",
+"y": 1935,
+"back": false,
+"note": ""
+},
+{
+"n": "Fernandina Beach",
+"y": 1916,
+"back": false,
+"note": ""
+},
+{
+"n": "Jacksonville",
+"y": 1936,
+"back": false,
+"note": ""
+},
+{
+"n": "Key West",
+"y": 1926,
+"back": false,
+"note": ""
+},
+{
+"n": "Miami",
+"y": 1940,
+"back": false,
+"note": ""
+},
+{
+"n": "Miami Beach",
+"y": 1939,
+"back": false,
+"note": ""
+},
+{
+"n": "Pensacola",
+"y": 1932,
+"back": false,
+"note": ""
+},
+{
+"n": "St. Petersburg",
+"y": 1949,
+"back": false,
+"note": ""
+},
+{
+"n": "Tampa",
+"y": 1946,
+"back": true,
+"note": ""
+}
+]
+},
+{
+"s": "Georgia",
+"towns": [
+{
+"n": "Albany",
+"y": 1920,
+"back": false,
+"note": ""
+},
+{
+"n": "Americus",
+"y": 1893,
+"back": false,
+"note": ""
+},
+{
+"n": "Athens",
+"y": 1930,
+"back": false,
+"note": ""
+},
+{
+"n": "Atlanta",
+"y": 1949,
+"back": true,
+"note": ""
+},
+{
+"n": "Augusta",
+"y": 1937,
+"back": false,
+"note": ""
+},
+{
+"n": "Brunswick",
+"y": 1924,
+"back": false,
+"note": ""
+},
+{
+"n": "Columbus",
+"y": 1935,
+"back": false,
+"note": ""
+},
+{
+"n": "Gainesville",
+"y": 1925,
+"back": false,
+"note": ""
+},
+{
+"n": "Macon",
+"y": 1935,
+"back": false,
+"note": ""
+},
+{
+"n": "Rome",
+"y": 1931,
+"back": false,
+"note": ""
+},
+{
+"n": "Savannah",
+"y": 1946,
+"back": false,
+"note": ""
+},
+{
+"n": "Valdosta",
+"y": 1934,
+"back": false,
+"note": ""
+},
+{
+"n": "Waycross",
+"y": 1917,
+"back": false,
+"note": ""
+}
+]
+},
+{
+"s": "Hawaii",
+"towns": [
+{
+"n": "Honolulu",
+"y": 1941,
+"back": false,
+"note": ""
+}
+]
+},
+{
+"s": "Idaho",
+"towns": [
+{
+"n": "Boise",
+"y": 1928,
+"back": false,
+"note": "listed as an interurban"
+}
+]
+},
+{
+"s": "Illinois",
+"towns": [
+{
+"n": "Alton",
+"y": 1935,
+"back": false,
+"note": ""
+},
+{
+"n": "Aurora",
+"y": 1935,
+"back": false,
+"note": ""
+},
+{
+"n": "Belleville",
+"y": 1935,
+"back": false,
+"note": ""
+},
+{
+"n": "Belvidere",
+"y": 1915,
+"back": false,
+"note": ""
+},
+{
+"n": "Cairo",
+"y": 1933,
+"back": false,
+"note": ""
+},
+{
+"n": "Canton",
+"y": 1928,
+"back": false,
+"note": ""
+},
+{
+"n": "Centralia",
+"y": 1929,
+"back": false,
+"note": ""
+},
+{
+"n": "Charleston",
+"y": 1925,
+"back": false,
+"note": ""
+},
+{
+"n": "Chicago",
+"y": 1958,
+"back": false,
+"note": ""
+},
+{
+"n": "Chicago Heights",
+"y": 1925,
+"back": false,
+"note": ""
+},
+{
+"n": "Danville",
+"y": 1936,
+"back": false,
+"note": ""
+},
+{
+"n": "Decatur",
+"y": 1936,
+"back": false,
+"note": ""
+},
+{
+"n": "Dixon",
+"y": 1925,
+"back": false,
+"note": ""
+},
+{
+"n": "East St. Louis",
+"y": 1935,
+"back": false,
+"note": ""
+},
+{
+"n": "Elgin",
+"y": 1936,
+"back": false,
+"note": ""
+},
+{
+"n": "Evanston",
+"y": 1935,
+"back": false,
+"note": ""
+},
+{
+"n": "Freeport",
+"y": 1933,
+"back": false,
+"note": ""
+},
+{
+"n": "Galesburg",
+"y": 1933,
+"back": false,
+"note": ""
+},
+{
+"n": "Granite City",
+"y": 1958,
+"back": false,
+"note": ""
+},
+{
+"n": "Harrisburg",
+"y": 1933,
+"back": false,
+"note": ""
+},
+{
+"n": "Jacksonville",
+"y": 1930,
+"back": false,
+"note": ""
+},
+{
+"n": "Joliet",
+"y": 1934,
+"back": false,
+"note": ""
+},
+{
+"n": "Kankakee",
+"y": 1931,
+"back": false,
+"note": ""
+},
+{
+"n": "Kewanee",
+"y": 1936,
+"back": false,
+"note": ""
+},
+{
+"n": "Lincoln",
+"y": 1928,
+"back": false,
+"note": ""
+},
+{
+"n": "Mattoon",
+"y": 1927,
+"back": false,
+"note": ""
+},
+{
+"n": "Moline",
+"y": 1936,
+"back": false,
+"note": ""
+},
+{
+"n": "Mount Vernon",
+"y": 1917,
+"back": false,
+"note": ""
+},
+{
+"n": "Murphysboro",
+"y": 1928,
+"back": false,
+"note": ""
+},
+{
+"n": "Ottawa",
+"y": 1930,
+"back": false,
+"note": ""
+},
+{
+"n": "Paris",
+"y": 1926,
+"back": false,
+"note": ""
+},
+{
+"n": "Pekin",
+"y": 1935,
+"back": false,
+"note": ""
+},
+{
+"n": "Peoria",
+"y": 1946,
+"back": false,
+"note": ""
+},
+{
+"n": "Pontiac",
+"y": 1925,
+"back": false,
+"note": ""
+},
+{
+"n": "Princeton",
+"y": 1929,
+"back": false,
+"note": ""
+},
+{
+"n": "Quincy",
+"y": 1930,
+"back": false,
+"note": ""
+},
+{
+"n": "Rock Island",
+"y": 1940,
+"back": false,
+"note": ""
+},
+{
+"n": "Rockford",
+"y": 1936,
+"back": false,
+"note": ""
+},
+{
+"n": "Springfield",
+"y": 1937,
+"back": false,
+"note": ""
+},
+{
+"n": "Sterling",
+"y": 1925,
+"back": false,
+"note": ""
+},
+{
+"n": "Streator",
+"y": 1912,
+"back": false,
+"note": ""
+},
+{
+"n": "Taylorville",
+"y": 1925,
+"back": false,
+"note": ""
+},
+{
+"n": "Waukegan",
+"y": 1947,
+"back": false,
+"note": ""
+}
+]
+},
+{
+"s": "Indiana",
+"towns": [
+{
+"n": "Anderson",
+"y": 1937,
+"back": false,
+"note": ""
+},
+{
+"n": "Angola",
+"y": 1918,
+"back": false,
+"note": ""
+},
+{
+"n": "Columbus",
+"y": 1929,
+"back": false,
+"note": ""
+},
+{
+"n": "Crawfordsville",
+"y": 1922,
+"back": false,
+"note": ""
+},
+{
+"n": "East Chicago",
+"y": 1940,
+"back": false,
+"note": ""
+},
+{
+"n": "Elkhart",
+"y": 1934,
+"back": false,
+"note": ""
+},
+{
+"n": "Elwood",
+"y": 1924,
+"back": false,
+"note": ""
+},
+{
+"n": "Evansville",
+"y": 1939,
+"back": false,
+"note": ""
+},
+{
+"n": "Fort Wayne",
+"y": 1947,
+"back": false,
+"note": ""
+},
+{
+"n": "Gary",
+"y": 1947,
+"back": false,
+"note": ""
+},
+{
+"n": "Goshen",
+"y": 1920,
+"back": false,
+"note": ""
+},
+{
+"n": "Hammond",
+"y": 1946,
+"back": false,
+"note": ""
+},
+{
+"n": "Huntington",
+"y": 1910,
+"back": false,
+"note": ""
+},
+{
+"n": "Indianapolis",
+"y": 1953,
+"back": false,
+"note": ""
+},
+{
+"n": "Jeffersonville",
+"y": 1934,
+"back": false,
+"note": ""
+},
+{
+"n": "Kokomo",
+"y": 1932,
+"back": false,
+"note": ""
+},
+{
+"n": "La Porte",
+"y": 1918,
+"back": false,
+"note": ""
+},
+{
+"n": "Lafayette",
+"y": 1940,
+"back": false,
+"note": ""
+},
+{
+"n": "Logansport",
+"y": 1932,
+"back": false,
+"note": ""
+},
+{
+"n": "Madison",
+"y": 1918,
+"back": false,
+"note": ""
+},
+{
+"n": "Marion",
+"y": 1947,
+"back": false,
+"note": ""
+},
+{
+"n": "Michigan City",
+"y": 1932,
+"back": false,
+"note": ""
+},
+{
+"n": "Muncie",
+"y": 1932,
+"back": false,
+"note": ""
+},
+{
+"n": "New Albany",
+"y": 1946,
+"back": false,
+"note": ""
+},
+{
+"n": "New Castle",
+"y": 1922,
+"back": false,
+"note": ""
+},
+{
+"n": "Peru",
+"y": 1934,
+"back": false,
+"note": ""
+},
+{
+"n": "Richmond",
+"y": 1938,
+"back": false,
+"note": ""
+},
+{
+"n": "South Bend",
+"y": 1940,
+"back": false,
+"note": ""
+},
+{
+"n": "Terre Haute",
+"y": 1939,
+"back": false,
+"note": ""
+},
+{
+"n": "Vincennes",
+"y": 1938,
+"back": false,
+"note": ""
+},
+{
+"n": "Wabash",
+"y": 1930,
+"back": false,
+"note": ""
+},
+{
+"n": "Warsaw",
+"y": 1938,
+"back": false,
+"note": ""
+},
+{
+"n": "Washington",
+"y": 1935,
+"back": false,
+"note": ""
+}
+]
+},
+{
+"s": "Iowa",
+"towns": [
+{
+"n": "Albia",
+"y": 1922,
+"back": false,
+"note": ""
+},
+{
+"n": "Boone",
+"y": 1925,
+"back": false,
+"note": ""
+},
+{
+"n": "Burlington",
+"y": 1929,
+"back": false,
+"note": ""
+},
+{
+"n": "Cedar Falls",
+"y": 1941,
+"back": false,
+"note": ""
+},
+{
+"n": "Centerville",
+"y": 1925,
+"back": false,
+"note": ""
+},
+{
+"n": "Charles City",
+"y": 1921,
+"back": false,
+"note": ""
+},
+{
+"n": "Clinton",
+"y": 1937,
+"back": false,
+"note": ""
+},
+{
+"n": "Colfax",
+"y": 1920,
+"back": false,
+"note": ""
+},
+{
+"n": "Davenport",
+"y": 1936,
+"back": false,
+"note": ""
+},
+{
+"n": "Des Moines",
+"y": 1951,
+"back": false,
+"note": ""
+},
+{
+"n": "Dubuque",
+"y": 1932,
+"back": false,
+"note": ""
+},
+{
+"n": "Fort Dodge",
+"y": 1925,
+"back": false,
+"note": ""
+},
+{
+"n": "Fort Madison",
+"y": 1930,
+"back": false,
+"note": ""
+},
+{
+"n": "Independence",
+"y": 1907,
+"back": false,
+"note": ""
+},
+{
+"n": "Iowa City",
+"y": 1930,
+"back": false,
+"note": ""
+},
+{
+"n": "Keokuk",
+"y": 1928,
+"back": false,
+"note": ""
+},
+{
+"n": "Marshalltown",
+"y": 1928,
+"back": false,
+"note": ""
+},
+{
+"n": "Muscatine",
+"y": 1929,
+"back": false,
+"note": ""
+},
+{
+"n": "Oskaloosa",
+"y": 1926,
+"back": false,
+"note": ""
+},
+{
+"n": "Ottumwa",
+"y": 1930,
+"back": false,
+"note": ""
+},
+{
+"n": "Sioux City",
+"y": 1948,
+"back": false,
+"note": ""
+},
+{
+"n": "Waterloo",
+"y": 1939,
+"back": false,
+"note": ""
+}
+]
+},
+{
+"s": "Kansas",
+"towns": [
+{
+"n": "Atchison",
+"y": 1928,
+"back": false,
+"note": ""
+},
+{
+"n": "Coffeyville",
+"y": 1947,
+"back": false,
+"note": ""
+},
+{
+"n": "Emporia",
+"y": 1928,
+"back": false,
+"note": ""
+},
+{
+"n": "Fort Scott",
+"y": 1918,
+"back": false,
+"note": ""
+},
+{
+"n": "Girard",
+"y": 1909,
+"back": false,
+"note": ""
+},
+{
+"n": "Hutchinson",
+"y": 1925,
+"back": false,
+"note": ""
+},
+{
+"n": "Independence",
+"y": 1947,
+"back": false,
+"note": ""
+},
+{
+"n": "Junction City",
+"y": 1934,
+"back": false,
+"note": ""
+},
+{
+"n": "Kansas City",
+"y": 1957,
+"back": false,
+"note": ""
+},
+{
+"n": "Lawrence",
+"y": 1933,
+"back": false,
+"note": ""
+},
+{
+"n": "Leavenworth",
+"y": 1925,
+"back": false,
+"note": ""
+},
+{
+"n": "Manhattan",
+"y": 1934,
+"back": false,
+"note": ""
+},
+{
+"n": "Newton",
+"y": 1925,
+"back": false,
+"note": ""
+},
+{
+"n": "Pittsburg",
+"y": 1932,
+"back": false,
+"note": ""
+},
+{
+"n": "Salina",
+"y": 1933,
+"back": false,
+"note": ""
+},
+{
+"n": "Topeka",
+"y": 1937,
+"back": false,
+"note": ""
+},
+{
+"n": "Wichita",
+"y": 1933,
+"back": false,
+"note": ""
+}
+]
+},
+{
+"s": "Kentucky",
+"towns": [
+{
+"n": "Ashland",
+"y": 1936,
+"back": false,
+"note": ""
+},
+{
+"n": "Covington",
+"y": 1950,
+"back": false,
+"note": ""
+},
+{
+"n": "Frankfort",
+"y": 1934,
+"back": false,
+"note": ""
+},
+{
+"n": "Henderson",
+"y": 1923,
+"back": false,
+"note": ""
+},
+{
+"n": "Lexington",
+"y": 1938,
+"back": false,
+"note": ""
+},
+{
+"n": "Louisville",
+"y": 1948,
+"back": false,
+"note": ""
+},
+{
+"n": "Owensboro",
+"y": 1934,
+"back": false,
+"note": ""
+},
+{
+"n": "Paducah",
+"y": 1932,
+"back": false,
+"note": ""
+}
+]
+},
+{
+"s": "Louisiana",
+"towns": [
+{
+"n": "Alexandria",
+"y": 1926,
+"back": false,
+"note": ""
+},
+{
+"n": "Baton Rouge",
+"y": 1936,
+"back": false,
+"note": ""
+},
+{
+"n": "Lake Charles",
+"y": 1927,
+"back": false,
+"note": ""
+},
+{
+"n": "Monroe",
+"y": 1938,
+"back": false,
+"note": ""
+},
+{
+"n": "New Orleans",
+"y": 0,
+"back": false,
+"note": ""
+},
+{
+"n": "Shreveport",
+"y": 1939,
+"back": false,
+"note": ""
+}
+]
+},
+{
+"s": "Maine",
+"towns": [
+{
+"n": "Augusta",
+"y": 1932,
+"back": false,
+"note": ""
+},
+{
+"n": "Bangor",
+"y": 1945,
+"back": false,
+"note": ""
+},
+{
+"n": "Bath",
+"y": 1932,
+"back": false,
+"note": ""
+},
+{
+"n": "Biddeford",
+"y": 1939,
+"back": false,
+"note": ""
+},
+{
+"n": "Calais",
+"y": 1929,
+"back": false,
+"note": ""
+},
+{
+"n": "Lewiston",
+"y": 1941,
+"back": false,
+"note": ""
+},
+{
+"n": "Norway",
+"y": 1918,
+"back": false,
+"note": ""
+},
+{
+"n": "Portland",
+"y": 1941,
+"back": false,
+"note": ""
+},
+{
+"n": "Rockland",
+"y": 1931,
+"back": false,
+"note": ""
+},
+{
+"n": "Sanford",
+"y": 1947,
+"back": false,
+"note": ""
+},
+{
+"n": "Waterville",
+"y": 1937,
+"back": false,
+"note": ""
+}
+]
+},
+{
+"s": "Maryland",
+"towns": [
+{
+"n": "Baltimore",
+"y": 1963,
+"back": true,
+"note": ""
+},
+{
+"n": "Cumberland",
+"y": 1932,
+"back": false,
+"note": ""
+},
+{
+"n": "Frederick",
+"y": 1937,
+"back": false,
+"note": ""
+},
+{
+"n": "Hagerstown",
+"y": 1939,
+"back": false,
+"note": ""
+}
+]
+},
+{
+"s": "Massachusetts",
+"towns": [
+{
+"n": "Attleboro",
+"y": 1932,
+"back": false,
+"note": ""
+},
+{
+"n": "Boston",
+"y": 0,
+"back": false,
+"note": ""
+},
+{
+"n": "Brockton",
+"y": 1937,
+"back": false,
+"note": ""
+},
+{
+"n": "Fall River",
+"y": 1936,
+"back": false,
+"note": ""
+},
+{
+"n": "Fitchburg",
+"y": 1932,
+"back": false,
+"note": ""
+},
+{
+"n": "Framingham",
+"y": 1925,
+"back": false,
+"note": ""
+},
+{
+"n": "Gardner",
+"y": 1924,
+"back": false,
+"note": ""
+},
+{
+"n": "Gloucester",
+"y": 1919,
+"back": false,
+"note": ""
+},
+{
+"n": "Greenfield",
+"y": 1934,
+"back": false,
+"note": ""
+},
+{
+"n": "Haverhill",
+"y": 1936,
+"back": false,
+"note": ""
+},
+{
+"n": "Lawrence",
+"y": 1936,
+"back": false,
+"note": ""
+},
+{
+"n": "Lowell",
+"y": 1936,
+"back": false,
+"note": ""
+},
+{
+"n": "Lynn",
+"y": 1937,
+"back": false,
+"note": ""
+},
+{
+"n": "New Bedford",
+"y": 1947,
+"back": false,
+"note": ""
+},
+{
+"n": "Newburyport",
+"y": 1930,
+"back": false,
+"note": ""
+},
+{
+"n": "Northampton",
+"y": 1933,
+"back": false,
+"note": ""
+},
+{
+"n": "Norwood",
+"y": 1920,
+"back": false,
+"note": ""
+},
+{
+"n": "Oak Bluffs",
+"y": 1918,
+"back": false,
+"note": ""
+},
+{
+"n": "Pittsfield",
+"y": 1932,
+"back": false,
+"note": ""
+},
+{
+"n": "Plymouth",
+"y": 1928,
+"back": false,
+"note": ""
+},
+{
+"n": "Quincy",
+"y": 1948,
+"back": false,
+"note": ""
+},
+{
+"n": "Salem",
+"y": 1937,
+"back": false,
+"note": ""
+},
+{
+"n": "Springfield",
+"y": 1940,
+"back": false,
+"note": ""
+},
+{
+"n": "Stoneham",
+"y": 1946,
+"back": false,
+"note": ""
+},
+{
+"n": "Taunton",
+"y": 1932,
+"back": false,
+"note": ""
+},
+{
+"n": "Ware",
+"y": 1918,
+"back": false,
+"note": ""
+},
+{
+"n": "Worcester",
+"y": 1945,
+"back": false,
+"note": ""
+}
+]
+},
+{
+"s": "Michigan",
+"towns": [
+{
+"n": "Adrian",
+"y": 1924,
+"back": false,
+"note": ""
+},
+{
+"n": "Ann Arbor",
+"y": 1925,
+"back": false,
+"note": ""
+},
+{
+"n": "Bay City",
+"y": 1921,
+"back": false,
+"note": ""
+},
+{
+"n": "Benton Harbor",
+"y": 1935,
+"back": false,
+"note": ""
+},
+{
+"n": "Detroit",
+"y": 1956,
+"back": true,
+"note": ""
+},
+{
+"n": "Escanaba",
+"y": 1932,
+"back": false,
+"note": ""
+},
+{
+"n": "Flint",
+"y": 1936,
+"back": false,
+"note": ""
+},
+{
+"n": "Grand Rapids",
+"y": 1935,
+"back": false,
+"note": ""
+},
+{
+"n": "Iron River",
+"y": 1921,
+"back": false,
+"note": ""
+},
+{
+"n": "Ishpeming",
+"y": 1927,
+"back": false,
+"note": ""
+},
+{
+"n": "Jackson",
+"y": 1936,
+"back": false,
+"note": ""
+},
+{
+"n": "Kalamazoo",
+"y": 1932,
+"back": false,
+"note": ""
+},
+{
+"n": "Lansing",
+"y": 1933,
+"back": false,
+"note": ""
+},
+{
+"n": "Manistee",
+"y": 1921,
+"back": false,
+"note": ""
+},
+{
+"n": "Marquette",
+"y": 1935,
+"back": false,
+"note": ""
+},
+{
+"n": "Menominee",
+"y": 1928,
+"back": false,
+"note": ""
+},
+{
+"n": "Mount Clemens",
+"y": 1930,
+"back": false,
+"note": ""
+},
+{
+"n": "Muskegon",
+"y": 1929,
+"back": false,
+"note": ""
+},
+{
+"n": "Owosso",
+"y": 1929,
+"back": false,
+"note": ""
+},
+{
+"n": "Pontiac",
+"y": 1932,
+"back": false,
+"note": ""
+},
+{
+"n": "Port Huron",
+"y": 1930,
+"back": false,
+"note": ""
+},
+{
+"n": "Saginaw",
+"y": 1931,
+"back": false,
+"note": ""
+},
+{
+"n": "Sault Ste. Marie",
+"y": 1931,
+"back": false,
+"note": ""
+}
+]
+},
+{
+"s": "Minnesota",
+"towns": [
+{
+"n": "Brainerd",
+"y": 1898,
+"back": false,
+"note": ""
+},
+{
+"n": "Breckenridge",
+"y": 1925,
+"back": false,
+"note": ""
+},
+{
+"n": "Duluth",
+"y": 1939,
+"back": false,
+"note": ""
+},
+{
+"n": "Mankato",
+"y": 1930,
+"back": false,
+"note": ""
+},
+{
+"n": "Minneapolis",
+"y": 1954,
+"back": true,
+"note": ""
+},
+{
+"n": "Moorhead",
+"y": 1937,
+"back": false,
+"note": ""
+},
+{
+"n": "St. Cloud",
+"y": 1936,
+"back": false,
+"note": ""
+},
+{
+"n": "St. Paul",
+"y": 1954,
+"back": true,
+"note": ""
+},
+{
+"n": "Stillwater",
+"y": 1932,
+"back": false,
+"note": ""
+},
+{
+"n": "Winona",
+"y": 1938,
+"back": false,
+"note": ""
+}
+]
+},
+{
+"s": "Mississippi",
+"towns": [
+{
+"n": "Biloxi",
+"y": 1932,
+"back": false,
+"note": ""
+},
+{
+"n": "Columbus",
+"y": 1920,
+"back": false,
+"note": ""
+},
+{
+"n": "Greenville",
+"y": 1929,
+"back": false,
+"note": ""
+},
+{
+"n": "Gulfport",
+"y": 1932,
+"back": false,
+"note": ""
+},
+{
+"n": "Jackson",
+"y": 1935,
+"back": false,
+"note": ""
+},
+{
+"n": "Laurel",
+"y": 1934,
+"back": false,
+"note": ""
+},
+{
+"n": "Natchez",
+"y": 1928,
+"back": false,
+"note": ""
+},
+{
+"n": "Vicksburg",
+"y": 1935,
+"back": false,
+"note": ""
+},
+{
+"n": "Yazoo City",
+"y": 1918,
+"back": false,
+"note": ""
+}
+]
+},
+{
+"s": "Missouri",
+"towns": [
+{
+"n": "Cape Girardeau",
+"y": 1934,
+"back": false,
+"note": ""
+},
+{
+"n": "Carthage",
+"y": 1935,
+"back": false,
+"note": ""
+},
+{
+"n": "Independence",
+"y": 1935,
+"back": false,
+"note": ""
+},
+{
+"n": "Jefferson City",
+"y": 1934,
+"back": false,
+"note": ""
+},
+{
+"n": "Joplin",
+"y": 1935,
+"back": false,
+"note": ""
+},
+{
+"n": "Kansas City",
+"y": 1957,
+"back": true,
+"note": ""
+},
+{
+"n": "Sedalia",
+"y": 1931,
+"back": false,
+"note": ""
+},
+{
+"n": "Springfield",
+"y": 1937,
+"back": false,
+"note": ""
+},
+{
+"n": "St. Joseph",
+"y": 1939,
+"back": false,
+"note": ""
+},
+{
+"n": "St. Louis",
+"y": 1966,
+"back": true,
+"note": ""
+}
+]
+},
+{
+"s": "Montana",
+"towns": [
+{
+"n": "Anaconda",
+"y": 1951,
+"back": false,
+"note": ""
+},
+{
+"n": "Bozeman",
+"y": 1921,
+"back": false,
+"note": ""
+},
+{
+"n": "Butte",
+"y": 1937,
+"back": false,
+"note": ""
+},
+{
+"n": "Great Falls",
+"y": 1931,
+"back": false,
+"note": ""
+},
+{
+"n": "Helena",
+"y": 1928,
+"back": false,
+"note": ""
+},
+{
+"n": "Missoula",
+"y": 1932,
+"back": false,
+"note": ""
+}
+]
+},
+{
+"s": "Nebraska",
+"towns": [
+{
+"n": "Beatrice",
+"y": 1897,
+"back": false,
+"note": ""
+},
+{
+"n": "Kearney",
+"y": 1898,
+"back": false,
+"note": ""
+},
+{
+"n": "Lincoln",
+"y": 1945,
+"back": false,
+"note": ""
+},
+{
+"n": "Norfolk",
+"y": 1897,
+"back": false,
+"note": ""
+},
+{
+"n": "Omaha",
+"y": 1955,
+"back": false,
+"note": ""
+},
+{
+"n": "Plattsmouth",
+"y": 1892,
+"back": false,
+"note": ""
+}
+]
+},
+{
+"s": "Nevada",
+"towns": [
+{
+"n": "Reno",
+"y": 1927,
+"back": false,
+"note": ""
+}
+]
+},
+{
+"s": "New Hampshire",
+"towns": [
+{
+"n": "Charlestown",
+"y": 1956,
+"back": false,
+"note": ""
+},
+{
+"n": "Claremont",
+"y": 1945,
+"back": false,
+"note": ""
+},
+{
+"n": "Concord",
+"y": 1933,
+"back": false,
+"note": ""
+},
+{
+"n": "Dover",
+"y": 1926,
+"back": false,
+"note": ""
+},
+{
+"n": "Exeter",
+"y": 1924,
+"back": false,
+"note": ""
+},
+{
+"n": "Keene",
+"y": 1926,
+"back": false,
+"note": ""
+},
+{
+"n": "Laconia",
+"y": 1926,
+"back": false,
+"note": ""
+},
+{
+"n": "Manchester",
+"y": 1940,
+"back": false,
+"note": ""
+},
+{
+"n": "Nashua",
+"y": 1932,
+"back": false,
+"note": ""
+},
+{
+"n": "Portsmouth",
+"y": 1925,
+"back": false,
+"note": ""
+},
+{
+"n": "Rochester",
+"y": 1925,
+"back": false,
+"note": ""
+}
+]
+},
+{
+"s": "New Jersey",
+"towns": [
+{
+"n": "Asbury Park",
+"y": 1931,
+"back": false,
+"note": ""
+},
+{
+"n": "Atlantic City",
+"y": 1955,
+"back": false,
+"note": ""
+},
+{
+"n": "Camden",
+"y": 1935,
+"back": true,
+"note": ""
+},
+{
+"n": "Cape May",
+"y": 1913,
+"back": false,
+"note": ""
+},
+{
+"n": "Elizabeth",
+"y": 1931,
+"back": false,
+"note": ""
+},
+{
+"n": "Fort Lee",
+"y": 1938,
+"back": false,
+"note": ""
+},
+{
+"n": "Hackensack",
+"y": 1938,
+"back": false,
+"note": ""
+},
+{
+"n": "Jersey City",
+"y": 1949,
+"back": true,
+"note": "Hudson County"
+},
+{
+"n": "Keyport",
+"y": 1923,
+"back": false,
+"note": ""
+},
+{
+"n": "Morristown",
+"y": 1927,
+"back": false,
+"note": ""
+},
+{
+"n": "New Brunswick",
+"y": 1931,
+"back": false,
+"note": ""
+},
+{
+"n": "Newark",
+"y": 0,
+"back": false,
+"note": ""
+},
+{
+"n": "Paterson",
+"y": 1928,
+"back": false,
+"note": ""
+},
+{
+"n": "Phillipsburg",
+"y": 1931,
+"back": false,
+"note": ""
+},
+{
+"n": "Plainfield",
+"y": 1925,
+"back": false,
+"note": ""
+},
+{
+"n": "Point Pleasant",
+"y": 1919,
+"back": false,
+"note": ""
+},
+{
+"n": "Red Bank",
+"y": 1921,
+"back": false,
+"note": ""
+},
+{
+"n": "Rutherford",
+"y": 1921,
+"back": false,
+"note": ""
+},
+{
+"n": "Trenton",
+"y": 1934,
+"back": true,
+"note": ""
+},
+{
+"n": "Wildwood",
+"y": 1946,
+"back": false,
+"note": ""
+}
+]
+},
+{
+"s": "New Mexico",
+"towns": [
+{
+"n": "Albuquerque",
+"y": 1927,
+"back": false,
+"note": ""
+},
+{
+"n": "Las Vegas",
+"y": 1928,
+"back": false,
+"note": ""
+}
+]
+},
+{
+"s": "New York",
+"towns": [
+{
+"n": "Albany",
+"y": 1946,
+"back": false,
+"note": ""
+},
+{
+"n": "Albia",
+"y": 1933,
+"back": false,
+"note": ""
+},
+{
+"n": "Amsterdam",
+"y": 1936,
+"back": false,
+"note": ""
+},
+{
+"n": "Babylon",
+"y": 1920,
+"back": false,
+"note": ""
+},
+{
+"n": "Batavia",
+"y": 1927,
+"back": false,
+"note": ""
+},
+{
+"n": "Beacon",
+"y": 1930,
+"back": false,
+"note": ""
+},
+{
+"n": "Binghamton",
+"y": 1932,
+"back": false,
+"note": ""
+},
+{
+"n": "Buffalo",
+"y": 1950,
+"back": true,
+"note": ""
+},
+{
+"n": "Canandaigua",
+"y": 1930,
+"back": false,
+"note": ""
+},
+{
+"n": "Catskill",
+"y": 1917,
+"back": false,
+"note": ""
+},
+{
+"n": "Cohoes",
+"y": 1934,
+"back": false,
+"note": ""
+},
+{
+"n": "Corning",
+"y": 1930,
+"back": false,
+"note": ""
+},
+{
+"n": "Cortland",
+"y": 1928,
+"back": false,
+"note": ""
+},
+{
+"n": "Dunkirk",
+"y": 1923,
+"back": false,
+"note": ""
+},
+{
+"n": "Elmira",
+"y": 1939,
+"back": false,
+"note": ""
+},
+{
+"n": "Fredonia",
+"y": 1927,
+"back": false,
+"note": ""
+},
+{
+"n": "Freeport",
+"y": 1924,
+"back": false,
+"note": ""
+},
+{
+"n": "Fulton",
+"y": 1927,
+"back": false,
+"note": ""
+},
+{
+"n": "Geneva",
+"y": 1925,
+"back": false,
+"note": ""
+},
+{
+"n": "Glens Falls",
+"y": 1928,
+"back": false,
+"note": ""
+},
+{
+"n": "Hornell",
+"y": 1926,
+"back": false,
+"note": ""
+},
+{
+"n": "Huntington",
+"y": 1927,
+"back": false,
+"note": ""
+},
+{
+"n": "Ithaca",
+"y": 1935,
+"back": false,
+"note": ""
+},
+{
+"n": "Jamestown",
+"y": 1938,
+"back": false,
+"note": ""
+},
+{
+"n": "Kingston",
+"y": 1930,
+"back": false,
+"note": ""
+},
+{
+"n": "Larchmont",
+"y": 1927,
+"back": false,
+"note": ""
+},
+{
+"n": "Lockport",
+"y": 1938,
+"back": false,
+"note": ""
+},
+{
+"n": "Middletown",
+"y": 1924,
+"back": false,
+"note": ""
+},
+{
+"n": "Mount Vernon",
+"y": 1950,
+"back": false,
+"note": ""
+},
+{
+"n": "New Rochelle",
+"y": 1950,
+"back": false,
+"note": ""
+},
+{
+"n": "New York",
+"y": 1957,
+"back": false,
+"note": "the car over the Queensboro Bridge"
+},
+{
+"n": "Newburgh",
+"y": 1923,
+"back": false,
+"note": ""
+},
+{
+"n": "Niagara Falls",
+"y": 1937,
+"back": false,
+"note": ""
+},
+{
+"n": "Ogdensburg",
+"y": 1932,
+"back": false,
+"note": ""
+},
+{
+"n": "Oneida",
+"y": 1930,
+"back": false,
+"note": ""
+},
+{
+"n": "Ossining",
+"y": 1926,
+"back": false,
+"note": ""
+},
+{
+"n": "Oswego",
+"y": 1927,
+"back": false,
+"note": ""
+},
+{
+"n": "Peekskill",
+"y": 1926,
+"back": false,
+"note": ""
+},
+{
+"n": "Plattsburgh",
+"y": 1929,
+"back": false,
+"note": ""
+},
+{
+"n": "Port Chester",
+"y": 1927,
+"back": false,
+"note": ""
+},
+{
+"n": "Port Jervis",
+"y": 1924,
+"back": false,
+"note": ""
+},
+{
+"n": "Poughkeepsie",
+"y": 1935,
+"back": false,
+"note": ""
+},
+{
+"n": "Rochester",
+"y": 1941,
+"back": false,
+"note": ""
+},
+{
+"n": "Rome",
+"y": 1930,
+"back": false,
+"note": ""
+},
+{
+"n": "Saratoga Springs",
+"y": 1926,
+"back": false,
+"note": ""
+},
+{
+"n": "Schenectady",
+"y": 1946,
+"back": false,
+"note": ""
+},
+{
+"n": "Sea Cliff",
+"y": 1924,
+"back": false,
+"note": ""
+},
+{
+"n": "Syracuse",
+"y": 1941,
+"back": false,
+"note": ""
+},
+{
+"n": "Utica",
+"y": 1941,
+"back": false,
+"note": ""
+},
+{
+"n": "Watertown",
+"y": 1937,
+"back": false,
+"note": ""
+},
+{
+"n": "Waverly",
+"y": 1930,
+"back": false,
+"note": ""
+},
+{
+"n": "White Plains",
+"y": 1929,
+"back": false,
+"note": ""
+},
+{
+"n": "Yonkers",
+"y": 1952,
+"back": false,
+"note": ""
+}
+]
+},
+{
+"s": "North Carolina",
+"towns": [
+{
+"n": "Asheville",
+"y": 1934,
+"back": false,
+"note": ""
+},
+{
+"n": "Burlington",
+"y": 1922,
+"back": false,
+"note": ""
+},
+{
+"n": "Charlotte",
+"y": 1938,
+"back": true,
+"note": ""
+},
+{
+"n": "Concord",
+"y": 1929,
+"back": false,
+"note": ""
+},
+{
+"n": "Durham",
+"y": 1934,
+"back": false,
+"note": ""
+},
+{
+"n": "Gastonia",
+"y": 1948,
+"back": false,
+"note": ""
+},
+{
+"n": "Goldsboro",
+"y": 1920,
+"back": false,
+"note": ""
+},
+{
+"n": "Greensboro",
+"y": 1934,
+"back": false,
+"note": ""
+},
+{
+"n": "Hendersonville",
+"y": 1920,
+"back": false,
+"note": ""
+},
+{
+"n": "High Point",
+"y": 1935,
+"back": false,
+"note": ""
+},
+{
+"n": "New Bern",
+"y": 1929,
+"back": false,
+"note": ""
+},
+{
+"n": "Pinehurst",
+"y": 1907,
+"back": false,
+"note": ""
+},
+{
+"n": "Raleigh",
+"y": 1934,
+"back": false,
+"note": ""
+},
+{
+"n": "Salisbury",
+"y": 1938,
+"back": false,
+"note": ""
+},
+{
+"n": "Wilmington",
+"y": 1939,
+"back": false,
+"note": ""
+},
+{
+"n": "Winston-Salem",
+"y": 1936,
+"back": false,
+"note": ""
+},
+{
+"n": "Wrightsville Beach",
+"y": 1939,
+"back": false,
+"note": ""
+}
+]
+},
+{
+"s": "North Dakota",
+"towns": [
+{
+"n": "Bismarck",
+"y": 1931,
+"back": false,
+"note": ""
+},
+{
+"n": "Fargo",
+"y": 1937,
+"back": false,
+"note": ""
+},
+{
+"n": "Grand Forks",
+"y": 1934,
+"back": false,
+"note": ""
+}
+]
+},
+{
+"s": "Ohio",
+"towns": [
+{
+"n": "Akron",
+"y": 1947,
+"back": false,
+"note": ""
+},
+{
+"n": "Ashtabula",
+"y": 1939,
+"back": false,
+"note": ""
+},
+{
+"n": "Cambridge",
+"y": 1929,
+"back": false,
+"note": ""
+},
+{
+"n": "Canton",
+"y": 1931,
+"back": false,
+"note": ""
+},
+{
+"n": "Chillicothe",
+"y": 1930,
+"back": false,
+"note": ""
+},
+{
+"n": "Cincinnati",
+"y": 1951,
+"back": true,
+"note": ""
+},
+{
+"n": "Cleveland",
+"y": 1954,
+"back": true,
+"note": "the Shaker Heights line never stopped"
+},
+{
+"n": "Columbus",
+"y": 1948,
+"back": false,
+"note": ""
+},
+{
+"n": "Dayton",
+"y": 1947,
+"back": false,
+"note": ""
+},
+{
+"n": "Defiance",
+"y": 1913,
+"back": false,
+"note": ""
+},
+{
+"n": "Delaware",
+"y": 1926,
+"back": false,
+"note": ""
+},
+{
+"n": "East Liverpool",
+"y": 1939,
+"back": false,
+"note": ""
+},
+{
+"n": "Elyria",
+"y": 1931,
+"back": false,
+"note": ""
+},
+{
+"n": "Findlay",
+"y": 1932,
+"back": false,
+"note": ""
+},
+{
+"n": "Fremont",
+"y": 1932,
+"back": false,
+"note": ""
+},
+{
+"n": "Gallipolis",
+"y": 1932,
+"back": false,
+"note": ""
+},
+{
+"n": "Hamilton",
+"y": 1933,
+"back": false,
+"note": ""
+},
+{
+"n": "Ironton",
+"y": 1930,
+"back": false,
+"note": ""
+},
+{
+"n": "Lancaster",
+"y": 1937,
+"back": false,
+"note": ""
+},
+{
+"n": "Lima",
+"y": 1939,
+"back": false,
+"note": ""
+},
+{
+"n": "Lorain",
+"y": 1938,
+"back": false,
+"note": ""
+},
+{
+"n": "Mansfield",
+"y": 1937,
+"back": false,
+"note": ""
+},
+{
+"n": "Marietta",
+"y": 1934,
+"back": false,
+"note": ""
+},
+{
+"n": "Marion",
+"y": 1933,
+"back": false,
+"note": ""
+},
+{
+"n": "Massillon",
+"y": 1929,
+"back": false,
+"note": ""
+},
+{
+"n": "Mount Vernon",
+"y": 1917,
+"back": false,
+"note": ""
+},
+{
+"n": "Newark",
+"y": 1926,
+"back": false,
+"note": ""
+},
+{
+"n": "Niles",
+"y": 1927,
+"back": false,
+"note": ""
+},
+{
+"n": "Norwalk",
+"y": 1938,
+"back": false,
+"note": ""
+},
+{
+"n": "Painesville",
+"y": 1926,
+"back": false,
+"note": ""
+},
+{
+"n": "Pomeroy",
+"y": 1929,
+"back": false,
+"note": ""
+},
+{
+"n": "Portsmouth",
+"y": 1939,
+"back": false,
+"note": ""
+},
+{
+"n": "Salem",
+"y": 1911,
+"back": false,
+"note": ""
+},
+{
+"n": "Sandusky",
+"y": 1938,
+"back": false,
+"note": ""
+},
+{
+"n": "Springfield",
+"y": 1932,
+"back": false,
+"note": ""
+},
+{
+"n": "Steubenville",
+"y": 1938,
+"back": false,
+"note": ""
+},
+{
+"n": "Tiffin",
+"y": 1919,
+"back": false,
+"note": ""
+},
+{
+"n": "Toledo",
+"y": 1949,
+"back": false,
+"note": ""
+},
+{
+"n": "Warren",
+"y": 1931,
+"back": false,
+"note": ""
+},
+{
+"n": "Youngstown",
+"y": 1940,
+"back": false,
+"note": ""
+},
+{
+"n": "Zanesville",
+"y": 1930,
+"back": false,
+"note": ""
+}
+]
+},
+{
+"s": "Oklahoma",
+"towns": [
+{
+"n": "Ardmore",
+"y": 1922,
+"back": false,
+"note": ""
+},
+{
+"n": "Chickasha",
+"y": 1927,
+"back": false,
+"note": ""
+},
+{
+"n": "Clinton",
+"y": 1914,
+"back": false,
+"note": ""
+},
+{
+"n": "El Reno",
+"y": 1911,
+"back": false,
+"note": ""
+},
+{
+"n": "Enid",
+"y": 1929,
+"back": false,
+"note": ""
+},
+{
+"n": "Guthrie",
+"y": 1916,
+"back": false,
+"note": ""
+},
+{
+"n": "McAlester",
+"y": 1932,
+"back": false,
+"note": ""
+},
+{
+"n": "Muskogee",
+"y": 1933,
+"back": false,
+"note": ""
+},
+{
+"n": "Oklahoma City",
+"y": 1947,
+"back": true,
+"note": ""
+},
+{
+"n": "Okmulgee",
+"y": 1919,
+"back": false,
+"note": ""
+},
+{
+"n": "Sapulpa",
+"y": 1933,
+"back": false,
+"note": ""
+},
+{
+"n": "Tulsa",
+"y": 1936,
+"back": false,
+"note": ""
+}
+]
+},
+{
+"s": "Oregon",
+"towns": [
+{
+"n": "Albany",
+"y": 1918,
+"back": false,
+"note": ""
+},
+{
+"n": "Astoria",
+"y": 1924,
+"back": false,
+"note": ""
+},
+{
+"n": "Eugene",
+"y": 1927,
+"back": false,
+"note": ""
+},
+{
+"n": "Forest Grove",
+"y": 1911,
+"back": false,
+"note": ""
+},
+{
+"n": "Medford",
+"y": 1920,
+"back": false,
+"note": ""
+},
+{
+"n": "Milton-Freewater",
+"y": 1931,
+"back": false,
+"note": ""
+},
+{
+"n": "Portland",
+"y": 1950,
+"back": true,
+"note": ""
+},
+{
+"n": "Salem",
+"y": 1927,
+"back": false,
+"note": ""
+}
+]
+},
+{
+"s": "Pennsylvania",
+"towns": [
+{
+"n": "Aliquippa",
+"y": 1937,
+"back": false,
+"note": ""
+},
+{
+"n": "Allentown",
+"y": 1953,
+"back": false,
+"note": ""
+},
+{
+"n": "Altoona",
+"y": 1954,
+"back": false,
+"note": ""
+},
+{
+"n": "Bangor",
+"y": 1933,
+"back": false,
+"note": ""
+},
+{
+"n": "Berwick",
+"y": 1924,
+"back": false,
+"note": ""
+},
+{
+"n": "Bethlehem",
+"y": 1953,
+"back": false,
+"note": ""
+},
+{
+"n": "Bloomsburg",
+"y": 1926,
+"back": false,
+"note": ""
+},
+{
+"n": "Bradford",
+"y": 1927,
+"back": false,
+"note": ""
+},
+{
+"n": "Butler",
+"y": 1941,
+"back": false,
+"note": ""
+},
+{
+"n": "Carlisle",
+"y": 1938,
+"back": false,
+"note": ""
+},
+{
+"n": "Chambersburg",
+"y": 1928,
+"back": false,
+"note": ""
+},
+{
+"n": "Charleroi",
+"y": 1953,
+"back": false,
+"note": ""
+},
+{
+"n": "Chester",
+"y": 1934,
+"back": false,
+"note": ""
+},
+{
+"n": "Connellsville",
+"y": 1952,
+"back": false,
+"note": ""
+},
+{
+"n": "Corry",
+"y": 1923,
+"back": false,
+"note": ""
+},
+{
+"n": "Danville",
+"y": 1924,
+"back": false,
+"note": ""
+},
+{
+"n": "Donora",
+"y": 1953,
+"back": false,
+"note": ""
+},
+{
+"n": "DuBois",
+"y": 1926,
+"back": false,
+"note": ""
+},
+{
+"n": "Easton",
+"y": 1939,
+"back": false,
+"note": ""
+},
+{
+"n": "Erie",
+"y": 1935,
+"back": false,
+"note": ""
+},
+{
+"n": "Greensburg",
+"y": 1937,
+"back": false,
+"note": ""
+},
+{
+"n": "Hanover",
+"y": 1931,
+"back": false,
+"note": ""
+},
+{
+"n": "Harrisburg",
+"y": 1939,
+"back": false,
+"note": ""
+},
+{
+"n": "Hazleton",
+"y": 1932,
+"back": false,
+"note": ""
+},
+{
+"n": "Hershey",
+"y": 1946,
+"back": false,
+"note": ""
+},
+{
+"n": "Huntingdon",
+"y": 1926,
+"back": false,
+"note": ""
+},
+{
+"n": "Indiana",
+"y": 1934,
+"back": false,
+"note": ""
+},
+{
+"n": "Jim Thorpe",
+"y": 1931,
+"back": false,
+"note": ""
+},
+{
+"n": "Johnstown",
+"y": 1960,
+"back": false,
+"note": ""
+},
+{
+"n": "Lancaster",
+"y": 1947,
+"back": false,
+"note": ""
+},
+{
+"n": "Latrobe",
+"y": 1952,
+"back": false,
+"note": ""
+},
+{
+"n": "Lebanon",
+"y": 1930,
+"back": false,
+"note": ""
+},
+{
+"n": "McKeesport",
+"y": 1963,
+"back": false,
+"note": "the Pittsburgh car"
+},
+{
+"n": "Meadville",
+"y": 1928,
+"back": false,
+"note": ""
+},
+{
+"n": "Milton",
+"y": 1928,
+"back": false,
+"note": ""
+},
+{
+"n": "Mount Carmel",
+"y": 1936,
+"back": false,
+"note": ""
+},
+{
+"n": "New Castle",
+"y": 1940,
+"back": false,
+"note": ""
+},
+{
+"n": "New Kensington",
+"y": 1937,
+"back": false,
+"note": ""
+},
+{
+"n": "Norristown",
+"y": 1933,
+"back": false,
+"note": ""
+},
+{
+"n": "Philadelphia",
+"y": 0,
+"back": false,
+"note": ""
+},
+{
+"n": "Pittsburgh",
+"y": 0,
+"back": false,
+"note": ""
+},
+{
+"n": "Port Vue",
+"y": 1919,
+"back": false,
+"note": ""
+},
+{
+"n": "Pottstown",
+"y": 1937,
+"back": false,
+"note": ""
+},
+{
+"n": "Pottsville",
+"y": 1932,
+"back": false,
+"note": ""
+},
+{
+"n": "Punxsutawney",
+"y": 1926,
+"back": false,
+"note": ""
+},
+{
+"n": "Reading",
+"y": 1952,
+"back": false,
+"note": ""
+},
+{
+"n": "Roscoe",
+"y": 1906,
+"back": false,
+"note": ""
+},
+{
+"n": "Sayre",
+"y": 1930,
+"back": false,
+"note": ""
+},
+{
+"n": "Scottdale",
+"y": 1952,
+"back": false,
+"note": ""
+},
+{
+"n": "Scranton",
+"y": 1954,
+"back": false,
+"note": ""
+},
+{
+"n": "Shamokin",
+"y": 1929,
+"back": false,
+"note": ""
+},
+{
+"n": "Sharon",
+"y": 1939,
+"back": false,
+"note": ""
+},
+{
+"n": "Stroudsburg",
+"y": 1928,
+"back": false,
+"note": ""
+},
+{
+"n": "Sunbury",
+"y": 1939,
+"back": false,
+"note": ""
+},
+{
+"n": "Titusville",
+"y": 1924,
+"back": false,
+"note": ""
+},
+{
+"n": "Uniontown",
+"y": 1952,
+"back": false,
+"note": ""
+},
+{
+"n": "Warren",
+"y": 1929,
+"back": false,
+"note": ""
+},
+{
+"n": "Washington",
+"y": 1953,
+"back": false,
+"note": "the Pittsburgh car"
+},
+{
+"n": "West Chester",
+"y": 1927,
+"back": false,
+"note": ""
+},
+{
+"n": "Wilkes-Barre",
+"y": 1950,
+"back": false,
+"note": ""
+},
+{
+"n": "Williamsport",
+"y": 1933,
+"back": false,
+"note": ""
+},
+{
+"n": "York",
+"y": 1939,
+"back": false,
+"note": ""
+}
+]
+},
+{
+"s": "Rhode Island",
+"towns": [
+{
+"n": "Newport",
+"y": 1929,
+"back": false,
+"note": ""
+},
+{
+"n": "Pawtucket",
+"y": 1934,
+"back": false,
+"note": ""
+},
+{
+"n": "Providence",
+"y": 1948,
+"back": false,
+"note": ""
+},
+{
+"n": "Westerly",
+"y": 1922,
+"back": false,
+"note": ""
+},
+{
+"n": "Woonsocket",
+"y": 1928,
+"back": false,
+"note": ""
+}
+]
+},
+{
+"s": "South Carolina",
+"towns": [
+{
+"n": "Anderson",
+"y": 1934,
+"back": false,
+"note": ""
+},
+{
+"n": "Charleston",
+"y": 1938,
+"back": false,
+"note": ""
+},
+{
+"n": "Columbia",
+"y": 1927,
+"back": false,
+"note": ""
+},
+{
+"n": "Greenville",
+"y": 1937,
+"back": false,
+"note": ""
+},
+{
+"n": "Spartanburg",
+"y": 1935,
+"back": false,
+"note": ""
+}
+]
+},
+{
+"s": "South Dakota",
+"towns": [
+{
+"n": "Aberdeen",
+"y": 1922,
+"back": false,
+"note": ""
+},
+{
+"n": "Sioux Falls",
+"y": 1929,
+"back": false,
+"note": ""
+}
+]
+},
+{
+"s": "Tennessee",
+"towns": [
+{
+"n": "Chattanooga",
+"y": 1947,
+"back": false,
+"note": ""
+},
+{
+"n": "Clarksville",
+"y": 1928,
+"back": false,
+"note": ""
+},
+{
+"n": "Jackson",
+"y": 1939,
+"back": false,
+"note": ""
+},
+{
+"n": "Johnson City",
+"y": 1931,
+"back": false,
+"note": ""
+},
+{
+"n": "Knoxville",
+"y": 1947,
+"back": false,
+"note": ""
+},
+{
+"n": "Memphis",
+"y": 1947,
+"back": true,
+"note": ""
+},
+{
+"n": "Nashville",
+"y": 1941,
+"back": false,
+"note": ""
+}
+]
+},
+{
+"s": "Texas",
+"towns": [
+{
+"n": "Abilene",
+"y": 1931,
+"back": false,
+"note": ""
+},
+{
+"n": "Amarillo",
+"y": 1940,
+"back": false,
+"note": ""
+},
+{
+"n": "Austin",
+"y": 1940,
+"back": false,
+"note": ""
+},
+{
+"n": "Beaumont",
+"y": 1937,
+"back": false,
+"note": ""
+},
+{
+"n": "Brownsville",
+"y": 1926,
+"back": false,
+"note": ""
+},
+{
+"n": "Cleburne",
+"y": 1917,
+"back": false,
+"note": ""
+},
+{
+"n": "Corpus Christi",
+"y": 1934,
+"back": false,
+"note": ""
+},
+{
+"n": "Corsicana",
+"y": 1931,
+"back": false,
+"note": ""
+},
+{
+"n": "Dallas",
+"y": 1956,
+"back": true,
+"note": ""
+},
+{
+"n": "Denison",
+"y": 1931,
+"back": false,
+"note": ""
+},
+{
+"n": "Denton",
+"y": 1918,
+"back": false,
+"note": ""
+},
+{
+"n": "El Paso",
+"y": 1974,
+"back": true,
+"note": "the line over the river to Ciudad Juárez"
+},
+{
+"n": "Fort Worth",
+"y": 1939,
+"back": false,
+"note": ""
+},
+{
+"n": "Galveston",
+"y": 1938,
+"back": true,
+"note": ""
+},
+{
+"n": "Greenville",
+"y": 1918,
+"back": false,
+"note": ""
+},
+{
+"n": "Houston",
+"y": 1940,
+"back": true,
+"note": ""
+},
+{
+"n": "Laredo",
+"y": 1934,
+"back": false,
+"note": ""
+},
+{
+"n": "Longview",
+"y": 1925,
+"back": false,
+"note": ""
+},
+{
+"n": "Marshall",
+"y": 1925,
+"back": false,
+"note": ""
+},
+{
+"n": "McKinney",
+"y": 1926,
+"back": false,
+"note": ""
+},
+{
+"n": "Mineral Wells",
+"y": 1920,
+"back": false,
+"note": ""
+},
+{
+"n": "Paris",
+"y": 1926,
+"back": false,
+"note": ""
+},
+{
+"n": "Port Arthur",
+"y": 1938,
+"back": false,
+"note": ""
+},
+{
+"n": "San Antonio",
+"y": 1933,
+"back": false,
+"note": ""
+},
+{
+"n": "Sherman",
+"y": 1931,
+"back": false,
+"note": ""
+},
+{
+"n": "Temple",
+"y": 1923,
+"back": false,
+"note": ""
+},
+{
+"n": "Waco",
+"y": 1937,
+"back": false,
+"note": ""
+},
+{
+"n": "Waxahachie",
+"y": 1928,
+"back": false,
+"note": ""
+},
+{
+"n": "Wichita Falls",
+"y": 1934,
+"back": false,
+"note": ""
+}
+]
+},
+{
+"s": "Utah",
+"towns": [
+{
+"n": "Brigham City",
+"y": 1919,
+"back": false,
+"note": ""
+},
+{
+"n": "Logan",
+"y": 1926,
+"back": false,
+"note": ""
+},
+{
+"n": "Ogden",
+"y": 1935,
+"back": false,
+"note": ""
+},
+{
+"n": "Provo",
+"y": 1919,
+"back": false,
+"note": ""
+},
+{
+"n": "Salt Lake City",
+"y": 1945,
+"back": true,
+"note": ""
+}
+]
+},
+{
+"s": "Vermont",
+"towns": [
+{
+"n": "Bennington",
+"y": 1927,
+"back": false,
+"note": ""
+},
+{
+"n": "Brattleboro",
+"y": 1923,
+"back": false,
+"note": ""
+},
+{
+"n": "Burlington",
+"y": 1929,
+"back": false,
+"note": ""
+},
+{
+"n": "Rutland",
+"y": 1924,
+"back": false,
+"note": ""
+},
+{
+"n": "Springfield",
+"y": 1956,
+"back": false,
+"note": ""
+}
+]
+},
+{
+"s": "Virginia",
+"towns": [
+{
+"n": "Charlottesville",
+"y": 1935,
+"back": false,
+"note": ""
+},
+{
+"n": "Danville",
+"y": 1938,
+"back": false,
+"note": ""
+},
+{
+"n": "Lynchburg",
+"y": 1941,
+"back": false,
+"note": ""
+},
+{
+"n": "Newport News",
+"y": 1946,
+"back": false,
+"note": ""
+},
+{
+"n": "Norfolk",
+"y": 1948,
+"back": true,
+"note": ""
+},
+{
+"n": "Petersburg",
+"y": 1936,
+"back": false,
+"note": ""
+},
+{
+"n": "Portsmouth",
+"y": 1936,
+"back": false,
+"note": ""
+},
+{
+"n": "Richmond",
+"y": 1949,
+"back": false,
+"note": ""
+},
+{
+"n": "Roanoke",
+"y": 1948,
+"back": false,
+"note": ""
+},
+{
+"n": "Tazewell",
+"y": 1933,
+"back": false,
+"note": ""
+}
+]
+},
+{
+"s": "Washington",
+"towns": [
+{
+"n": "Aberdeen",
+"y": 1932,
+"back": false,
+"note": ""
+},
+{
+"n": "Bellingham",
+"y": 1938,
+"back": false,
+"note": ""
+},
+{
+"n": "Chehalis",
+"y": 1929,
+"back": false,
+"note": ""
+},
+{
+"n": "Everett",
+"y": 1923,
+"back": false,
+"note": ""
+},
+{
+"n": "Olympia",
+"y": 1932,
+"back": false,
+"note": ""
+},
+{
+"n": "Seattle",
+"y": 1941,
+"back": true,
+"note": ""
+},
+{
+"n": "South Bend",
+"y": 1930,
+"back": false,
+"note": ""
+},
+{
+"n": "Spokane",
+"y": 1936,
+"back": false,
+"note": ""
+},
+{
+"n": "Tacoma",
+"y": 1938,
+"back": true,
+"note": ""
+},
+{
+"n": "Vancouver",
+"y": 1927,
+"back": false,
+"note": ""
+},
+{
+"n": "Walla Walla",
+"y": 1926,
+"back": false,
+"note": ""
+},
+{
+"n": "Yakima",
+"y": 1947,
+"back": false,
+"note": ""
+}
+]
+},
+{
+"s": "West Virginia",
+"towns": [
+{
+"n": "Bluefield",
+"y": 1936,
+"back": false,
+"note": ""
+},
+{
+"n": "Charleston",
+"y": 1939,
+"back": false,
+"note": ""
+},
+{
+"n": "Clarksburg",
+"y": 1939,
+"back": false,
+"note": ""
+},
+{
+"n": "Fairmont",
+"y": 1940,
+"back": false,
+"note": ""
+},
+{
+"n": "Huntington",
+"y": 1938,
+"back": false,
+"note": ""
+},
+{
+"n": "Martinsburg",
+"y": 1893,
+"back": false,
+"note": ""
+},
+{
+"n": "Morgantown",
+"y": 1934,
+"back": false,
+"note": ""
+},
+{
+"n": "Parkersburg",
+"y": 1947,
+"back": false,
+"note": ""
+},
+{
+"n": "Princeton",
+"y": 1940,
+"back": false,
+"note": ""
+},
+{
+"n": "Wheeling",
+"y": 1948,
+"back": false,
+"note": ""
+}
+]
+},
+{
+"s": "Wisconsin",
+"towns": [
+{
+"n": "Appleton",
+"y": 1930,
+"back": false,
+"note": ""
+},
+{
+"n": "Ashland",
+"y": 1933,
+"back": false,
+"note": ""
+},
+{
+"n": "Beloit",
+"y": 1930,
+"back": false,
+"note": ""
+},
+{
+"n": "Eau Claire",
+"y": 1932,
+"back": false,
+"note": ""
+},
+{
+"n": "Fond du Lac",
+"y": 1931,
+"back": false,
+"note": ""
+},
+{
+"n": "Green Bay",
+"y": 1937,
+"back": false,
+"note": ""
+},
+{
+"n": "Janesville",
+"y": 1929,
+"back": false,
+"note": ""
+},
+{
+"n": "Kaukauna",
+"y": 1928,
+"back": false,
+"note": ""
+},
+{
+"n": "Kenosha",
+"y": 1931,
+"back": true,
+"note": ""
+},
+{
+"n": "La Crosse",
+"y": 1945,
+"back": false,
+"note": ""
+},
+{
+"n": "Madison",
+"y": 1935,
+"back": false,
+"note": ""
+},
+{
+"n": "Manitowoc",
+"y": 1927,
+"back": false,
+"note": ""
+},
+{
+"n": "Marinette",
+"y": 1928,
+"back": false,
+"note": ""
+},
+{
+"n": "Merrill",
+"y": 1921,
+"back": false,
+"note": ""
+},
+{
+"n": "Milwaukee",
+"y": 1958,
+"back": true,
+"note": ""
+},
+{
+"n": "Oshkosh",
+"y": 1930,
+"back": false,
+"note": ""
+},
+{
+"n": "Portage",
+"y": 1922,
+"back": false,
+"note": ""
+},
+{
+"n": "Racine",
+"y": 1940,
+"back": false,
+"note": ""
+},
+{
+"n": "Sheboygan",
+"y": 1935,
+"back": false,
+"note": ""
+},
+{
+"n": "Superior",
+"y": 1935,
+"back": false,
+"note": ""
+},
+{
+"n": "Watertown",
+"y": 1927,
+"back": false,
+"note": ""
+},
+{
+"n": "Waupaca",
+"y": 1925,
+"back": false,
+"note": ""
+},
+{
+"n": "Wausau",
+"y": 1940,
+"back": false,
+"note": ""
+},
+{
+"n": "Wisconsin Rapids",
+"y": 1931,
+"back": false,
+"note": ""
+}
+]
+},
+{
+"s": "Wyoming",
+"towns": [
+{
+"n": "Cheyenne",
+"y": 1924,
+"back": false,
+"note": ""
+},
+{
+"n": "Sheridan",
+"y": 1926,
+"back": false,
+"note": ""
+}
+]
+}
+]
+}

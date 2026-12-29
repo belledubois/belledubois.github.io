@@ -1,0 +1,46 @@
+---
+title: "The year the streetcars stopped"
+date: 2026-12-29T03:20:00
+summary: The United States with no outline. 603 towns, each one the year its last streetcar ran.
+image: /img/usa-last-streetcars.svg
+---
+
+<a href="/img/usa-last-streetcars.svg"><img src="/img/usa-last-streetcars.svg" alt="A map made only of two-digit numbers on cream paper. Each number stands where a town is and gives the year its last streetcar ran, so 47 is 1947. No coast or state lines are drawn, but the numbers form the shape of the United States: a thin line down the Pacific, almost nothing in the mountains, and a solid crowd from Iowa to Boston. Later years are bigger, and from 1950 on they are red: El Paso 74, St. Louis 66, Los Angeles and Baltimore 63, Washington 62, Chicago 58, New York 57. San Francisco, New Orleans, Pittsburgh, Philadelphia, Newark and Boston have a thick black line in place of a number. All towns are listed by state below." width="1684" height="1191"></a>
+
+<p>Yesterday Britain, today the United States. Same method: the years go where the towns are and nobody draws the coast.</p>
+
+<p>I wanted to blame General Motors. Everybody does. But the bus company in that story, National City Lines, was set up in 1936, and by New Year's
+Day of 1936 there were already 420 dead ones out of the {{ usa.stopped }} here. The worst single year is 1932, with 37.</p>
+
+<p>Look for 42, 43 and 44. There are three on the whole sheet, all in California. Tyres and petrol were rationed, so the old cars had to stay out. Then 58
+towns got rid of them in the five years after the war.</p>
+
+<p>The knot of small red numbers under Pittsburgh is coal and coke country. Scottdale, Latrobe and Connellsville kept theirs until 1952, longer than Seattle, Houston or Miami.</p>
+
+<p>El Paso is last because its line went to another country. The cars crossed the bridge to Ciudad Juárez until 1973, and in El Paso alone until 1974.</p>
+
+<p>Washington should really have two numbers. The new one on H Street ran for ten years and <a href="/log/ligne-morte-18-washington/">died in March</a>.</p>
+
+<h2>Find yours</h2>
+
+<table class="days">
+  <tbody>
+  {%- for s in usa.states %}
+  <tr><td><strong>{{ s.s }}</strong></td><td>{% for t in s.towns %}{% if t.back %}<u>{{ t.n }}</u>{% else %}{{ t.n }}{% endif %} {% if t.y %}{{ t.y }}{% else %}<strong>never stopped</strong>{% endif %}{% if t.note %} <small>({{ t.note }})</small>{% endif %}{% if not loop.last %}, {% endif %}{% endfor %}</td></tr>
+  {%- endfor %}
+  </tbody>
+</table>
+
+<p>Underlined: they run again.</p>
+
+<p>If your town is wrong, or missing, <a href="mailto:{{ site.email }}?subject=The%20year%20the%20streetcars%20stopped">tell me</a>, and tell me how you know.
+Britain is <a href="/log/the-year-the-trams-stopped/">here</a>.</p>
+
+<hr>
+
+<p><small>Source: Wikipedia, <em>List of streetcar systems in the United States</em>, read 29 December 2026. The thirteen cities that are also on my
+<a href="/calendar/">calendar</a> agree with it. I have not checked the small towns against anything else, and some of those years will be wrong. The year
+is the last electric car on the town's own streets; horse cars, cable cars and towns that only had an interurban are left out, except Boise, or Idaho would
+be blank. New York is one number, for the car over the Queensboro Bridge. More than eighty towns are missing because the list has no closing year for them. {{ usa.count - usa.mapped }} suburbs
+within 20 km of a bigger town are in the table and not on the map. The underline means a regular service today, so weekend museum lines don't count.
+El Paso's 1974 is from Wikipedia's article on the El Paso Streetcar, and National City Lines from its own. Positions are schematic, and from GeoNames (CC BY 4.0).</small></p>
