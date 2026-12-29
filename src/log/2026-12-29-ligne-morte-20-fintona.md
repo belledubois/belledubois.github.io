@@ -16,7 +16,7 @@ Great Northern Railway.
 The car was No. 381, since the railway numbered it as a carriage. People called it the van. First class sat inside, second class sat inside at the
 other end, third class sat on the roof in County Tyrone weather.
 
-On 17 January 1953 Dick bolted and wrecked it. Until April the horse pulled the luggage truck and the passengers walked next to it.
+On 17 January 1953 Dick bolted and the van came off badly. Until April the horse pulled the luggage truck and the passengers walked next to it.
 
 So many got on for the last run that the horse's front legs gave way. The stationmaster's son was aboard. Most of them climbed down and walked back to town
 beside it, singing "Last Train to San Fernando" with the words changed.
