@@ -1,0 +1,44 @@
+---
+title: "Is it sorry yet?"
+date: 2026-12-30T03:20:00
+summary: 77 cities that scrapped their trams and then built new ones, and how many years each of them took.
+image: /img/is-it-sorry-yet.svg
+---
+
+<a href="/img/is-it-sorry-yet.svg"><img src="/img/is-it-sorry-yet.svg" alt="A tall chart on cream paper titled Is it sorry yet? One row for each of 77 cities, ordered by when trams came back. A dashed oxblood line runs from the last old tram to the first new one, with the number of years on it, then a thin black line runs on to today. Edmonton is first, back in 1978 after 26 years. Lausanne is last, back in December 2026 after 62. Avignon has the longest gap, 87 years. Washington's black line stops in 2026 and turns dashed again. At the bottom, under Not yet, the dashed lines of Bristol, Belfast, Liverpool, Montréal, Leeds, Glasgow and Hamburg run off the edge of the paper. All dates are in the table below." width="1188" height="1680"></a>
+
+<p>On 12 November 1947 Suzanne Boyond drove the last tram in Le Mans to the depot. On 17 November 2007 the town opened a new line, and she was there. The mayor gave her an orange scarf.</p>
+
+<p>Sixty years. A scarf.</p>
+
+<p>Caen knew how to do it. On 23 January 1937 the students walked behind the last car with a brass band. There was a funeral wreath on it: <span lang="fr">«&nbsp;Monsieur Aimable Trolley est mort d'une extinction de voie.&nbsp;»</span> <span lang="fr">Extinction de voix</span> is when you lose your voice. <span lang="fr">Voie</span> is track. He was dead for 82 years, unless you count the thing on rubber tyres they ran from 2002, and I don't.</p>
+
+<p>Valencia was the quickest on the sheet, 23 years. Some of the men who took up the rails could have been hired to put them down again.</p>
+
+<p>Washington said sorry in 2016 and took it back in March.</p>
+
+<p>Liège took 57 years. It's still too short and it still stops in the wrong place at Guillemins.</p>
+
+<h2>How long it took</h2>
+
+<table class="days">
+  <thead><tr><th>Years</th><th>City</th><th>Last tram</th><th>Trams again</th></tr></thead>
+  <tbody>
+  {%- for r in sorry.rows %}
+  <tr><td><strong>{{ r.g }}</strong></td><td>{{ r.n }}</td><td>{{ r.a }}</td><td>{{ r.b }}</td></tr>
+  {%- endfor %}
+  </tbody>
+</table>
+
+<p>A city missing? <a href="mailto:{{ site.email }}?subject=Is%20it%20sorry%20yet">Tell me</a> which, and both dates if you have them. The same goes for a wrong one.</p>
+
+<hr>
+
+<p><small>Dates: Wikipedia's articles on each city's trams (in English, French, German, Spanish and Italian), its lists of tram systems in France and the United States,
+and my own <a href="/calendar/">calendar</a>, read 30 December 2026. Most have not been checked against a second source. Where only a year is given, the number is one year minus the other and can be one too many. A city counts when
+passengers could ride a new tram or light rail line on steel wheels; museum lines and rubber-tyred trams are left out, and so are cities that kept even one ordinary line. This is not every city that did it. Sources disagree by a day for Valenciennes, Strasbourg, Besançon, Nantes and Newcastle NSW,
+and by a year for Mulhouse. Lyon is the last city tram; one suburban line went on to 1957. Dublin is the city, not the Hill of Howth. Paris is inside the city; the suburbs had a tram from 1992.
+Lausanne's light metro of 1991 is not a tram.
+Barcelona kept the Tramvia Blau, which is for tourists.
+Suzanne Boyond: <a href="https://www.fnaut-paysdelaloire.org/article-14206763.html">FNAUT Pays de la Loire</a>, 4 December 2007. Aimable Trolley:
+<a href="https://www.cadomus.org/articles/droles-de-trams">Cadomus</a>, and fr.wikipedia.org, <em>Ancien tramway de Caen</em>, which cites L'Ouest-Éclair of 24 January 1937.</small></p>
