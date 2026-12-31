@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 700" width="1000" height="700" font-family="'Liberation Sans Narrow','Nimbus Sans Narrow','Arial Narrow',sans-serif">
+<title>Deaths, 2026: nine lines that stopped running this year</title>
+<rect width="1000" height="700" fill="#f3ecdc"/>
+<text x="65" y="84" font-size="56" font-weight="700" fill="#1d1b18">DEATHS</text>
+<text x="262" y="64" font-size="22" font-weight="700" fill="#1d1b18" letter-spacing="1">2026</text>
+<text x="262" y="88" font-size="18" fill="#1d1b18">Each line is as long as it lived. One stop every ten years</text>
+<rect x="65" y="112" width="280" height="170" fill="none" stroke="#1d1b18" stroke-width="5"/>
+<g fill="#1d1b18"><text x="83" y="146" font-size="23" font-weight="700">NORTHSTAR</text><text x="83" y="166" font-size="15">train, Minneapolis–Big Lake</text></g>
+<line x1="90" y1="192" x2="122.0" y2="192" stroke="#8a2b1f" stroke-width="7" stroke-dasharray="11 5"/>
+<line x1="110.0" y1="183" x2="110.0" y2="201" stroke="#1d1b18" stroke-width="2"/>
+<circle cx="90" cy="192" r="7" fill="#f3ecdc" stroke="#8a2b1f" stroke-width="3.5"/>
+<circle cx="122.0" cy="192" r="7" fill="#f3ecdc" stroke="#8a2b1f" stroke-width="3.5"/>
+<g fill="#1d1b18"><text x="83" y="226" font-size="17" font-weight="700">4 January, aged 16</text><text x="83" y="247" font-size="15.5">The driver retired with it,</text><text x="83" y="265" font-size="15.5">after 51 years.</text></g>
+<rect x="360" y="112" width="280" height="170" fill="none" stroke="#1d1b18" stroke-width="5"/>
+<g fill="#1d1b18"><text x="378" y="146" font-size="23" font-weight="700">BEREZNIKI</text><text x="378" y="166" font-size="15">trolleybuses, since 1961</text></g>
+<line x1="385" y1="192" x2="513.0" y2="192" stroke="#8a2b1f" stroke-width="7" stroke-dasharray="11 5"/>
+<line x1="405.0" y1="183" x2="405.0" y2="201" stroke="#1d1b18" stroke-width="2"/>
+<line x1="425.0" y1="183" x2="425.0" y2="201" stroke="#1d1b18" stroke-width="2"/>
+<line x1="445.0" y1="183" x2="445.0" y2="201" stroke="#1d1b18" stroke-width="2"/>
+<line x1="465.0" y1="183" x2="465.0" y2="201" stroke="#1d1b18" stroke-width="2"/>
+<line x1="485.0" y1="183" x2="485.0" y2="201" stroke="#1d1b18" stroke-width="2"/>
+<circle cx="385" cy="192" r="7" fill="#f3ecdc" stroke="#8a2b1f" stroke-width="3.5"/>
+<circle cx="513.0" cy="192" r="7" fill="#f3ecdc" stroke="#8a2b1f" stroke-width="3.5"/>
+<g fill="#1d1b18"><text x="378" y="226" font-size="17" font-weight="700">28 February, aged 64</text><text x="378" y="247" font-size="15.5">No. 184 came in at 22.45.</text><text x="378" y="265" font-size="15.5">Four days short of 65.</text></g>
+<rect x="655" y="112" width="280" height="170" fill="none" stroke="#1d1b18" stroke-width="5"/>
+<g fill="#1d1b18"><text x="673" y="146" font-size="23" font-weight="700">KRAMATORSK</text><text x="673" y="166" font-size="15">trolleybuses, since 1971</text></g>
+<line x1="680" y1="192" x2="788.0" y2="192" stroke="#8a2b1f" stroke-width="7" stroke-dasharray="11 5"/>
+<line x1="700.0" y1="183" x2="700.0" y2="201" stroke="#1d1b18" stroke-width="2"/>
+<line x1="720.0" y1="183" x2="720.0" y2="201" stroke="#1d1b18" stroke-width="2"/>
+<line x1="740.0" y1="183" x2="740.0" y2="201" stroke="#1d1b18" stroke-width="2"/>
+<line x1="760.0" y1="183" x2="760.0" y2="201" stroke="#1d1b18" stroke-width="2"/>
+<circle cx="680" cy="192" r="7" fill="#f3ecdc" stroke="#8a2b1f" stroke-width="3.5"/>
+<circle cx="788.0" cy="192" r="7" fill="#f3ecdc" stroke="#8a2b1f" stroke-width="3.5"/>
+<g fill="#1d1b18"><text x="673" y="226" font-size="17" font-weight="700">1 March, aged 54</text><text x="673" y="247" font-size="15.5">Nets over the streets, against drones.</text><text x="673" y="265" font-size="15.5">A trolleybus can&#x27;t run under them.</text></g>
+<rect x="65" y="296" width="280" height="170" fill="none" stroke="#1d1b18" stroke-width="5"/>
+<g fill="#1d1b18"><text x="83" y="330" font-size="23" font-weight="700">SLOVIANSK</text><text x="83" y="350" font-size="15">trolleybuses, since 1977</text></g>
+<line x1="90" y1="376" x2="186.0" y2="376" stroke="#8a2b1f" stroke-width="7" stroke-dasharray="11 5"/>
+<line x1="110.0" y1="367" x2="110.0" y2="385" stroke="#1d1b18" stroke-width="2"/>
+<line x1="130.0" y1="367" x2="130.0" y2="385" stroke="#1d1b18" stroke-width="2"/>
+<line x1="150.0" y1="367" x2="150.0" y2="385" stroke="#1d1b18" stroke-width="2"/>
+<line x1="170.0" y1="367" x2="170.0" y2="385" stroke="#1d1b18" stroke-width="2"/>
+<circle cx="90" cy="376" r="7" fill="#f3ecdc" stroke="#8a2b1f" stroke-width="3.5"/>
+<circle cx="186.0" cy="376" r="7" fill="#f3ecdc" stroke="#8a2b1f" stroke-width="3.5"/>
+<g fill="#1d1b18"><text x="83" y="410" font-size="17" font-weight="700">3 March, aged 48</text><text x="83" y="431" font-size="15.5">Wires taken down</text><text x="83" y="449" font-size="15.5">to put up the same nets.</text></g>
+<rect x="360" y="296" width="280" height="170" fill="none" stroke="#1d1b18" stroke-width="5"/>
+<g fill="#1d1b18"><text x="378" y="330" font-size="23" font-weight="700">WASHINGTON</text><text x="378" y="350" font-size="15">streetcar, H Street</text></g>
+<line x1="385" y1="376" x2="405.0" y2="376" stroke="#8a2b1f" stroke-width="7" stroke-dasharray="11 5"/>
+<circle cx="385" cy="376" r="7" fill="#f3ecdc" stroke="#8a2b1f" stroke-width="3.5"/>
+<circle cx="405.0" cy="376" r="7" fill="#f3ecdc" stroke="#8a2b1f" stroke-width="3.5"/>
+<g fill="#1d1b18"><text x="378" y="410" font-size="17" font-weight="700">31 March, aged 10</text><text x="378" y="431" font-size="15.5">Car 201, at 22.40.</text><text x="378" y="449" font-size="15.5">Packed, for once.</text></g>
+<rect x="655" y="296" width="280" height="170" fill="none" stroke="#1d1b18" stroke-width="5"/>
+<g fill="#1d1b18"><text x="673" y="330" font-size="23" font-weight="700">RUMOI MAIN LINE</text><text x="673" y="350" font-size="15">train, Fukagawa–Ishikari-Numata</text></g>
+<line x1="680" y1="376" x2="910.0" y2="376" stroke="#8a2b1f" stroke-width="7" stroke-dasharray="11 5"/>
+<line x1="700.0" y1="367" x2="700.0" y2="385" stroke="#1d1b18" stroke-width="2"/>
+<line x1="720.0" y1="367" x2="720.0" y2="385" stroke="#1d1b18" stroke-width="2"/>
+<line x1="740.0" y1="367" x2="740.0" y2="385" stroke="#1d1b18" stroke-width="2"/>
+<line x1="760.0" y1="367" x2="760.0" y2="385" stroke="#1d1b18" stroke-width="2"/>
+<line x1="780.0" y1="367" x2="780.0" y2="385" stroke="#1d1b18" stroke-width="2"/>
+<line x1="800.0" y1="367" x2="800.0" y2="385" stroke="#1d1b18" stroke-width="2"/>
+<line x1="820.0" y1="367" x2="820.0" y2="385" stroke="#1d1b18" stroke-width="2"/>
+<line x1="840.0" y1="367" x2="840.0" y2="385" stroke="#1d1b18" stroke-width="2"/>
+<line x1="860.0" y1="367" x2="860.0" y2="385" stroke="#1d1b18" stroke-width="2"/>
+<line x1="880.0" y1="367" x2="880.0" y2="385" stroke="#1d1b18" stroke-width="2"/>
+<line x1="900.0" y1="367" x2="900.0" y2="385" stroke="#1d1b18" stroke-width="2"/>
+<circle cx="680" cy="376" r="7" fill="#f3ecdc" stroke="#8a2b1f" stroke-width="3.5"/>
+<circle cx="910.0" cy="376" r="7" fill="#f3ecdc" stroke="#8a2b1f" stroke-width="3.5"/>
+<g fill="#1d1b18"><text x="673" y="410" font-size="17" font-weight="700">31 March, aged 115</text><text x="673" y="431" font-size="15.5">Three cars instead of one.</text><text x="673" y="449" font-size="15.5">Fireworks.</text></g>
+<rect x="65" y="480" width="280" height="170" fill="none" stroke="#1d1b18" stroke-width="5"/>
+<g fill="#1d1b18"><text x="83" y="514" font-size="23" font-weight="700">KRASNOTURYINSK</text><text x="83" y="534" font-size="15">tram 1, the only one</text></g>
+<line x1="90" y1="560" x2="234.0" y2="560" stroke="#8a2b1f" stroke-width="7" stroke-dasharray="11 5"/>
+<line x1="110.0" y1="551" x2="110.0" y2="569" stroke="#1d1b18" stroke-width="2"/>
+<line x1="130.0" y1="551" x2="130.0" y2="569" stroke="#1d1b18" stroke-width="2"/>
+<line x1="150.0" y1="551" x2="150.0" y2="569" stroke="#1d1b18" stroke-width="2"/>
+<line x1="170.0" y1="551" x2="170.0" y2="569" stroke="#1d1b18" stroke-width="2"/>
+<line x1="190.0" y1="551" x2="190.0" y2="569" stroke="#1d1b18" stroke-width="2"/>
+<line x1="210.0" y1="551" x2="210.0" y2="569" stroke="#1d1b18" stroke-width="2"/>
+<circle cx="90" cy="560" r="7" fill="#f3ecdc" stroke="#8a2b1f" stroke-width="3.5"/>
+<circle cx="234.0" cy="560" r="7" fill="#f3ecdc" stroke="#8a2b1f" stroke-width="3.5"/>
+<g fill="#1d1b18"><text x="83" y="594" font-size="17" font-weight="700">1 October, aged 72</text><text x="83" y="615" font-size="15.5">Stopped for repairs, said the town.</text><text x="83" y="633" font-size="15.5">Wires cut down 16 December.</text></g>
+<rect x="360" y="480" width="280" height="170" fill="none" stroke="#1d1b18" stroke-width="5"/>
+<g fill="#1d1b18"><text x="378" y="514" font-size="23" font-weight="700">POOLE–CHERBOURG</text><text x="378" y="534" font-size="15">ferry, passengers since 1986</text></g>
+<line x1="385" y1="560" x2="465.0" y2="560" stroke="#8a2b1f" stroke-width="7" stroke-dasharray="11 5"/>
+<line x1="405.0" y1="551" x2="405.0" y2="569" stroke="#1d1b18" stroke-width="2"/>
+<line x1="425.0" y1="551" x2="425.0" y2="569" stroke="#1d1b18" stroke-width="2"/>
+<line x1="445.0" y1="551" x2="445.0" y2="569" stroke="#1d1b18" stroke-width="2"/>
+<circle cx="385" cy="560" r="7" fill="#f3ecdc" stroke="#8a2b1f" stroke-width="3.5"/>
+<circle cx="465.0" cy="560" r="7" fill="#f3ecdc" stroke="#8a2b1f" stroke-width="3.5"/>
+<g fill="#1d1b18"><text x="378" y="594" font-size="17" font-weight="700">12 October, aged 40</text><text x="378" y="615" font-size="15.5">Three weeks early.</text><text x="378" y="633" font-size="15.5">The ship was needed in Ireland.</text></g>
+<rect x="655" y="480" width="280" height="170" fill="none" stroke="#1d1b18" stroke-width="5"/>
+<g fill="#1d1b18"><text x="673" y="514" font-size="23" font-weight="700">JACKSONVILLE</text><text x="673" y="534" font-size="15">the Skyway, a monorail</text></g>
+<line x1="680" y1="560" x2="754.0" y2="560" stroke="#8a2b1f" stroke-width="7" stroke-dasharray="11 5"/>
+<line x1="700.0" y1="551" x2="700.0" y2="569" stroke="#1d1b18" stroke-width="2"/>
+<line x1="720.0" y1="551" x2="720.0" y2="569" stroke="#1d1b18" stroke-width="2"/>
+<line x1="740.0" y1="551" x2="740.0" y2="569" stroke="#1d1b18" stroke-width="2"/>
+<circle cx="680" cy="560" r="7" fill="#f3ecdc" stroke="#8a2b1f" stroke-width="3.5"/>
+<circle cx="754.0" cy="560" r="7" fill="#f3ecdc" stroke="#8a2b1f" stroke-width="3.5"/>
+<g fill="#1d1b18"><text x="673" y="594" font-size="17" font-weight="700">30 October, aged 37</text><text x="673" y="615" font-size="15.5">Stopped some hours before its</text><text x="673" y="633" font-size="15.5">last run. Not enough staff.</text></g>
+<text x="65" y="685" font-size="13" fill="#1d1b18" opacity="0.7">the ones I know of · belle dubois</text><text x="935" y="685" font-size="15" fill="#1d1b18" text-anchor="end">31 December 2026</text></svg>
