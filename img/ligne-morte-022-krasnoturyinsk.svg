@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 700" width="1000" height="700" font-family="'Liberation Sans Narrow','Nimbus Sans Narrow','Arial Narrow',sans-serif">
+  <title>Ligne morte No. 22 — Krasnoturyinsk, tram 1, BAZ to Naberezhnaya, stopped 1 October 2026</title>
+  <rect width="1000" height="700" fill="#f3ecdc"/>
+  <text x="70" y="92" font-size="56" font-weight="700" fill="#1d1b18">КРАСНОТУРЬИНСК</text>
+  <text x="524" y="72" font-size="22" font-weight="700" fill="#1d1b18" letter-spacing="1">TRAM 1, 1954–2026</text>
+  <text x="524" y="98" font-size="18" fill="#1d1b18">The aluminium works to the river. 3.5 km, ten stops</text>
+
+  <!-- line 2, dead since 2011 -->
+  <polyline points="330,190 330,560" fill="none" stroke="#1d1b18" stroke-width="6" stroke-dasharray="14 9" opacity="0.5"/>
+  <text x="344" y="204" font-size="15" fill="#1d1b18">2, to the north gates of the works</text>
+  <text x="344" y="558" font-size="15" fill="#1d1b18">2, to the hospital. Closed 2 August 2011</text>
+
+  <!-- line 1 -->
+  <polyline points="110,199 110,335 145,370 610,370 660,420 874,420" fill="none" stroke="#8a2b1f" stroke-width="13" stroke-dasharray="26 12" stroke-linejoin="round"/>
+  <g stroke="#1d1b18" stroke-width="4">
+    <line x1="118" y1="264" x2="144" y2="264"/>
+    <line x1="170" y1="376" x2="170" y2="402"/>
+    <line x1="250" y1="364" x2="250" y2="338"/>
+    <line x1="430" y1="376" x2="430" y2="402"/>
+    <line x1="550" y1="364" x2="550" y2="338"/>
+    <line x1="672" y1="426" x2="672" y2="452"/>
+    <line x1="742" y1="414" x2="742" y2="388"/>
+    <line x1="808" y1="426" x2="808" y2="452"/>
+  </g>
+  <circle cx="110" cy="184" r="15" fill="#f3ecdc" stroke="#8a2b1f" stroke-width="6"/>
+  <circle cx="889" cy="420" r="15" fill="#f3ecdc" stroke="#8a2b1f" stroke-width="6"/>
+  <g fill="#1d1b18">
+    <text x="138" y="184" font-size="22" font-weight="700">БАЗ</text>
+    <text x="138" y="203" font-size="14" opacity="0.85">the aluminium works</text>
+    <text x="930" y="392" font-size="22" font-weight="700" text-anchor="end">НАБЕРЕЖНАЯ</text>
+    <g font-size="18">
+      <text x="152" y="270">Хлебозавод</text>
+      <text x="170" y="424" text-anchor="middle">Металлургов</text>
+      <text x="430" y="424" text-anchor="middle">Молодёжная</text>
+      <text x="550" y="328" text-anchor="middle">Ленинского Комсомола</text>
+      <text x="672" y="474" text-anchor="middle">Россия</text>
+      <text x="742" y="378" text-anchor="middle">Рынок</text>
+      <text x="808" y="474" text-anchor="middle">Гоголя</text>
+    </g>
+    <text x="240" y="312" font-size="18" text-anchor="middle">Трамвайный парк</text>
+    <text x="240" y="330" font-size="14" text-anchor="middle" opacity="0.85">depot, room for one tram</text>
+    <g font-size="16">
+      <text x="610" y="178" font-weight="700">1 October</text><text x="700" y="178">both trams in for repair</text>
+      <text x="610" y="204" font-weight="700">16 December</text><text x="700" y="204">wires cut down, metal shears</text>
+      <text x="610" y="230" font-weight="700">17 December</text><text x="700" y="230">“no money”</text>
+    </g>
+  </g>
+
+  <line x1="70" y1="618" x2="130" y2="618" stroke="#8a2b1f" stroke-width="9" stroke-dasharray="18 8"/>
+  <text x="142" y="624" font-size="16" fill="#1d1b18">line 1, suspended, they say</text>
+  <line x1="70" y1="642" x2="130" y2="642" stroke="#1d1b18" stroke-width="6" stroke-dasharray="14 9" opacity="0.5"/>
+  <text x="142" y="648" font-size="16" fill="#1d1b18">line 2, closed for a water main</text>
+  <text x="70" y="690" font-size="13" fill="#1d1b18" opacity="0.7">schematic · belle dubois</text>
+  <text x="930" y="666" font-size="18" font-weight="700" fill="#1d1b18" text-anchor="end" letter-spacing="1">LIGNE MORTE No. 22</text>
+  <text x="930" y="688" font-size="15" fill="#1d1b18" text-anchor="end">stopped 1 October 2026</text>
+</svg>
