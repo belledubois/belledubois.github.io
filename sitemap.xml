@@ -139,9 +139,6 @@
     <lastmod>2026-12-29</lastmod>
   </url>
   <url>
-    <loc>https://belledubois.com/log/</loc>
-  </url>
-  <url>
     <loc>https://belledubois.com/log/ligne-morte-21-caen/</loc>
     <lastmod>2026-12-30</lastmod>
   </url>
@@ -156,5 +153,16 @@
   <url>
     <loc>https://belledubois.com/log/deaths-2026/</loc>
     <lastmod>2026-12-31</lastmod>
+  </url>
+  <url>
+    <loc>https://belledubois.com/log/</loc>
+  </url>
+  <url>
+    <loc>https://belledubois.com/log/ligne-morte-23-rostock/</loc>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
+    <loc>https://belledubois.com/log/still-running-2027/</loc>
+    <lastmod>2027-01-01</lastmod>
   </url>
 </urlset>
