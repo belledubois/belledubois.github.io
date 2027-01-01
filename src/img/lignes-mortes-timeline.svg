@@ -1,15 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1499" width="1000" height="1499" font-family="'Liberation Sans Narrow','Arial Narrow',sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1561" width="1000" height="1561" font-family="'Liberation Sans Narrow','Arial Narrow',sans-serif">
 <title>Lignes mortes: each dashed line runs until the day its last car ran</title>
-<rect width="1000" height="1499" fill="#f3ecdc"/>
-<line x1="126" y1="24" x2="126" y2="1443" stroke="#1d1b18" opacity="0.18"/><text x="126" y="1473" font-size="24" fill="#1d1b18" opacity="0.7" text-anchor="middle">1940</text>
-<line x1="222" y1="24" x2="222" y2="1443" stroke="#1d1b18" opacity="0.18"/><text x="222" y="1473" font-size="24" fill="#1d1b18" opacity="0.7" text-anchor="middle">1950</text>
-<line x1="318" y1="24" x2="318" y2="1443" stroke="#1d1b18" opacity="0.18"/><text x="318" y="1473" font-size="24" fill="#1d1b18" opacity="0.7" text-anchor="middle">1960</text>
-<line x1="414" y1="24" x2="414" y2="1443" stroke="#1d1b18" opacity="0.18"/><text x="414" y="1473" font-size="24" fill="#1d1b18" opacity="0.7" text-anchor="middle">1970</text>
-<line x1="510" y1="24" x2="510" y2="1443" stroke="#1d1b18" opacity="0.18"/><text x="510" y="1473" font-size="24" fill="#1d1b18" opacity="0.7" text-anchor="middle">1980</text>
-<line x1="606" y1="24" x2="606" y2="1443" stroke="#1d1b18" opacity="0.18"/><text x="606" y="1473" font-size="24" fill="#1d1b18" opacity="0.7" text-anchor="middle">1990</text>
-<line x1="702" y1="24" x2="702" y2="1443" stroke="#1d1b18" opacity="0.18"/><text x="702" y="1473" font-size="24" fill="#1d1b18" opacity="0.7" text-anchor="middle">2000</text>
-<line x1="798" y1="24" x2="798" y2="1443" stroke="#1d1b18" opacity="0.18"/><text x="798" y="1473" font-size="24" fill="#1d1b18" opacity="0.7" text-anchor="middle">2010</text>
-<line x1="894" y1="24" x2="894" y2="1443" stroke="#1d1b18" opacity="0.18"/><text x="894" y="1473" font-size="24" fill="#1d1b18" opacity="0.7" text-anchor="middle">2020</text>
+<rect width="1000" height="1561" fill="#f3ecdc"/>
+<line x1="126" y1="24" x2="126" y2="1505" stroke="#1d1b18" opacity="0.18"/><text x="126" y="1535" font-size="24" fill="#1d1b18" opacity="0.7" text-anchor="middle">1940</text>
+<line x1="222" y1="24" x2="222" y2="1505" stroke="#1d1b18" opacity="0.18"/><text x="222" y="1535" font-size="24" fill="#1d1b18" opacity="0.7" text-anchor="middle">1950</text>
+<line x1="318" y1="24" x2="318" y2="1505" stroke="#1d1b18" opacity="0.18"/><text x="318" y="1535" font-size="24" fill="#1d1b18" opacity="0.7" text-anchor="middle">1960</text>
+<line x1="414" y1="24" x2="414" y2="1505" stroke="#1d1b18" opacity="0.18"/><text x="414" y="1535" font-size="24" fill="#1d1b18" opacity="0.7" text-anchor="middle">1970</text>
+<line x1="510" y1="24" x2="510" y2="1505" stroke="#1d1b18" opacity="0.18"/><text x="510" y="1535" font-size="24" fill="#1d1b18" opacity="0.7" text-anchor="middle">1980</text>
+<line x1="606" y1="24" x2="606" y2="1505" stroke="#1d1b18" opacity="0.18"/><text x="606" y="1535" font-size="24" fill="#1d1b18" opacity="0.7" text-anchor="middle">1990</text>
+<line x1="702" y1="24" x2="702" y2="1505" stroke="#1d1b18" opacity="0.18"/><text x="702" y="1535" font-size="24" fill="#1d1b18" opacity="0.7" text-anchor="middle">2000</text>
+<line x1="798" y1="24" x2="798" y2="1505" stroke="#1d1b18" opacity="0.18"/><text x="798" y="1535" font-size="24" fill="#1d1b18" opacity="0.7" text-anchor="middle">2010</text>
+<line x1="894" y1="24" x2="894" y2="1505" stroke="#1d1b18" opacity="0.18"/><text x="894" y="1535" font-size="24" fill="#1d1b18" opacity="0.7" text-anchor="middle">2020</text>
 <line x1="0" y1="52" x2="27" y2="52" stroke="#8a2b1f" stroke-width="10" stroke-dasharray="22 10"/><circle cx="40" cy="52" r="12" fill="#f3ecdc" stroke="#8a2b1f" stroke-width="5"/>
 <text x="64" y="61" font-size="26" fill="#1d1b18"><tspan font-weight="700">14</tspan>  Napier  <tspan fill="#8a2b1f">3 II 1931</tspan></text>
 <line x1="0" y1="114" x2="46" y2="114" stroke="#8a2b1f" stroke-width="10" stroke-dasharray="22 10"/><circle cx="59" cy="114" r="12" fill="#f3ecdc" stroke="#8a2b1f" stroke-width="5"/>
@@ -54,4 +54,6 @@
 <text x="615" y="1301" font-size="26" fill="#1d1b18"><tspan font-weight="700">5</tspan>  Trondheim, Lade  <tspan fill="#8a2b1f">12 VI 1988</tspan></text>
 <line x1="0" y1="1354" x2="946" y2="1354" stroke="#8a2b1f" stroke-width="10" stroke-dasharray="22 10"/><circle cx="959" cy="1354" r="12" fill="#f3ecdc" stroke="#8a2b1f" stroke-width="5"/>
 <text x="971" y="1396" font-size="26" fill="#1d1b18" text-anchor="end"><tspan font-weight="700">22</tspan>  Krasnoturyinsk  <tspan fill="#8a2b1f">1 X 2026</tspan></text>
+<line x1="0" y1="1416" x2="946" y2="1416" stroke="#8a2b1f" stroke-width="10" stroke-dasharray="22 10"/><circle cx="959" cy="1416" r="12" fill="#f3ecdc" stroke="#8a2b1f" stroke-width="5"/>
+<text x="971" y="1458" font-size="26" fill="#1d1b18" text-anchor="end"><tspan font-weight="700">23</tspan>  Rostock, Friedhof  <tspan fill="#8a2b1f">26 X 2026</tspan></text>
 </svg>

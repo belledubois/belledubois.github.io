@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 700" width="1000" height="700" font-family="'Liberation Sans Narrow','Nimbus Sans Narrow','Arial Narrow',sans-serif">
+<title>Still running: eight lines with an end date, on 1 January 2027</title>
+<rect width="1000" height="700" fill="#f3ecdc"/>
+<g fill="#1d1b18"><text x="65" y="84" font-size="56" font-weight="700">STILL RUNNING</text>
+<text x="446" y="64" font-size="22" font-weight="700" letter-spacing="1">1 JANUARY 2027</text>
+<text x="446" y="88" font-size="18">Solid while you can still ride it, dashed from the day you can't</text></g>
+<line x1="345.0" y1="132" x2="345.0" y2="627" stroke="#1d1b18" stroke-width="0.6" opacity="0.28"/><text x="350.0" y="142" font-size="14" fill="#1d1b18">Jan</text>
+<line x1="395.2" y1="132" x2="395.2" y2="627" stroke="#1d1b18" stroke-width="0.6" opacity="0.28"/><text x="400.2" y="142" font-size="14" fill="#1d1b18">Feb</text>
+<line x1="440.6" y1="132" x2="440.6" y2="627" stroke="#1d1b18" stroke-width="0.6" opacity="0.28"/><text x="445.6" y="142" font-size="14" fill="#1d1b18">Mar</text>
+<line x1="490.9" y1="132" x2="490.9" y2="627" stroke="#1d1b18" stroke-width="0.6" opacity="0.28"/><text x="495.9" y="142" font-size="14" fill="#1d1b18">Apr</text>
+<line x1="539.5" y1="132" x2="539.5" y2="627" stroke="#1d1b18" stroke-width="0.6" opacity="0.28"/><text x="544.5" y="142" font-size="14" fill="#1d1b18">May</text>
+<line x1="589.8" y1="132" x2="589.8" y2="627" stroke="#1d1b18" stroke-width="0.6" opacity="0.28"/><text x="594.8" y="142" font-size="14" fill="#1d1b18">Jun</text>
+<line x1="638.4" y1="132" x2="638.4" y2="627" stroke="#1d1b18" stroke-width="0.6" opacity="0.28"/><text x="643.4" y="142" font-size="14" fill="#1d1b18">Jul</text>
+<line x1="688.6" y1="132" x2="688.6" y2="627" stroke="#1d1b18" stroke-width="0.6" opacity="0.28"/><text x="693.6" y="142" font-size="14" fill="#1d1b18">Aug</text>
+<line x1="738.9" y1="132" x2="738.9" y2="627" stroke="#1d1b18" stroke-width="0.6" opacity="0.28"/><text x="743.9" y="142" font-size="14" fill="#1d1b18">Sep</text>
+<line x1="787.5" y1="132" x2="787.5" y2="627" stroke="#1d1b18" stroke-width="0.6" opacity="0.28"/><text x="792.5" y="142" font-size="14" fill="#1d1b18">Oct</text>
+<line x1="837.7" y1="132" x2="837.7" y2="627" stroke="#1d1b18" stroke-width="0.6" opacity="0.28"/><text x="842.7" y="142" font-size="14" fill="#1d1b18">Nov</text>
+<line x1="886.4" y1="132" x2="886.4" y2="627" stroke="#1d1b18" stroke-width="0.6" opacity="0.28"/><text x="891.4" y="142" font-size="14" fill="#1d1b18">Dec</text>
+<g fill="#1d1b18"><text x="65" y="180" font-size="21" font-weight="700">ST. PETE BEACH TROLLEY</text><text x="65" y="198" font-size="14">Florida. A bus dressed as a tram, since 2001</text></g>
+<line x1="345" y1="178" x2="403.4" y2="178" stroke="#1d1b18" stroke-width="3.5"/>
+<line x1="403.4" y1="178" x2="935" y2="178" stroke="#8a2b1f" stroke-width="7" stroke-dasharray="18 9"/>
+<circle cx="403.4" cy="178" r="8" fill="#f3ecdc" stroke="#8a2b1f" stroke-width="4"/>
+<g text-anchor="start" fill="#1d1b18" stroke="#f3ecdc" stroke-width="5" paint-order="stroke" stroke-linejoin="round"><text x="417.4" y="163" font-size="16" font-weight="700">6 February</text><text x="417.4" y="203" font-size="14.5">The town stopped paying</text></g>
+<line x1="345" y1="171" x2="345" y2="185" stroke="#1d1b18" stroke-width="3.5"/>
+<g fill="#1d1b18"><text x="65" y="241" font-size="21" font-weight="700">Z TRAIN</text><text x="65" y="259" font-size="14">New York, since 1988. Twelve trains a day</text></g>
+<line x1="345" y1="239" x2="440.6" y2="239" stroke="#1d1b18" stroke-width="3.5"/>
+<line x1="489.3" y1="239" x2="935" y2="239" stroke="#8a2b1f" stroke-width="7" stroke-dasharray="18 9"/>
+<rect x="432.6" y="231" width="64.69999999999999" height="16" rx="8" fill="#f3ecdc" stroke="#8a2b1f" stroke-width="4"/>
+<g text-anchor="start" fill="#1d1b18" stroke="#f3ecdc" stroke-width="5" paint-order="stroke" stroke-linejoin="round"><text x="503.3" y="224" font-size="16" font-weight="700">Some day in March</text><text x="503.3" y="264" font-size="14.5">The J will stop at its stops</text></g>
+<line x1="345" y1="232" x2="345" y2="246" stroke="#1d1b18" stroke-width="3.5"/>
+<g fill="#1d1b18"><text x="65" y="302" font-size="21" font-weight="700">HIRAFU STATION</text><text x="65" y="320" font-size="14">Hokkaido, since 1904</text></g>
+<line x1="345" y1="300" x2="458.5" y2="300" stroke="#1d1b18" stroke-width="3.5"/>
+<line x1="458.5" y1="300" x2="935" y2="300" stroke="#8a2b1f" stroke-width="7" stroke-dasharray="18 9"/>
+<circle cx="458.5" cy="300" r="8" fill="#f3ecdc" stroke="#8a2b1f" stroke-width="4"/>
+<g text-anchor="start" fill="#1d1b18" stroke="#f3ecdc" stroke-width="5" paint-order="stroke" stroke-linejoin="round"><text x="472.5" y="285" font-size="16" font-weight="700">12 March</text><text x="472.5" y="325" font-size="14.5">You can sleep in the station until then, and after</text></g>
+<line x1="345" y1="293" x2="345" y2="307" stroke="#1d1b18" stroke-width="3.5"/>
+<g fill="#1d1b18"><text x="65" y="363" font-size="21" font-weight="700">TELEBUS</text><text x="65" y="381" font-size="14">Kriens, Switzerland, since 1994</text></g>
+<line x1="345" y1="361" x2="489.3" y2="361" stroke="#1d1b18" stroke-width="3.5"/>
+<line x1="489.3" y1="361" x2="935" y2="361" stroke="#8a2b1f" stroke-width="7" stroke-dasharray="18 9"/>
+<circle cx="489.3" cy="361" r="8" fill="#f3ecdc" stroke="#8a2b1f" stroke-width="4"/>
+<g text-anchor="start" fill="#1d1b18" stroke="#f3ecdc" stroke-width="5" paint-order="stroke" stroke-linejoin="round"><text x="503.3" y="346" font-size="16" font-weight="700">31 March</text><text x="503.3" y="386" font-size="14.5">Volunteers. The town is getting its evening bus back</text></g>
+<line x1="345" y1="354" x2="345" y2="368" stroke="#1d1b18" stroke-width="3.5"/>
+<g fill="#1d1b18"><text x="65" y="424" font-size="21" font-weight="700">TROLLEYBUS 6</text><text x="65" y="442" font-size="14">Rostov-on-Don</text></g>
+<line x1="345" y1="422" x2="687.0" y2="422" stroke="#1d1b18" stroke-width="3.5"/>
+<line x1="687.0" y1="422" x2="935" y2="422" stroke="#8a2b1f" stroke-width="7" stroke-dasharray="18 9"/>
+<circle cx="687.0" cy="422" r="8" fill="#f3ecdc" stroke="#8a2b1f" stroke-width="4"/>
+<g text-anchor="start" fill="#1d1b18" stroke="#f3ecdc" stroke-width="5" paint-order="stroke" stroke-linejoin="round"><text x="701.0" y="407" font-size="16" font-weight="700">31 July</text><text x="701.0" y="447" font-size="14.5">The contract ends</text></g>
+<line x1="345" y1="415" x2="345" y2="429" stroke="#1d1b18" stroke-width="3.5"/>
+<g fill="#1d1b18"><text x="65" y="485" font-size="21" font-weight="700">SHUTTLE TEBRAU</text><text x="65" y="503" font-size="14">Johor Bahru–Singapore, since 2015. 5 minutes</text></g>
+<line x1="345" y1="483" x2="537.9" y2="483" stroke="#1d1b18" stroke-width="3.5"/>
+<line x1="737.3" y1="483" x2="935" y2="483" stroke="#8a2b1f" stroke-width="7" stroke-dasharray="18 9"/>
+<rect x="529.9" y="475" width="215.39999999999998" height="16" rx="8" fill="#f3ecdc" stroke="#8a2b1f" stroke-width="4"/>
+<g text-anchor="start" fill="#1d1b18" stroke="#f3ecdc" stroke-width="5" paint-order="stroke" stroke-linejoin="round"><text x="533.9" y="468" font-size="16" font-weight="700">Some day before the end of August</text><text x="533.9" y="508" font-size="14.5">Depends when its replacement opens</text></g>
+<line x1="345" y1="476" x2="345" y2="490" stroke="#1d1b18" stroke-width="3.5"/>
+<g fill="#1d1b18"><text x="65" y="546" font-size="21" font-weight="700">JUKKOKU CABLE CAR</text><text x="65" y="564" font-size="14">Shizuoka, since 1956. Same two cars</text></g>
+<line x1="345" y1="544" x2="638.4" y2="544" stroke="#1d1b18" stroke-width="3.5"/>
+<rect x="630.4" y="536" width="312.6" height="16" rx="8" fill="#f3ecdc" stroke="#8a2b1f" stroke-width="4"/>
+<g text-anchor="end" fill="#1d1b18" stroke="#f3ecdc" stroke-width="5" paint-order="stroke" stroke-linejoin="round"><text x="939" y="529" font-size="16" font-weight="700">Between summer and 31 December</text><text x="939" y="569" font-size="14.5">Spare parts</text></g>
+<line x1="345" y1="537" x2="345" y2="551" stroke="#1d1b18" stroke-width="3.5"/>
+<g fill="#1d1b18"><text x="65" y="607" font-size="21" font-weight="700">ŌWANI LINE</text><text x="65" y="625" font-size="14">Aomori, since 1952. Apple orchards</text></g>
+<line x1="345" y1="605" x2="1000" y2="605" stroke="#1d1b18" stroke-width="3.5"/>
+<g text-anchor="end" fill="#1d1b18" stroke="#f3ecdc" stroke-width="5" paint-order="stroke" stroke-linejoin="round"><text x="935" y="590" font-size="16" font-weight="700">31 March 2028</text><text x="935" y="630" font-size="14.5">Runs off the paper</text></g>
+<line x1="345" y1="598" x2="345" y2="612" stroke="#1d1b18" stroke-width="3.5"/>
+<text x="65" y="680" font-size="13" fill="#1d1b18" opacity="0.7">the ones I know of · belle dubois</text><text x="935" y="680" font-size="15" fill="#1d1b18" text-anchor="end">a long ring means nobody has said which day</text></svg>
