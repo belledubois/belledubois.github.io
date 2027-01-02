@@ -17,7 +17,7 @@ So I needed a third kind of line. Dashed is dead, solid is alive. Dots are for a
 
 When the 44 came up into the town it was reported as the first tram on Dudley's streets since 1930. I had 1930 on [my map](/log/the-year-the-trams-stopped/) too. A reader wrote in under the news to say no, 1939. Nobody wrote in to me. We had forgotten the 87. Birmingham's trams came out through Smethwick, Oldbury and Tividale to the same railway station, and they kept coming for another nine and a half years, until Saturday 30 September 1939, four weeks into the war. The map is corrected.
 
-On the Sunday the 87 was a bus. They put a B in front so nobody would be confused, and took it off again in 1968. It is still the 87, it still goes from Birmingham to Dudley, and until the end of April it is on diversion in Oldbury because they have the road up.
+On the Sunday the 87 was a bus. They put a B in front of it, and took it off again in 1968. It is still the 87, it still goes from Birmingham to Dudley, and until the end of April it is on diversion in Oldbury because they have the road up.
 
 One of the Dudley company's cars, No. 5, was sold in 1930 and became a summer house. It now belongs to the Black Country Living Museum. The new tram has a stop for that.
 

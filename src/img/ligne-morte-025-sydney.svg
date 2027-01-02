@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 700" width="1000" height="700" font-family="'Liberation Sans Narrow','Nimbus Sans Narrow','Arial Narrow',sans-serif">
+  <title>Ligne morte No. 25 — Sydney, Hunter Street to La Perouse, last tram 25 February 1961</title>
+  <rect width="1000" height="700" fill="#f3ecdc"/>
+  <text x="70" y="92" font-size="56" font-weight="700" fill="#1d1b18">SYDNEY</text>
+  <text x="270" y="72" font-size="22" font-weight="700" fill="#1d1b18" letter-spacing="1">THE LINE TO LA PEROUSE, UNTIL 1961</text>
+  <text x="270" y="98" font-size="18" fill="#1d1b18">City to the bay, mostly down the middle of Anzac Parade</text>
+
+  <!-- north -->
+  <line x1="884" y1="86" x2="930" y2="86" stroke="#1d1b18" stroke-width="2"/><polygon points="872,86 886,80 886,92" fill="#1d1b18"/>
+  <text x="930" y="74" font-size="14" fill="#1d1b18" text-anchor="end">north</text>
+
+  <!-- living: L3 -->
+  <polyline points="100,440 245,440 375,310 560,310" fill="none" stroke="#1d1b18" stroke-width="5" stroke-linejoin="round"/>
+  <circle cx="100" cy="440" r="9" fill="#f3ecdc" stroke="#1d1b18" stroke-width="4"/><circle cx="560" cy="310" r="9" fill="#f3ecdc" stroke="#1d1b18" stroke-width="4"/>
+
+  <!-- dead branches -->
+  <g fill="none" stroke="#2f5d3a" stroke-width="8" stroke-dasharray="17 8">
+    <polyline points="290,265 192,363"/><polyline points="430,265 500,195 520,195"/><polyline points="640,265 710,195 750,195"/>
+  </g>
+  <g fill="#f3ecdc" stroke="#2f5d3a" stroke-width="5"><circle cx="184" cy="371" r="11"/><circle cx="532" cy="195" r="11"/><circle cx="762" cy="195" r="11"/></g>
+
+  <!-- dead main -->
+  <line x1="116" y1="265" x2="868" y2="265" stroke="#2f5d3a" stroke-width="13" stroke-dasharray="26 12"/>
+  <g stroke="#2f5d3a" stroke-width="5"><line x1="190" y1="265" x2="190" y2="287"/><line x1="770" y1="265" x2="770" y2="287"/></g>
+  <g fill="#f3ecdc" stroke="#2f5d3a" stroke-width="5"><circle cx="290" cy="265" r="10"/><circle cx="430" cy="265" r="10"/><circle cx="640" cy="265" r="10"/></g>
+  <circle cx="100" cy="265" r="15" fill="#f3ecdc" stroke="#2f5d3a" stroke-width="6"/><circle cx="890" cy="265" r="22" fill="#f3ecdc" stroke="#2f5d3a" stroke-width="6"/>
+
+  <g fill="#1d1b18">
+    <text x="85" y="236" font-size="22" font-weight="700">HUNTER STREET</text>
+    <text x="930" y="230" font-size="22" font-weight="700" text-anchor="end">LA PEROUSE</text>
+    <g font-size="18">
+      <text x="190" y="305" text-anchor="middle">Taylor Square</text>
+      <text x="290" y="238" text-anchor="middle">Moore Park</text>
+      <text x="430" y="294" text-anchor="middle">Kensington</text>
+      <text x="640" y="293" text-anchor="middle">Maroubra Junction</text>
+      <text x="770" y="306" text-anchor="middle">Malabar</text>
+      <text x="164" y="377" text-anchor="end">Railway</text>
+      <text x="532" y="172" text-anchor="middle" font-weight="700">Randwick Workshops</text>
+      <text x="762" y="172" text-anchor="middle">Maroubra Beach</text>
+      <text x="100" y="468" text-anchor="middle">Circular Quay</text>
+      <text x="560" y="341" text-anchor="middle">Juniors Kingsford</text>
+    </g>
+    <text x="262" y="446" font-size="14">L3, light rail, 3 April 2020</text>
+  </g>
+
+  <!-- the convoy -->
+  <g fill="#1d1b18">
+    <text x="470" y="398" font-size="18" font-weight="700">The last four, in order</text>
+    <g fill="none" stroke="#1d1b18" stroke-width="2"><rect x="470" y="412" width="92" height="42"/><rect x="576" y="412" width="92" height="42"/><rect x="682" y="412" width="92" height="42"/></g>
+    <rect x="788" y="412" width="92" height="42" fill="#2f5d3a"/>
+    <g font-size="28" font-weight="700" text-anchor="middle"><text x="516" y="443">1963</text><text x="622" y="443">1961</text><text x="728" y="443">2035</text><text x="834" y="443" fill="#f3ecdc">1995</text></g>
+    <g font-size="16" text-anchor="middle"><text x="622" y="475">meant to be last</text><text x="834" y="475">was last</text></g>
+    <g font-size="16">
+      <text x="470" y="520" font-weight="700">25 February 1961</text><text x="600" y="520">a Saturday, in daylight, to keep vandals off it</text>
+      <text x="470" y="544" font-weight="700">2.48 pm</text><text x="600" y="544">out of Hunter Street, full to the windows</text>
+      <text x="470" y="568" font-weight="700">4.26, 4.40 or 4.48</text><text x="600" y="568">gates shut behind 1995. Depends who was looking</text>
+    </g>
+  </g>
+
+  <line x1="70" y1="636" x2="130" y2="636" stroke="#2f5d3a" stroke-width="9" stroke-dasharray="18 8"/>
+  <text x="142" y="642" font-size="16" fill="#1d1b18">dead</text>
+  <line x1="200" y1="636" x2="260" y2="636" stroke="#1d1b18" stroke-width="5"/>
+  <text x="272" y="642" font-size="16" fill="#1d1b18">alive</text>
+  <text x="70" y="690" font-size="13" fill="#1d1b18" opacity="0.7">schematic, not every stop · belle dubois</text>
+  <text x="930" y="666" font-size="18" font-weight="700" fill="#1d1b18" text-anchor="end" letter-spacing="1">LIGNE MORTE No. 25</text>
+  <text x="930" y="688" font-size="15" fill="#1d1b18" text-anchor="end">last run 25 February 1961</text>
+</svg>
