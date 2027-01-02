@@ -340,11 +340,6 @@
      "back": false
     },
     {
-     "n": "Dudley",
-     "note": "due back in 2027",
-     "back": false
-    },
-    {
      "n": "Haslingden",
      "note": "",
      "back": false
@@ -757,6 +752,11 @@
     {
      "n": "Brighton",
      "note": "",
+     "back": false
+    },
+    {
+     "n": "Dudley",
+     "note": "due back in 2027",
      "back": false
     },
     {
